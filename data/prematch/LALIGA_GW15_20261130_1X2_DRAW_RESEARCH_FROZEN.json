@@ -1,0 +1,341 @@
+{
+  "schema": "LALIGA_1X2_DRAW_RESEARCH_FROZEN_V1",
+  "record_id": "LALIGA-2026-27-GW15-20261130-1X2-DRAW-RESEARCH",
+  "league": "LALIGA",
+  "season": "2026-27",
+  "gw": 15,
+  "archive_date_taipei": "2026-11-30",
+  "scope": "RESEARCH_ONLY",
+  "official": false,
+  "baseline": "argmax normalized inverse 1X2 odds; not exact original runner",
+  "challenger": "Draw gate: normalized draw probability >=0.26 AND normalized under2.5 >=0.50 AND Lens90 draw probability >= both home and away; otherwise baseline. New exploratory heuristic, no historical validation.",
+  "rank_rule": "Sort descending normalized market probability of selected challenger outcome, tie by kickoff then home; same top 3 for baseline here.",
+  "sources": {
+    "schedule": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-15",
+    "market": "https://betmonitor.com/mobile/odds-comparison/football/spain-la-liga/10000184",
+    "external_model": "https://lens90.com/en/la-liga-matchday-15"
+  },
+  "odds_scope": "MULTIBOOK_PROXY_NOT_BET365_OPEN",
+  "pre_kick": "MISSING",
+  "parity": "NOT_RUN",
+  "ou25_prediction": "NOT_RUN (market data only)",
+  "fixtures": [
+    {
+      "match_id": "LALIGA-GW15-01",
+      "home": "艾拉維斯",
+      "away": "愛斯賓奴",
+      "kickoff_taipei": "2026-12-05 04:00",
+      "odds_1x2": [
+        1.92,
+        3.52,
+        4.07
+      ],
+      "odds_ou25": [
+        2.05,
+        1.77
+      ],
+      "p_market": [
+        0.49573690621193667,
+        0.27040194884287455,
+        0.23386114494518875
+      ],
+      "p_under": 0.5366492146596858,
+      "lens90_percent": [
+        39,
+        37,
+        25
+      ],
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "rank": null,
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW15-02",
+      "home": "桑坦德",
+      "away": "拉科魯尼亞",
+      "kickoff_taipei": "2026-12-05 21:00",
+      "odds_1x2": [
+        2.31,
+        3.71,
+        2.9
+      ],
+      "odds_ou25": [
+        1.57,
+        2.42
+      ],
+      "p_market": [
+        0.41336094451765587,
+        0.25737568243552156,
+        0.32926337304682246
+      ],
+      "p_under": 0.39348370927318294,
+      "lens90_percent": [
+        37,
+        38,
+        25
+      ],
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "rank": null,
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW15-03",
+      "home": "華歷簡奴",
+      "away": "利雲特",
+      "kickoff_taipei": "2026-12-05 23:15",
+      "odds_1x2": [
+        1.82,
+        3.87,
+        4.21
+      ],
+      "odds_ou25": [
+        1.72,
+        2.13
+      ],
+      "p_market": [
+        0.5255997909562782,
+        0.24718129703886985,
+        0.2272189120048519
+      ],
+      "p_under": 0.44675324675324674,
+      "lens90_percent": [
+        45,
+        31,
+        24
+      ],
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "rank": null,
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW15-04",
+      "home": "維拉利爾",
+      "away": "皇家蘇斯達",
+      "kickoff_taipei": "2026-12-06 01:30",
+      "odds_1x2": [
+        1.75,
+        4.3,
+        4.12
+      ],
+      "odds_ou25": [
+        1.4,
+        2.83
+      ],
+      "p_market": [
+        0.5459307879572277,
+        0.2221811346337555,
+        0.23188807740901665
+      ],
+      "p_under": 0.33096926713947994,
+      "lens90_percent": [
+        38,
+        31,
+        31
+      ],
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "rank": null,
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW15-05",
+      "home": "巴塞隆拿",
+      "away": "切爾達",
+      "kickoff_taipei": "2026-12-06 04:00",
+      "odds_1x2": [
+        1.12,
+        10.77,
+        19.18
+      ],
+      "odds_ou25": [
+        1.18,
+        4.39
+      ],
+      "p_market": [
+        0.8602988764438018,
+        0.08946469281495432,
+        0.0502364307412439
+      ],
+      "p_under": 0.2118491921005386,
+      "lens90_percent": [
+        82,
+        13,
+        5
+      ],
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "rank": "R1",
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW15-06",
+      "home": "奧沙辛拿",
+      "away": "艾爾切",
+      "kickoff_taipei": "2026-12-06 21:00",
+      "odds_1x2": [
+        2.09,
+        3.54,
+        3.47
+      ],
+      "odds_ou25": [
+        1.92,
+        1.9
+      ],
+      "p_market": [
+        0.4560585415839048,
+        0.2692549016695935,
+        0.2746865567465017
+      ],
+      "p_under": 0.5026178010471204,
+      "lens90_percent": [
+        33,
+        39,
+        29
+      ],
+      "baseline": "主勝",
+      "draw_gate": true,
+      "challenger": "和",
+      "rank": null,
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW15-07",
+      "home": "畢爾包",
+      "away": "皇家馬德里",
+      "kickoff_taipei": "2026-12-06 23:15",
+      "odds_1x2": [
+        4.79,
+        4.33,
+        1.65
+      ],
+      "odds_ou25": [
+        1.51,
+        2.5
+      ],
+      "p_market": [
+        0.19963005082609878,
+        0.22083786223025706,
+        0.5795320869436443
+      ],
+      "p_under": 0.3765586034912718,
+      "lens90_percent": [
+        17,
+        26,
+        57
+      ],
+      "baseline": "客勝",
+      "draw_gate": false,
+      "challenger": "客勝",
+      "rank": null,
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW15-08",
+      "home": "加泰",
+      "away": "華倫西亞",
+      "kickoff_taipei": "2026-12-07 01:30",
+      "odds_1x2": [
+        2.41,
+        3.02,
+        3.32
+      ],
+      "odds_ou25": [
+        2.58,
+        1.48
+      ],
+      "p_market": [
+        0.3962095646057425,
+        0.31618048036418533,
+        0.2876099550300722
+      ],
+      "p_under": 0.6354679802955665,
+      "lens90_percent": [
+        36,
+        37,
+        27
+      ],
+      "baseline": "主勝",
+      "draw_gate": true,
+      "challenger": "和",
+      "rank": null,
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW15-09",
+      "home": "馬德里體育會",
+      "away": "貝迪斯",
+      "kickoff_taipei": "2026-12-07 04:00",
+      "odds_1x2": [
+        1.6,
+        4.39,
+        5.1
+      ],
+      "odds_ou25": [
+        1.52,
+        2.49
+      ],
+      "p_market": [
+        0.5958800202272909,
+        0.2171772283288532,
+        0.186942751443856
+      ],
+      "p_under": 0.3790523690773067,
+      "lens90_percent": [
+        53,
+        27,
+        21
+      ],
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "rank": "R3",
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW15-10",
+      "home": "西維爾",
+      "away": "馬拉加",
+      "kickoff_taipei": "2026-12-08 04:00",
+      "odds_1x2": [
+        1.46,
+        4.54,
+        6.78
+      ],
+      "odds_ou25": [
+        1.78,
+        2.06
+      ],
+      "p_market": [
+        0.6506497788976164,
+        0.209239796738,
+        0.14011042436438348
+      ],
+      "p_under": 0.46354166666666663,
+      "lens90_percent": [
+        53,
+        32,
+        16
+      ],
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "rank": "R2",
+      "score": null
+    }
+  ],
+  "settlement": null,
+  "dashboard_sync": "PENDING_USER_REQUEST",
+  "notes": [
+    "A/B/C parity models unchanged",
+    "No backtest of draw gate; no claimed accuracy",
+    "GW14 settlement incomplete at archive date"
+  ]
+}
