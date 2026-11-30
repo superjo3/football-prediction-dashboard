@@ -1,0 +1,749 @@
+{
+  "schema": "EPL_GW12_SETTLEMENT_REVIEW_DASHBOARD_PENDING_V1",
+  "package_type": "DASHBOARD_UPDATE_PACKAGE",
+  "record_id": "EPL-2026-27-GW12-20261130-RESULT-ADDENDUM",
+  "as_of_taipei": "2026-11-30T14:38:00+08:00",
+  "parent_record_id": "EPL-2026-27-GW12-20261125-FIXED-V1-PROVISIONAL",
+  "original_prematch_blob_sha": "0291e40007b4872b78543a5f9ab18a42007af3bf",
+  "original_package_blob_sha": "cf68bdcf1a17563555aa3b0b18c5b66747ed579a",
+  "source_prematch_path": "data/predictions_pending/2026-11-25/EPL_GW12_FIXED_V1_FORECAST.json",
+  "result_sources": [
+    "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+    "https://www.footballmatchstats.com/matchweek/12",
+    "https://squadralive.com/competitions/premier-league/2026-27/matches?round=85a5faad-b1d1-405c-8124-291d99854a92",
+    "https://www.mancity.com/news/mens/arsenal-v-city-november-29-premier-league-match-report-63931564"
+  ],
+  "settlement": {
+    "status": "SETTLEMENT_COMPLETE",
+    "completed": 10,
+    "fixtures": [
+      {
+        "match_id": "EPL-2026-27-GW12-01",
+        "home": "Nottingham Forest",
+        "away": "Chelsea",
+        "kickoff_utc": "2026-11-27T20:00:00Z",
+        "pick_1x2": "主勝",
+        "rank_1x2": null,
+        "pick_ou25": "大",
+        "rank_ou25": null,
+        "official_direction": "單",
+        "official_rank": null,
+        "shadow_direction": "單",
+        "shadow_rank": 1,
+        "official_p_odd_proxy": 0.5106843741521617,
+        "shadow_p_odd": 0.50069334256514,
+        "shadow_Q": 0.5371672228737564,
+        "score": [
+          3,
+          2
+        ],
+        "actual": {
+          "one": "主勝",
+          "ou": "大",
+          "parity": "單"
+        },
+        "status": "FT",
+        "hit": {
+          "one": true,
+          "ou": true,
+          "A": true,
+          "B": true
+        },
+        "agree": true
+      },
+      {
+        "match_id": "EPL-2026-27-GW12-02",
+        "home": "Manchester United",
+        "away": "Brentford",
+        "kickoff_utc": "2026-11-28T15:00:00Z",
+        "pick_1x2": "主勝",
+        "rank_1x2": null,
+        "pick_ou25": "大",
+        "rank_ou25": 3,
+        "official_direction": "雙",
+        "official_rank": null,
+        "shadow_direction": "雙",
+        "shadow_rank": null,
+        "official_p_odd_proxy": 0.43890723294916256,
+        "shadow_p_odd": 0.49356452166353126,
+        "shadow_Q": 0.47665505558104576,
+        "score": [
+          0,
+          4
+        ],
+        "actual": {
+          "one": "客勝",
+          "ou": "大",
+          "parity": "雙"
+        },
+        "status": "FT",
+        "hit": {
+          "one": false,
+          "ou": true,
+          "A": true,
+          "B": true
+        },
+        "agree": true
+      },
+      {
+        "match_id": "EPL-2026-27-GW12-03",
+        "home": "Leeds United",
+        "away": "Coventry City",
+        "kickoff_utc": "2026-11-28T15:00:00Z",
+        "pick_1x2": "主勝",
+        "rank_1x2": 1,
+        "pick_ou25": "大",
+        "rank_ou25": null,
+        "official_direction": "單",
+        "official_rank": null,
+        "shadow_direction": "單",
+        "shadow_rank": 3,
+        "official_p_odd_proxy": 0.5560692192138018,
+        "shadow_p_odd": 0.500733491720848,
+        "shadow_Q": 0.5086998752580721,
+        "score": [
+          3,
+          0
+        ],
+        "actual": {
+          "one": "主勝",
+          "ou": "大",
+          "parity": "單"
+        },
+        "status": "FT",
+        "hit": {
+          "one": true,
+          "ou": true,
+          "A": true,
+          "B": true
+        },
+        "agree": true
+      },
+      {
+        "match_id": "EPL-2026-27-GW12-04",
+        "home": "Ipswich Town",
+        "away": "Aston Villa",
+        "kickoff_utc": "2026-11-28T17:30:00Z",
+        "pick_1x2": "客勝",
+        "rank_1x2": null,
+        "pick_ou25": "大",
+        "rank_ou25": 2,
+        "official_direction": "雙",
+        "official_rank": null,
+        "shadow_direction": "雙",
+        "shadow_rank": null,
+        "official_p_odd_proxy": 0.45620557135162126,
+        "shadow_p_odd": 0.493969459753033,
+        "shadow_Q": 0.4962913433526135,
+        "score": [
+          2,
+          2
+        ],
+        "actual": {
+          "one": "和",
+          "ou": "大",
+          "parity": "雙"
+        },
+        "status": "FT",
+        "hit": {
+          "one": false,
+          "ou": true,
+          "A": true,
+          "B": true
+        },
+        "agree": true
+      },
+      {
+        "match_id": "EPL-2026-27-GW12-05",
+        "home": "Everton",
+        "away": "Liverpool",
+        "kickoff_utc": "2026-11-29T12:00:00Z",
+        "pick_1x2": "客勝",
+        "rank_1x2": 3,
+        "pick_ou25": "大",
+        "rank_ou25": null,
+        "official_direction": "雙",
+        "official_rank": 1,
+        "shadow_direction": "單",
+        "shadow_rank": null,
+        "official_p_odd_proxy": 0.4276030130967752,
+        "shadow_p_odd": 0.5073100699783587,
+        "shadow_Q": 0.4548272346092313,
+        "score": [
+          1,
+          1
+        ],
+        "actual": {
+          "one": "和",
+          "ou": "小",
+          "parity": "雙"
+        },
+        "status": "FT",
+        "hit": {
+          "one": false,
+          "ou": false,
+          "A": true,
+          "B": false
+        },
+        "agree": false
+      },
+      {
+        "match_id": "EPL-2026-27-GW12-06",
+        "home": "Sunderland",
+        "away": "Tottenham",
+        "kickoff_utc": "2026-11-29T14:05:00Z",
+        "pick_1x2": "客勝",
+        "rank_1x2": null,
+        "pick_ou25": "小",
+        "rank_ou25": null,
+        "official_direction": "雙",
+        "official_rank": 3,
+        "shadow_direction": "單",
+        "shadow_rank": null,
+        "official_p_odd_proxy": 0.4776030130967752,
+        "shadow_p_odd": 0.5010980778204726,
+        "shadow_Q": 0.4519709992983791,
+        "score": [
+          0,
+          2
+        ],
+        "actual": {
+          "one": "客勝",
+          "ou": "小",
+          "parity": "雙"
+        },
+        "status": "FT",
+        "hit": {
+          "one": true,
+          "ou": true,
+          "A": true,
+          "B": false
+        },
+        "agree": false
+      },
+      {
+        "match_id": "EPL-2026-27-GW12-07",
+        "home": "Crystal Palace",
+        "away": "Hull City",
+        "kickoff_utc": "2026-11-29T14:05:00Z",
+        "pick_1x2": "主勝",
+        "rank_1x2": null,
+        "pick_ou25": "大",
+        "rank_ou25": null,
+        "official_direction": "雙",
+        "official_rank": null,
+        "shadow_direction": "雙",
+        "shadow_rank": null,
+        "official_p_odd_proxy": 0.4673020620025156,
+        "shadow_p_odd": 0.48693432401423636,
+        "shadow_Q": 0.4482455122700529,
+        "score": [
+          2,
+          3
+        ],
+        "actual": {
+          "one": "客勝",
+          "ou": "大",
+          "parity": "單"
+        },
+        "status": "FT",
+        "hit": {
+          "one": false,
+          "ou": true,
+          "A": false,
+          "B": false
+        },
+        "agree": true
+      },
+      {
+        "match_id": "EPL-2026-27-GW12-08",
+        "home": "Fulham",
+        "away": "Bournemouth",
+        "kickoff_utc": "2026-11-29T14:05:00Z",
+        "pick_1x2": "主勝",
+        "rank_1x2": null,
+        "pick_ou25": "大",
+        "rank_ou25": null,
+        "official_direction": "雙",
+        "official_rank": 2,
+        "shadow_direction": "單",
+        "shadow_rank": null,
+        "official_p_odd_proxy": 0.4331843741521617,
+        "shadow_p_odd": 0.5003566645370419,
+        "shadow_Q": 0.4931423298777577,
+        "score": [
+          1,
+          2
+        ],
+        "actual": {
+          "one": "客勝",
+          "ou": "大",
+          "parity": "單"
+        },
+        "status": "FT",
+        "hit": {
+          "one": false,
+          "ou": true,
+          "A": false,
+          "B": true
+        },
+        "agree": false
+      },
+      {
+        "match_id": "EPL-2026-27-GW12-09",
+        "home": "Brighton",
+        "away": "Newcastle United",
+        "kickoff_utc": "2026-11-29T14:05:00Z",
+        "pick_1x2": "主勝",
+        "rank_1x2": 2,
+        "pick_ou25": "大",
+        "rank_ou25": 1,
+        "official_direction": "單",
+        "official_rank": null,
+        "shadow_direction": "雙",
+        "shadow_rank": 2,
+        "official_p_odd_proxy": 0.5177243471608268,
+        "shadow_p_odd": 0.49886334579651515,
+        "shadow_Q": 0.5101238632613088,
+        "score": [
+          0,
+          1
+        ],
+        "actual": {
+          "one": "客勝",
+          "ou": "小",
+          "parity": "單"
+        },
+        "status": "FT",
+        "hit": {
+          "one": false,
+          "ou": false,
+          "A": true,
+          "B": false
+        },
+        "agree": false
+      },
+      {
+        "match_id": "EPL-2026-27-GW12-10",
+        "home": "Arsenal",
+        "away": "Manchester City",
+        "kickoff_utc": "2026-11-29T16:30:00Z",
+        "pick_1x2": "主勝",
+        "rank_1x2": null,
+        "pick_ou25": "大",
+        "rank_ou25": null,
+        "official_direction": "單",
+        "official_rank": null,
+        "shadow_direction": "雙",
+        "shadow_rank": null,
+        "official_p_odd_proxy": 0.5156730817221965,
+        "shadow_p_odd": 0.49954901662747186,
+        "shadow_Q": 0.49184347174351134,
+        "score": [
+          2,
+          2
+        ],
+        "actual": {
+          "one": "和",
+          "ou": "大",
+          "parity": "雙"
+        },
+        "status": "FT",
+        "hit": {
+          "one": false,
+          "ou": true,
+          "A": false,
+          "B": true
+        },
+        "agree": false
+      }
+    ],
+    "summary": {
+      "one": {
+        "overall": {
+          "h": 3,
+          "n": 10,
+          "pct": 30
+        },
+        "ranks": [
+          {
+            "rank": 1,
+            "h": 1,
+            "n": 1,
+            "pct": 100,
+            "match_ids": [
+              "EPL-2026-27-GW12-03"
+            ]
+          },
+          {
+            "rank": 2,
+            "h": 0,
+            "n": 1,
+            "pct": 0,
+            "match_ids": [
+              "EPL-2026-27-GW12-09"
+            ]
+          },
+          {
+            "rank": 3,
+            "h": 0,
+            "n": 1,
+            "pct": 0,
+            "match_ids": [
+              "EPL-2026-27-GW12-05"
+            ]
+          }
+        ],
+        "top2": {
+          "h": 1,
+          "n": 2,
+          "pct": 50
+        },
+        "top3": {
+          "h": 1,
+          "n": 3,
+          "pct": 33.333333333333336
+        }
+      },
+      "ou": {
+        "overall": {
+          "h": 8,
+          "n": 10,
+          "pct": 80
+        },
+        "ranks": [
+          {
+            "rank": 1,
+            "h": 0,
+            "n": 1,
+            "pct": 0,
+            "match_ids": [
+              "EPL-2026-27-GW12-09"
+            ]
+          },
+          {
+            "rank": 2,
+            "h": 1,
+            "n": 1,
+            "pct": 100,
+            "match_ids": [
+              "EPL-2026-27-GW12-04"
+            ]
+          },
+          {
+            "rank": 3,
+            "h": 1,
+            "n": 1,
+            "pct": 100,
+            "match_ids": [
+              "EPL-2026-27-GW12-02"
+            ]
+          }
+        ],
+        "top2": {
+          "h": 1,
+          "n": 2,
+          "pct": 50
+        },
+        "top3": {
+          "h": 2,
+          "n": 3,
+          "pct": 66.66666666666667
+        }
+      },
+      "A": {
+        "overall": {
+          "h": 7,
+          "n": 10,
+          "pct": 70
+        },
+        "ranks": [
+          {
+            "rank": 1,
+            "h": 1,
+            "n": 1,
+            "pct": 100,
+            "match_ids": [
+              "EPL-2026-27-GW12-05"
+            ]
+          },
+          {
+            "rank": 2,
+            "h": 0,
+            "n": 1,
+            "pct": 0,
+            "match_ids": [
+              "EPL-2026-27-GW12-08"
+            ]
+          },
+          {
+            "rank": 3,
+            "h": 1,
+            "n": 1,
+            "pct": 100,
+            "match_ids": [
+              "EPL-2026-27-GW12-06"
+            ]
+          }
+        ],
+        "top2": {
+          "h": 1,
+          "n": 2,
+          "pct": 50
+        },
+        "top3": {
+          "h": 2,
+          "n": 3,
+          "pct": 66.66666666666667
+        }
+      },
+      "B": {
+        "overall": {
+          "h": 6,
+          "n": 10,
+          "pct": 60
+        },
+        "ranks": [
+          {
+            "rank": 1,
+            "h": 1,
+            "n": 1,
+            "pct": 100,
+            "match_ids": [
+              "EPL-2026-27-GW12-01"
+            ]
+          },
+          {
+            "rank": 2,
+            "h": 0,
+            "n": 1,
+            "pct": 0,
+            "match_ids": [
+              "EPL-2026-27-GW12-09"
+            ]
+          },
+          {
+            "rank": 3,
+            "h": 1,
+            "n": 1,
+            "pct": 100,
+            "match_ids": [
+              "EPL-2026-27-GW12-03"
+            ]
+          }
+        ],
+        "top2": {
+          "h": 1,
+          "n": 2,
+          "pct": 50
+        },
+        "top3": {
+          "h": 2,
+          "n": 3,
+          "pct": 66.66666666666667
+        }
+      }
+    },
+    "cross": {
+      "agree": {
+        "h": 4,
+        "n": 5,
+        "pct": 80
+      },
+      "disagree_A": {
+        "h": 3,
+        "n": 5,
+        "pct": 60
+      },
+      "disagree_B": {
+        "h": 2,
+        "n": 5,
+        "pct": 40
+      },
+      "agree_ranked": {
+        "h": 2,
+        "n": 2,
+        "pct": 100
+      },
+      "A_R1_B_agree": {
+        "h": 0,
+        "n": 0,
+        "pct": null
+      },
+      "B_R1_A_agree": {
+        "h": 1,
+        "n": 1,
+        "pct": 100
+      }
+    },
+    "combined": {
+      "one": {
+        "scope": "GW11 official recovered + GW12 provisional comparison, not official cumulative",
+        "overall": {
+          "h": 8,
+          "n": 20
+        },
+        "ranks": [
+          {
+            "rank": 1,
+            "h": 1,
+            "n": 2
+          },
+          {
+            "rank": 2,
+            "h": 0,
+            "n": 2
+          },
+          {
+            "rank": 3,
+            "h": 1,
+            "n": 2
+          }
+        ],
+        "top3": {
+          "h": 2,
+          "n": 6
+        }
+      },
+      "ou": {
+        "scope": "GW11 official recovered + GW12 provisional comparison, not official cumulative",
+        "overall": {
+          "h": 12,
+          "n": 20
+        },
+        "ranks": [
+          {
+            "rank": 1,
+            "h": 1,
+            "n": 2
+          },
+          {
+            "rank": 2,
+            "h": 1,
+            "n": 2
+          },
+          {
+            "rank": 3,
+            "h": 2,
+            "n": 2
+          }
+        ],
+        "top3": {
+          "h": 4,
+          "n": 6
+        }
+      },
+      "A": {
+        "scope": "GW11 official recovered + GW12 provisional comparison, not official cumulative",
+        "overall": {
+          "h": 13,
+          "n": 20
+        },
+        "ranks": [
+          {
+            "rank": 1,
+            "h": 2,
+            "n": 2
+          },
+          {
+            "rank": 2,
+            "h": 1,
+            "n": 2
+          },
+          {
+            "rank": 3,
+            "h": 1,
+            "n": 2
+          }
+        ],
+        "top3": {
+          "h": 4,
+          "n": 6
+        }
+      },
+      "B": {
+        "scope": "GW11-12 Shadow comparison (separate)",
+        "overall": {
+          "h": 12,
+          "n": 20
+        },
+        "ranks": [
+          {
+            "rank": 1,
+            "h": 1,
+            "n": 2
+          },
+          {
+            "rank": 2,
+            "h": 1,
+            "n": 2
+          },
+          {
+            "rank": 3,
+            "h": 2,
+            "n": 2
+          }
+        ],
+        "top3": {
+          "h": 4,
+          "n": 6
+        }
+      }
+    },
+    "official_strict_cumulative": "UNCHANGED_GW12_PROVISIONAL_NOT_AUTOMATICALLY_OFFICIAL; full historical strict audit not performed",
+    "open_status": "MARKETPROXY_NOT_ORIGINAL_OPEN",
+    "prekick": {
+      "status": "MISSING_UNVERIFIED"
+    },
+    "score_forecast_arsenal_city": {
+      "primary": [
+        2,
+        1
+      ],
+      "alternatives": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actual": [
+        2,
+        2
+      ],
+      "hit": false
+    }
+  },
+  "review": {
+    "KEEP": [
+      "Original frozen directions/ranks intact",
+      "Separate A provisional and B shadow",
+      "Retain Sparse R1-85 A-R1-and-B-agree WATCH (GW12 PASS)"
+    ],
+    "WATCH": [
+      "A rank2 lost; A-R1/R3 hit despite B disagreement; B rank2 lost; GW12 agreement subset 4/5 is small",
+      "A 1X2 3/10 with three actual draws; none predicted",
+      "OU over skew 9/10; 8/10 hits but no guarantee of stable advantage",
+      "Arsenal City 2-2 not among scoreline candidates"
+    ],
+    "TEST": [
+      "Draw-risk calibration using new rounds",
+      "Parity rank calibration and agreement-vs-disagreement in independent future rounds; no forced R1",
+      "Scoreline 2-2 and 1-1 alternatives based on pre-match distribution"
+    ],
+    "PROMOTE": [],
+    "REJECT": [
+      "Retrospective changes; treating shared direction as 85% probability; imputing odds after kickoff"
+    ],
+    "open_to_prekick": "NOT_EVALUABLE"
+  },
+  "dashboard": {
+    "status": "DASHBOARD_SYNC_PENDING_USER_BATCH",
+    "publish": false,
+    "keep_original": true,
+    "formal_promotion": false
+  }
+}
