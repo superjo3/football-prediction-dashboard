@@ -224,7 +224,7 @@ function eplDualTrackView(compact=false){
  const links=officialRounds.map(r=>'<a class="button" href="#round/'+esc(r.id)+'">GW'+r.gw+' 完整預測</a>').join(' ');
  return eplParityOneTable(latestR,true)+'<div class="panel"><h3>兩版獨立命中率</h3>'+desc+'<p class="muted">GW11 起的每輪原始凍結不覆寫；賽前比較不等於正式勝率。</p>'+links+'</div>';
 }
-function eplParityDualPage(){return heading('EPL PARITY / COMBINED','英超單雙 · 雙版本同表','每場一列：Official 與 Recovery Shadow 並排；原始模型與命中率仍獨立。')+eplDualTrackView(false)}
+function eplParityDualPage(){const r=window.NEXT_ROUND_DATA?.filter(x=>x.league==='EPL').sort((a,b)=>b.gw-a.gw)[0];return (r&&window.latestRoundView?window.latestRoundView(r.record_id):heading('EPL PARITY / COMBINED','英超單雙 · 雙版本同表','每場一列：Official 與 Recovery Shadow 並排；原始模型與命中率仍獨立。'))+eplDualTrackView(false)}
 
 // LaLiga A/B parity: research only, separate frozen identities and historical sample boundaries.
 /* 西甲 A/B/C 三線研究：只讀賽前封存 Record＋獨立賽果 ledger。 */
