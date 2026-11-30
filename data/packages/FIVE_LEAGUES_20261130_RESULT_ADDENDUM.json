@@ -1,0 +1,607 @@
+{
+  "package_type": "DASHBOARD_UPDATE_PACKAGE",
+  "record_id": "FIVE-LEAGUES-20261130-1438-RESULT-ADDENDUM-SYNC",
+  "as_of_taipei": "2026-11-30T14:38:00+08:00",
+  "archive_source": "FIVE_LEAGUES_20261130_SETTLEMENT_PARTIAL.zip / DASHBOARD_UPDATE_PACKAGE_20261130_PARTIAL.json",
+  "archive_json_sha256": "a20de82e6c13fdc6644631ecb36e47508fa58b1bd5261575649f02313e698f61",
+  "status": "SETTLEMENT_INCOMPLETE",
+  "pre_kick": "NOT_EVALUABLE_NO_VALIDATED_SNAPSHOT",
+  "original_prematch_records_unchanged": true,
+  "rounds": [
+    {
+      "league": "EPL",
+      "gw": 12,
+      "parent_record_id": "EPL-2026-27-GW12-20261125-FIXED-V1-PROVISIONAL",
+      "status": "SETTLEMENT_COMPLETE",
+      "source_results": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+      "fixtures": [
+        {
+          "match_id": "EPL-2026-27-GW12-01",
+          "fixture": "Nottingham Forest vs Chelsea",
+          "score": [
+            3,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW12-02",
+          "fixture": "Manchester United vs Brentford",
+          "score": [
+            0,
+            4
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW12-03",
+          "fixture": "Leeds United vs Coventry City",
+          "score": [
+            3,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW12-04",
+          "fixture": "Ipswich Town vs Aston Villa",
+          "score": [
+            2,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW12-05",
+          "fixture": "Everton vs Liverpool",
+          "score": [
+            1,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW12-06",
+          "fixture": "Sunderland vs Tottenham",
+          "score": [
+            0,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW12-07",
+          "fixture": "Crystal Palace vs Hull City",
+          "score": [
+            2,
+            3
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW12-08",
+          "fixture": "Fulham vs Bournemouth",
+          "score": [
+            1,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW12-09",
+          "fixture": "Brighton vs Newcastle United",
+          "score": [
+            0,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW12-10",
+          "fixture": "Arsenal vs Manchester City",
+          "score": [
+            2,
+            2
+          ],
+          "status": "FT"
+        }
+      ],
+      "review": "WATCH：勝和負3/10；主單雙7/10、R123 2/3。Recovery Shadow 6/10、R123 2/3。",
+      "extra": null,
+      "official_promotion": "NONE"
+    },
+    {
+      "league": "BUNDESLIGA",
+      "gw": 11,
+      "parent_record_id": "BUNDESLIGA-2026-27-GW11-20261125-PARTIAL-PREMATCH-REPRO",
+      "status": "SETTLEMENT_COMPLETE",
+      "source_results": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+      "fixtures": [
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW11-01",
+          "fixture": "雲達不萊梅 vs 門興",
+          "score": [
+            3,
+            3
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW11-02",
+          "fixture": "柏德博恩 vs 沙爾克04",
+          "score": [
+            8,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW11-03",
+          "fixture": "科隆 vs 艾禾斯堡",
+          "score": [
+            5,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW11-04",
+          "fixture": "漢堡 vs 拜仁",
+          "score": [
+            0,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW11-05",
+          "fixture": "美因茨 vs 柏林聯",
+          "score": [
+            2,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW11-06",
+          "fixture": "史特加 vs 法蘭克福",
+          "score": [
+            2,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW11-07",
+          "fixture": "弗賴堡 vs RB萊比錫",
+          "score": [
+            2,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW11-08",
+          "fixture": "霍芬海姆 vs 奧格斯堡",
+          "score": [
+            0,
+            4
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW11-09",
+          "fixture": "多特蒙德 vs 勒沃庫森",
+          "score": [
+            1,
+            2
+          ],
+          "status": "FT"
+        }
+      ],
+      "review": "WATCH：主方向4/9，偏雙。P17代理6/9、精選1/3；補充順位非Exact。TEST：Phase54/55 資料接通。",
+      "extra": {
+        "note": "GW11 原始正式順位未指派；七線補充順位獨立結算。原正式累計維持 GW10（1X2 46/81、OU 56/81、單雙38/81）；跨版本比較加入本輪 52/99、69/99、49/99，不列正式累計。",
+        "rows": []
+      },
+      "official_promotion": "NONE"
+    },
+    {
+      "league": "LALIGA",
+      "gw": 14,
+      "parent_record_id": "LALIGA-2026-27-GW14-20261125-RESEARCH-A-B-REBUILT",
+      "status": "SETTLEMENT_INCOMPLETE",
+      "source_results": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
+      "fixtures": [
+        {
+          "match_id": "LALIGA-GW14-01",
+          "fixture": "利雲特 vs 桑坦德",
+          "score": [
+            1,
+            3
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LALIGA-GW14-02",
+          "fixture": "貝迪斯 vs 華歷簡奴",
+          "score": [
+            0,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LALIGA-GW14-03",
+          "fixture": "馬拉加 vs 畢爾包",
+          "score": [
+            3,
+            4
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LALIGA-GW14-04",
+          "fixture": "艾爾切 vs 馬德里體育會",
+          "score": [
+            2,
+            3
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LALIGA-GW14-05",
+          "fixture": "皇家馬德里 vs 艾拉維斯",
+          "score": [
+            1,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LALIGA-GW14-06",
+          "fixture": "華倫西亞 vs 奧沙辛拿",
+          "score": [
+            1,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LALIGA-GW14-07",
+          "fixture": "拉科魯尼亞 vs 巴塞隆拿",
+          "score": [
+            1,
+            5
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LALIGA-GW14-08",
+          "fixture": "切爾達 vs 維拉利爾",
+          "score": [
+            1,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LALIGA-GW14-09",
+          "fixture": "皇家蘇斯達 vs 西維爾",
+          "score": [
+            2,
+            4
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LALIGA-GW14-10",
+          "fixture": "愛斯賓奴 vs 加泰",
+          "score": null,
+          "status": "PENDING"
+        }
+      ],
+      "review": "暫定檢討：A/B各6/9，R123均2/3；共同漏判巴塞1–5為雙。整輪未完賽。",
+      "extra": {
+        "note": "正式單雙 PASS_NOT_RUN；金選 PASS（未驗證85%規則）。尚缺1場，暫不追加完整輪次累計。",
+        "rows": []
+      },
+      "official_promotion": "NONE"
+    },
+    {
+      "league": "SERIEA",
+      "gw": 13,
+      "parent_record_id": "SERIEA-2026-27-GW13-20261126-ABC-RESEARCH",
+      "status": "SETTLEMENT_INCOMPLETE",
+      "source_results": "https://english.ahram.org.eg/News/583411.aspx",
+      "fixtures": [
+        {
+          "match_id": "SERIEA-2026-27-GW13-Venezia FC-Bologna FC 1909",
+          "fixture": "Venezia FC vs Bologna FC 1909",
+          "score": [
+            0,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW13-Frosinone Calcio-Parma Calcio 1913",
+          "fixture": "Frosinone Calcio vs Parma Calcio 1913",
+          "score": [
+            3,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW13-Torino FC-SS Lazio",
+          "fixture": "Torino FC vs SS Lazio",
+          "score": [
+            1,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW13-FC Internazionale Milano-Genoa CFC",
+          "fixture": "FC Internazionale Milano vs Genoa CFC",
+          "score": [
+            4,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW13-Udinese Calcio-ACF Fiorentina",
+          "fixture": "Udinese Calcio vs ACF Fiorentina",
+          "score": [
+            1,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW13-US Sassuolo Calcio-SSC Napoli",
+          "fixture": "US Sassuolo Calcio vs SSC Napoli",
+          "score": [
+            0,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW13-AS Roma-AC Monza",
+          "fixture": "AS Roma vs AC Monza",
+          "score": [
+            4,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW13-Como 1907-Juventus FC",
+          "fixture": "Como 1907 vs Juventus FC",
+          "score": [
+            3,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW13-US Lecce-Atalanta BC",
+          "fixture": "US Lecce vs Atalanta BC",
+          "score": null,
+          "status": "PENDING"
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW13-Cagliari Calcio-AC Milan",
+          "fixture": "Cagliari Calcio vs AC Milan",
+          "score": null,
+          "status": "PENDING"
+        }
+      ],
+      "review": "暫定檢討：A 2/8，B/C各4/8；B R1命中、R2/R3待賽。整輪未完賽。",
+      "extra": {
+        "note": "A/B/C 為研究線，非正式；X01及X02賽前均PASS，無新增分母。尚缺2場。",
+        "rows": []
+      },
+      "official_promotion": "NONE"
+    },
+    {
+      "league": "LIGUE1",
+      "gw": 12,
+      "parent_record_id": "LIGUE1-2026-27-GW12-20261126-FIXED-OPENPROXY",
+      "status": "SETTLEMENT_COMPLETE",
+      "source_results": "https://www.psg.fr/en/content/results-of-matchday-12-of-ligue-1-2026-2027",
+      "fixtures": [
+        {
+          "match_id": "LIGUE1-2026-27-GW12-01",
+          "fixture": "Brest vs Paris FC",
+          "score": [
+            1,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LIGUE1-2026-27-GW12-02",
+          "fixture": "Angers vs Lens",
+          "score": [
+            2,
+            5
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LIGUE1-2026-27-GW12-03",
+          "fixture": "Le Havre vs Strasbourg",
+          "score": [
+            1,
+            3
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LIGUE1-2026-27-GW12-04",
+          "fixture": "Le Mans vs Lille",
+          "score": [
+            2,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LIGUE1-2026-27-GW12-05",
+          "fixture": "Nice vs Troyes",
+          "score": [
+            4,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LIGUE1-2026-27-GW12-06",
+          "fixture": "Paris SG vs Lorient",
+          "score": [
+            2,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LIGUE1-2026-27-GW12-07",
+          "fixture": "Auxerre vs Marseille",
+          "score": [
+            0,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LIGUE1-2026-27-GW12-08",
+          "fixture": "Toulouse vs Rennes",
+          "score": [
+            3,
+            2
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "LIGUE1-2026-27-GW12-09",
+          "fixture": "Lyon vs Monaco",
+          "score": [
+            1,
+            3
+          ],
+          "status": "FT"
+        }
+      ],
+      "review": "WATCH：共同方向1/9；正式Sparse 0/1，Shadow 0/3。優先檢驗方向而非只改排序。",
+      "extra": {
+        "note": "正式大小球 Sparse PASS；本輪大小球表為底層方向／相對順位。金選 A/B 及 L0_VOTE2 同一場比斯特，不算獨立樣本。",
+        "rows": [
+          [
+            "L0_VOTE2",
+            "—",
+            "比斯特 vs 巴黎FC",
+            "雙",
+            "1–0",
+            "0/1",
+            "0/1"
+          ],
+          [
+            "R1_ULTRA_A",
+            "15/15",
+            "比斯特 vs 巴黎FC",
+            "雙",
+            "1–0",
+            "0/1",
+            "0/1"
+          ],
+          [
+            "R1_ULTRA_B",
+            "17/18",
+            "比斯特 vs 巴黎FC",
+            "雙",
+            "1–0",
+            "0/1",
+            "0/1"
+          ],
+          [
+            "B-only",
+            "—",
+            "PASS",
+            "—",
+            "—",
+            "PASS",
+            "0/0"
+          ],
+          [
+            "L0_NONE",
+            "—",
+            "比斯特 vs 巴黎FC",
+            "雙",
+            "1–0",
+            "0/1",
+            "0/1"
+          ],
+          [
+            "L0.25_NONE",
+            "—",
+            "比斯特 vs 巴黎FC",
+            "雙",
+            "1–0",
+            "0/1",
+            "0/1"
+          ],
+          [
+            "L0.75_VOTE2",
+            "—",
+            "比斯特 vs 巴黎FC",
+            "雙",
+            "1–0",
+            "0/1",
+            "0/1"
+          ],
+          [
+            "ASYM_1_0",
+            "—",
+            "比斯特 vs 巴黎FC",
+            "雙",
+            "1–0",
+            "0/1",
+            "0/1"
+          ],
+          [
+            "L1.5_VOTE2",
+            "—",
+            "比斯特；里昂",
+            "雙；雙",
+            "1–0；1–3",
+            "1/2",
+            "1/2"
+          ],
+          [
+            "L2_VOTE2",
+            "—",
+            "比斯特；里昂",
+            "雙；雙",
+            "1–0；1–3",
+            "1/2",
+            "1/2"
+          ],
+          [
+            "FORCED_STRUCT_XUAN_0",
+            "—",
+            "比斯特；勒阿弗爾；里昂",
+            "雙；雙；雙",
+            "1–0；1–3；1–3",
+            "2/3",
+            "2/3"
+          ]
+        ]
+      },
+      "official_promotion": "NONE"
+    }
+  ]
+}
