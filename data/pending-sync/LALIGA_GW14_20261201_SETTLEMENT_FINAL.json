@@ -1,0 +1,807 @@
+{
+  "schema": "RESULT_ADDENDUM_FINAL_V1",
+  "round": "LALIGA-2026-27-GW14",
+  "created_taipei": "2026-12-01 14:38",
+  "status": "SETTLEMENT_COMPLETE",
+  "verified_completed": 10,
+  "total_fixtures": 10,
+  "pending": [],
+  "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
+    "https://en.as.com/resultados/futbol/primera/jornada/",
+    "https://www.getafecf.com/partidos/temporada-2026-2027-laliga-ea-sports-14-rcd-espanyol-de-barcelona-vs-getafe-cf-3054"
+  ],
+  "source_predictions": [
+    {
+      "path": "data/prematch/LALIGA_GW14_20261125_RESEARCH_A_B_REBUILT_FROZEN.json",
+      "record_id": "LALIGA-2026-27-GW14-20261125-RESEARCH-A-B-REBUILT",
+      "blob_sha": "2f86cce4e6d721cd20f2be8ceff48237a810dca6"
+    },
+    {
+      "path": "data/prematch/LALIGA_GW14_20261127_GOLD_R1_ONLY_SHADOW_PASS.json",
+      "record_id": "LALIGA-2026-27-GW14-20261127-GOLD-R1-ONLY-SHADOW-PASS",
+      "blob_sha": "0764db76898ee3abca663933e42268d36c546323"
+    }
+  ],
+  "no_prematch_edits": true,
+  "scope": "RESEARCH_ONLY",
+  "official": "NOT_RUN",
+  "rows": [
+    {
+      "match_id": "LALIGA-GW14-01",
+      "fixture": "利雲特 vs 桑坦德",
+      "kickoff_taipei": "2026-11-28 04:00",
+      "score": [
+        1,
+        3
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": "R3",
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": null,
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "margin_gate": false
+      },
+      "opening_proxy": {
+        "one_x_two": [
+          2.19,
+          4.07,
+          3.3
+        ],
+        "over_under_2_5": [
+          1.54,
+          2.76
+        ],
+        "odds_source": "OddStorm BEST-CROSSBOOK-NOT-B365",
+        "asian_handicap": "MISSING",
+        "pre_kick": "MISSING"
+      },
+      "prekick_status": "MISSING_IN_VERIFIED_ARCHIVE"
+    },
+    {
+      "match_id": "LALIGA-GW14-02",
+      "fixture": "貝迪斯 vs 華歷簡奴",
+      "kickoff_taipei": "2026-11-28 21:00",
+      "score": [
+        0,
+        1
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "小2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": false
+      },
+      "A": {
+        "pick": "單",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "單",
+        "rank": "R3",
+        "hit": true,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "margin_gate": false
+      },
+      "opening_proxy": {
+        "one_x_two": [
+          1.67,
+          4.57,
+          5.6
+        ],
+        "over_under_2_5": [
+          1.59,
+          2.55
+        ],
+        "odds_source": "OddStorm BEST-CROSSBOOK-NOT-B365",
+        "asian_handicap": "MISSING",
+        "pre_kick": "MISSING"
+      },
+      "prekick_status": "MISSING_IN_VERIFIED_ARCHIVE"
+    },
+    {
+      "match_id": "LALIGA-GW14-03",
+      "fixture": "馬拉加 vs 畢爾包",
+      "kickoff_taipei": "2026-11-28 23:15",
+      "score": [
+        3,
+        4
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "客勝",
+        "rank": null,
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "margin_gate": false
+      },
+      "opening_proxy": {
+        "one_x_two": [
+          5.2,
+          3.9,
+          1.83
+        ],
+        "over_under_2_5": [
+          1.97,
+          2
+        ],
+        "odds_source": "OddStorm BEST-CROSSBOOK-NOT-B365",
+        "asian_handicap": "MISSING",
+        "pre_kick": "MISSING"
+      },
+      "prekick_status": "MISSING_IN_VERIFIED_ARCHIVE"
+    },
+    {
+      "match_id": "LALIGA-GW14-04",
+      "fixture": "艾爾切 vs 馬德里體育會",
+      "kickoff_taipei": "2026-11-29 01:30",
+      "score": [
+        2,
+        3
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "客勝",
+        "rank": "R3",
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": "R3",
+        "hit": true
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": "R3",
+        "hit": true,
+        "margin_gate": false
+      },
+      "opening_proxy": {
+        "one_x_two": [
+          6.6,
+          4.8,
+          1.55
+        ],
+        "over_under_2_5": [
+          1.63,
+          2.53
+        ],
+        "odds_source": "OddStorm BEST-CROSSBOOK-NOT-B365",
+        "asian_handicap": "MISSING",
+        "pre_kick": "MISSING"
+      },
+      "prekick_status": "MISSING_IN_VERIFIED_ARCHIVE"
+    },
+    {
+      "match_id": "LALIGA-GW14-05",
+      "fixture": "皇家馬德里 vs 艾拉維斯",
+      "kickoff_taipei": "2026-11-29 04:00",
+      "score": [
+        1,
+        2
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": "R1",
+        "hit": false
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": "R2",
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": "R1",
+        "hit": true
+      },
+      "B": {
+        "pick": "單",
+        "rank": "R1",
+        "hit": true,
+        "strict_gate": true
+      },
+      "C": {
+        "pick": "單",
+        "rank": "R1",
+        "hit": true,
+        "margin_gate": true
+      },
+      "opening_proxy": {
+        "one_x_two": [
+          1.18,
+          11,
+          19.5
+        ],
+        "over_under_2_5": [
+          1.35,
+          3.57
+        ],
+        "odds_source": "OddStorm BEST-CROSSBOOK-NOT-B365",
+        "asian_handicap": "MISSING",
+        "pre_kick": "MISSING"
+      },
+      "prekick_status": "MISSING_IN_VERIFIED_ARCHIVE"
+    },
+    {
+      "match_id": "LALIGA-GW14-06",
+      "fixture": "華倫西亞 vs 奧沙辛拿",
+      "kickoff_taipei": "2026-11-29 21:00",
+      "score": [
+        1,
+        1
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "和",
+        "ou": "小2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "margin_gate": false
+      },
+      "opening_proxy": {
+        "one_x_two": [
+          2.28,
+          3.49,
+          3.65
+        ],
+        "over_under_2_5": [
+          2.37,
+          1.74
+        ],
+        "odds_source": "OddStorm BEST-CROSSBOOK-NOT-B365",
+        "asian_handicap": "MISSING",
+        "pre_kick": "MISSING"
+      },
+      "prekick_status": "MISSING_IN_VERIFIED_ARCHIVE"
+    },
+    {
+      "match_id": "LALIGA-GW14-07",
+      "fixture": "拉科魯尼亞 vs 巴塞隆拿",
+      "kickoff_taipei": "2026-11-29 23:15",
+      "score": [
+        1,
+        5
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "客勝",
+        "rank": "R2",
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": "R1",
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": "R2",
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": "R2",
+        "hit": false,
+        "strict_gate": true
+      },
+      "C": {
+        "pick": "單",
+        "rank": "R2",
+        "hit": false,
+        "margin_gate": true
+      },
+      "opening_proxy": {
+        "one_x_two": [
+          11.5,
+          7.6,
+          1.3
+        ],
+        "over_under_2_5": [
+          1.29,
+          4.33
+        ],
+        "odds_source": "OddStorm BEST-CROSSBOOK-NOT-B365",
+        "asian_handicap": "MISSING",
+        "pre_kick": "MISSING"
+      },
+      "prekick_status": "MISSING_IN_VERIFIED_ARCHIVE"
+    },
+    {
+      "match_id": "LALIGA-GW14-08",
+      "fixture": "切爾達 vs 維拉利爾",
+      "kickoff_taipei": "2026-11-30 01:30",
+      "score": [
+        1,
+        2
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "客勝",
+        "rank": null,
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "margin_gate": false
+      },
+      "opening_proxy": {
+        "one_x_two": [
+          2.83,
+          3.65,
+          2.59
+        ],
+        "over_under_2_5": [
+          1.84,
+          2.17
+        ],
+        "odds_source": "OddStorm BEST-CROSSBOOK-NOT-B365",
+        "asian_handicap": "MISSING",
+        "pre_kick": "MISSING"
+      },
+      "prekick_status": "MISSING_IN_VERIFIED_ARCHIVE"
+    },
+    {
+      "match_id": "LALIGA-GW14-09",
+      "fixture": "皇家蘇斯達 vs 西維爾",
+      "kickoff_taipei": "2026-11-30 04:00",
+      "score": [
+        2,
+        4
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "margin_gate": false
+      },
+      "opening_proxy": {
+        "one_x_two": [
+          2.22,
+          3.82,
+          3.4
+        ],
+        "over_under_2_5": [
+          1.86,
+          2.13
+        ],
+        "odds_source": "OddStorm BEST-CROSSBOOK-NOT-B365",
+        "asian_handicap": "MISSING",
+        "pre_kick": "MISSING"
+      },
+      "prekick_status": "MISSING_IN_VERIFIED_ARCHIVE"
+    },
+    {
+      "match_id": "LALIGA-GW14-10",
+      "fixture": "愛斯賓奴 vs 加泰",
+      "kickoff_taipei": "2026-12-01 04:00",
+      "score": [
+        0,
+        0
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "和",
+        "ou": "小2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "margin_gate": false
+      },
+      "opening_proxy": {
+        "one_x_two": [
+          2.19,
+          3.35,
+          4.3
+        ],
+        "over_under_2_5": [
+          2.57,
+          1.6
+        ],
+        "odds_source": "OddStorm BEST-CROSSBOOK-NOT-B365",
+        "asian_handicap": "MISSING",
+        "pre_kick": "MISSING"
+      },
+      "prekick_status": "MISSING_IN_VERIFIED_ARCHIVE"
+    }
+  ],
+  "stats": {
+    "one": {
+      "hits": 4,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    },
+    "ou": {
+      "hits": 9,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    },
+    "A": {
+      "hits": 7,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    },
+    "B": {
+      "hits": 7,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    },
+    "C": {
+      "hits": 5,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    }
+  },
+  "gates": {
+    "B": {
+      "hits": 1,
+      "n": 2
+    },
+    "C": {
+      "hits": 1,
+      "n": 2
+    },
+    "GOLD": {
+      "status": "PASS",
+      "hits": 0,
+      "n": 0
+    }
+  },
+  "actual_parity": {
+    "odd": 5,
+    "even": 5
+  },
+  "all_three_agree": {
+    "hits": 4,
+    "n": 6
+  },
+  "open_and_prekick": {
+    "opening": "market proxy only; not verified Bet365 first tick",
+    "prekick": "MISSING_IN_VERIFIED_ARCHIVE",
+    "movement": "NOT_EVALUABLE"
+  },
+  "user_parity": "GW14 selections not verified in this settlement; no inferred picks",
+  "review": {
+    "status": "COMPLETE",
+    "KEEP": [
+      "A/B/C unchanged through GW17",
+      "GOLD PASS"
+    ],
+    "WATCH": [
+      "All three R2 Barcelona wrong; common low draw/high total/odd tendency does not imply odd",
+      "C all-odd 10/10 predictions, 5/9 current hits; no direction discrimination this round",
+      "B strict gate and C margin gate 1/2",
+      "Espanyol 0-0 Getafe; baseline home win misses second draw; C all odd 5/10"
+    ],
+    "TEST": [
+      "Separate low-draw strong-favorite parity calibration; no new thresholds fitted to GW14"
+    ],
+    "REJECT": [
+      "Promoting unvalidated gate to gold",
+      "Treating shared R1 success as independent evidence"
+    ],
+    "PROMOTE": []
+  },
+  "dashboard_sync": {
+    "status": "DASHBOARD_SYNC_PENDING",
+    "mode": "complete update prepared; public dashboard untouched until requested"
+  },
+  "supersedes_partial_snapshot": "data/pending-sync/LALIGA_GW14_20261130_SETTLEMENT_PARTIAL.json",
+  "cumulative": {
+    "scope": "GW13 + GW14 completed research rounds",
+    "models": {
+      "A": {
+        "hits": 12,
+        "n": 20,
+        "ranks": {
+          "R1": {
+            "hits": 2,
+            "n": 2
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2
+          },
+          "R3": {
+            "hits": 2,
+            "n": 2
+          }
+        }
+      },
+      "B": {
+        "hits": 14,
+        "n": 20,
+        "ranks": {
+          "R1": {
+            "hits": 2,
+            "n": 2
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2
+          },
+          "R3": {
+            "hits": 1,
+            "n": 2
+          }
+        }
+      },
+      "C": {
+        "hits": 13,
+        "n": 20,
+        "ranks": {
+          "R1": {
+            "hits": 2,
+            "n": 2
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2
+          },
+          "R3": {
+            "hits": 2,
+            "n": 2
+          }
+        }
+      }
+    }
+  }
+}
