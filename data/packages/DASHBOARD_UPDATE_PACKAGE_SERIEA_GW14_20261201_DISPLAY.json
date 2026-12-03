@@ -1,0 +1,474 @@
+{
+  "schema": "SERIEA_GW14_DASHBOARD_DISPLAY_PROJECTION",
+  "source_archive": "SERIEA_GW14_20261201_ABC_REPRO.zip",
+  "source_member": "DASHBOARD_UPDATE_PACKAGE_SERIEA_GW14_20261201.json",
+  "source_archive_sha256": "fc63c808470b5e9c14601e95bcd4ebfec841105fd1c1190932ddd2e7238b511f",
+  "scope": "RESEARCH_ONLY",
+  "projected_record": {
+    "league": "SERIEA",
+    "gw": 14,
+    "record_id": "SERIEA-2026-27-GW14-20261201-ABC-RESEARCH",
+    "status": "PREMATCH_FROZEN · RESEARCH ONLY",
+    "model": "義甲 A／B Fixed Runner／C 三術 Shadow",
+    "note": "1X2 11/30 代理、大小2.5 12/01 代理。Bet365 真正初盤、AH、單雙賠率缺失；PRE-KICK 尚未取得。X01 八字×紫微反指、X02 三術反指均 PASS。",
+    "source": "data/packages/DASHBOARD_UPDATE_PACKAGE_SERIEA_GW14_20261201_DISPLAY.json",
+    "tracks": [
+      "A · 市場代理／單雙共識",
+      "B · Fixed Runner",
+      "C · 三術 Robust Vote"
+    ],
+    "raw": {
+      "market_snapshot": {
+        "capture_time_verified": true,
+        "captured_at_utc": "2026-12-01T06:39:11+00:00",
+        "source_url": "https://betmonitor.com/mobile/odds-comparison/football/italy-serie-a/10000124",
+        "type": "CURRENT_MARKETPROXY",
+        "note": "mixed-date per market: A 1X2 original 2026-11-30; OU 2026-12-01; latest source observation; AH/Bet365 opening missing",
+        "market_dates": {
+          "1X2": "2026-11-30",
+          "OU25": "2026-12-01",
+          "AH": null,
+          "parity_odds": null
+        }
+      },
+      "sparse_watch": {
+        "X01": {
+          "status": "PASS",
+          "triggers": [],
+          "R1": null,
+          "historical_exploratory": "7/7",
+          "prospective_through_GW13": "0/0"
+        },
+        "X02": {
+          "status": "PASS",
+          "triggers": [],
+          "R1": null,
+          "historical_exploratory": "13/13",
+          "prospective_through_GW13": "0/0"
+        }
+      }
+    },
+    "rows": [
+      {
+        "match_id": "SERIEA-2026-27-GW14-Bologna FC 1909-AS Roma",
+        "home": "Bologna FC 1909",
+        "away": "AS Roma",
+        "fixture": "Bologna FC 1909 vs AS Roma",
+        "kickoff_utc": "2026-12-04T19:45:00+00:00",
+        "one": {
+          "pick": "客勝",
+          "rank": null
+        },
+        "ou": {
+          "pick": "大2.5",
+          "rank": null
+        },
+        "tracks": {
+          "A · 市場代理／單雙共識": {
+            "pick": "雙",
+            "rank": 3
+          },
+          "B · Fixed Runner": {
+            "pick": "單",
+            "rank": 2
+          },
+          "C · 三術 Robust Vote": {
+            "pick": "單",
+            "rank": null
+          }
+        },
+        "market": {
+          "1X2": {
+            "home": 4.5,
+            "draw": 3.99,
+            "away": 1.73
+          },
+          "OU25": {
+            "over": 1.67,
+            "under": 2.22
+          },
+          "AH": null
+        },
+        "market_note": "1X2 11/30；大小 12/01 市場代理"
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW14-AC Monza-Como 1907",
+        "home": "AC Monza",
+        "away": "Como 1907",
+        "fixture": "AC Monza vs Como 1907",
+        "kickoff_utc": "2026-12-05T14:00:00+00:00",
+        "one": {
+          "pick": "客勝",
+          "rank": null
+        },
+        "ou": {
+          "pick": "大2.5",
+          "rank": 2
+        },
+        "tracks": {
+          "A · 市場代理／單雙共識": {
+            "pick": "單",
+            "rank": null
+          },
+          "B · Fixed Runner": {
+            "pick": "單",
+            "rank": null
+          },
+          "C · 三術 Robust Vote": {
+            "pick": "單",
+            "rank": 2
+          }
+        },
+        "market": {
+          "1X2": {
+            "home": 7.01,
+            "draw": 4.78,
+            "away": 1.43
+          },
+          "OU25": {
+            "over": 1.49,
+            "under": 2.54
+          },
+          "AH": null
+        },
+        "market_note": "1X2 11/30；大小 12/01 市場代理"
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW14-Frosinone Calcio-FC Internazionale Milano",
+        "home": "Frosinone Calcio",
+        "away": "FC Internazionale Milano",
+        "fixture": "Frosinone Calcio vs FC Internazionale Milano",
+        "kickoff_utc": "2026-12-05T17:00:00+00:00",
+        "one": {
+          "pick": "客勝",
+          "rank": null
+        },
+        "ou": {
+          "pick": "大2.5",
+          "rank": 1
+        },
+        "tracks": {
+          "A · 市場代理／單雙共識": {
+            "pick": "雙",
+            "rank": 1
+          },
+          "B · Fixed Runner": {
+            "pick": "單",
+            "rank": 1
+          },
+          "C · 三術 Robust Vote": {
+            "pick": "單",
+            "rank": null
+          }
+        },
+        "market": {
+          "1X2": {
+            "home": 5.14,
+            "draw": 5.17,
+            "away": 1.53
+          },
+          "OU25": {
+            "over": 1.24,
+            "under": 3.73
+          },
+          "AH": null
+        },
+        "market_note": "1X2 11/30；大小 12/01 市場代理"
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW14-SSC Napoli-US Lecce",
+        "home": "SSC Napoli",
+        "away": "US Lecce",
+        "fixture": "SSC Napoli vs US Lecce",
+        "kickoff_utc": "2026-12-05T19:45:00+00:00",
+        "one": {
+          "pick": "主勝",
+          "rank": 2
+        },
+        "ou": {
+          "pick": "大2.5",
+          "rank": null
+        },
+        "tracks": {
+          "A · 市場代理／單雙共識": {
+            "pick": "雙",
+            "rank": null
+          },
+          "B · Fixed Runner": {
+            "pick": "雙",
+            "rank": null
+          },
+          "C · 三術 Robust Vote": {
+            "pick": "單",
+            "rank": null
+          }
+        },
+        "market": {
+          "1X2": {
+            "home": 1.33,
+            "draw": 5.24,
+            "away": 9
+          },
+          "OU25": {
+            "over": 1.61,
+            "under": 2.36
+          },
+          "AH": null
+        },
+        "market_note": "1X2 11/30；大小 12/01 市場代理"
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW14-Genoa CFC-Torino FC",
+        "home": "Genoa CFC",
+        "away": "Torino FC",
+        "fixture": "Genoa CFC vs Torino FC",
+        "kickoff_utc": "2026-12-06T11:30:00+00:00",
+        "one": {
+          "pick": "主勝",
+          "rank": null
+        },
+        "ou": {
+          "pick": "小2.5",
+          "rank": null
+        },
+        "tracks": {
+          "A · 市場代理／單雙共識": {
+            "pick": "雙",
+            "rank": null
+          },
+          "B · Fixed Runner": {
+            "pick": "雙",
+            "rank": null
+          },
+          "C · 三術 Robust Vote": {
+            "pick": "單",
+            "rank": null
+          }
+        },
+        "market": {
+          "1X2": {
+            "home": 2.25,
+            "draw": 3.18,
+            "away": 3.41
+          },
+          "OU25": {
+            "over": 2.24,
+            "under": 1.66
+          },
+          "AH": null
+        },
+        "market_note": "1X2 11/30；大小 12/01 市場代理"
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW14-SS Lazio-Atalanta BC",
+        "home": "SS Lazio",
+        "away": "Atalanta BC",
+        "fixture": "SS Lazio vs Atalanta BC",
+        "kickoff_utc": "2026-12-06T14:00:00+00:00",
+        "one": {
+          "pick": "主勝",
+          "rank": null
+        },
+        "ou": {
+          "pick": "大2.5",
+          "rank": 3
+        },
+        "tracks": {
+          "A · 市場代理／單雙共識": {
+            "pick": "單",
+            "rank": null
+          },
+          "B · Fixed Runner": {
+            "pick": "單",
+            "rank": null
+          },
+          "C · 三術 Robust Vote": {
+            "pick": "單",
+            "rank": null
+          }
+        },
+        "market": {
+          "1X2": {
+            "home": 1.91,
+            "draw": 3.85,
+            "away": 3.7
+          },
+          "OU25": {
+            "over": 1.52,
+            "under": 2.48
+          },
+          "AH": null
+        },
+        "market_note": "1X2 11/30；大小 12/01 市場代理"
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW14-Juventus FC-Udinese Calcio",
+        "home": "Juventus FC",
+        "away": "Udinese Calcio",
+        "fixture": "Juventus FC vs Udinese Calcio",
+        "kickoff_utc": "2026-12-06T17:00:00+00:00",
+        "one": {
+          "pick": "主勝",
+          "rank": 3
+        },
+        "ou": {
+          "pick": "大2.5",
+          "rank": null
+        },
+        "tracks": {
+          "A · 市場代理／單雙共識": {
+            "pick": "雙",
+            "rank": null
+          },
+          "B · Fixed Runner": {
+            "pick": "單",
+            "rank": null
+          },
+          "C · 三術 Robust Vote": {
+            "pick": "雙",
+            "rank": 3
+          }
+        },
+        "market": {
+          "1X2": {
+            "home": 1.42,
+            "draw": 4.62,
+            "away": 7.72
+          },
+          "OU25": {
+            "over": 1.79,
+            "under": 2.05
+          },
+          "AH": null
+        },
+        "market_note": "1X2 11/30；大小 12/01 市場代理"
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW14-AC Milan-Parma Calcio 1913",
+        "home": "AC Milan",
+        "away": "Parma Calcio 1913",
+        "fixture": "AC Milan vs Parma Calcio 1913",
+        "kickoff_utc": "2026-12-06T19:45:00+00:00",
+        "one": {
+          "pick": "主勝",
+          "rank": 1
+        },
+        "ou": {
+          "pick": "大2.5",
+          "rank": null
+        },
+        "tracks": {
+          "A · 市場代理／單雙共識": {
+            "pick": "單",
+            "rank": null
+          },
+          "B · Fixed Runner": {
+            "pick": "雙",
+            "rank": 3
+          },
+          "C · 三術 Robust Vote": {
+            "pick": "雙",
+            "rank": null
+          }
+        },
+        "market": {
+          "1X2": {
+            "home": 1.22,
+            "draw": 6.45,
+            "away": 12.33
+          },
+          "OU25": {
+            "over": 1.57,
+            "under": 2.42
+          },
+          "AH": null
+        },
+        "market_note": "1X2 11/30；大小 12/01 市場代理"
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW14-Venezia FC-US Sassuolo Calcio",
+        "home": "Venezia FC",
+        "away": "US Sassuolo Calcio",
+        "fixture": "Venezia FC vs US Sassuolo Calcio",
+        "kickoff_utc": "2026-12-07T17:30:00+00:00",
+        "one": {
+          "pick": "主勝",
+          "rank": null
+        },
+        "ou": {
+          "pick": "大2.5",
+          "rank": null
+        },
+        "tracks": {
+          "A · 市場代理／單雙共識": {
+            "pick": "雙",
+            "rank": 2
+          },
+          "B · Fixed Runner": {
+            "pick": "單",
+            "rank": null
+          },
+          "C · 三術 Robust Vote": {
+            "pick": "單",
+            "rank": 1
+          }
+        },
+        "market": {
+          "1X2": {
+            "home": 2.2,
+            "draw": 3.56,
+            "away": 3.15
+          },
+          "OU25": {
+            "over": 1.73,
+            "under": 2.11
+          },
+          "AH": null
+        },
+        "market_note": "1X2 11/30；大小 12/01 市場代理"
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW14-ACF Fiorentina-Cagliari Calcio",
+        "home": "ACF Fiorentina",
+        "away": "Cagliari Calcio",
+        "fixture": "ACF Fiorentina vs Cagliari Calcio",
+        "kickoff_utc": "2026-12-07T19:45:00+00:00",
+        "one": {
+          "pick": "主勝",
+          "rank": null
+        },
+        "ou": {
+          "pick": "大2.5",
+          "rank": null
+        },
+        "tracks": {
+          "A · 市場代理／單雙共識": {
+            "pick": "單",
+            "rank": null
+          },
+          "B · Fixed Runner": {
+            "pick": "單",
+            "rank": null
+          },
+          "C · 三術 Robust Vote": {
+            "pick": "單",
+            "rank": null
+          }
+        },
+        "market": {
+          "1X2": {
+            "home": 1.62,
+            "draw": 4.06,
+            "away": 5.21
+          },
+          "OU25": {
+            "over": 1.71,
+            "under": 2.16
+          },
+          "AH": null
+        },
+        "market_note": "1X2 11/30；大小 12/01 市場代理"
+      }
+    ]
+  }
+}
