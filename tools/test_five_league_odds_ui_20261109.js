@@ -14,8 +14,9 @@ const expected=[
  ['EPL',11,6,10,10,0],
  ['BUNDESLIGA',10,3,9,9,9],
  ['LALIGA',13,6,10,10,0],
- ['SERIEA',12,0,0,0,0],
- ['LIGUE1',11,0,0,0,0]
+ // These two historical packs were subsequently imported with archived comparison odds.
+ ['SERIEA',12,4,10,10,0],
+ ['LIGUE1',11,5,9,9,9]
 ];
 for(const [league,gw,high,n1,nou,nah] of expected){
  const round=D.rounds.find(r=>r.league===league&&r.gw===gw&&((league==='LALIGA'||league==='SERIEA')?r.research_only:!r.research_only));

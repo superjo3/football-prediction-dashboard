@@ -6,9 +6,23 @@ const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const scripts=[...index.matchAll(/<script\s+src="([^"?]+)(?:\?[^"]*)?"/g)].map(x=>x[1]).filter(x=>/^latest-rounds-.*\.js$/.test(x));
 assert.equal(scripts.length,1,'Expected exactly one active latest-round overlay');
 const context={window:{FOOTBALL_DATA:{}}};
-vm.runInNewContext(fs.readFileSync(path.join(root,scripts[0]),'utf8'),context,{filename:scripts[0]});
+vm.createContext(context);
+const displayInputs=[...index.matchAll(/<script\s+src="(round-sync-[^"?]+\.js)(?:\?[^"]*)?"/g)].map(x=>x[1]);
+for(const input of [...displayInputs,scripts[0]])vm.runInContext(fs.readFileSync(path.join(root,input),'utf8'),context,{filename:input});
 const w=context.window, rs=w.NEXT_ROUND_DATA;
 assert.equal(new Set(rs.map(r=>r.league)).size,5,'Five leagues required');
+const dec3=context.window.ROUND_SYNC_20261203;
+if(dec3){
+ const la=rs.find(r=>r.league==='LALIGA'&&r.gw===15);
+ assert.equal(la.rows.filter(f=>f.one.rank).length,3,'Frozen LaLiga baseline R1–R3');
+ assert.equal(la.rows.filter(f=>f.draw_research.rank).length,3,'Frozen LaLiga draw R1–R3');
+ assert.equal(la.rows.filter(f=>f.ou.rank).length,3,'Frozen LaLiga OU R1–R3');
+ for(const t of la.tracks)assert.equal(la.rows.filter(f=>f.tracks[t].rank).length,3,'Frozen LaLiga '+t+' R1–R3');
+ assert.ok(!/RR[123]/.test(w.latestRoundView(la.record_id)),'Rank labels must not double-prefix R');
+ assert.ok(w.latestRoundView(la.record_id).includes('正式單雙 PASS；85% 金選 R1 PASS'));
+ assert.ok(w.latestSettlementPanel('LALIGA').includes('9/10＝90.00%'));
+ assert.ok(w.latestSettlementPanel('SERIEA').includes('6/6＝100.00%'));
+}
 function key(f,m){
  const p=String((m==='1X2'?f.one:f.ou)?.pick||'').toUpperCase();
  if(m==='1X2')return /主勝|^1$|^H$|^HOME$/.test(p)?'home':/客勝|^2$|^A$|^AWAY$/.test(p)?'away':/和|平|^X$|^D$|^DRAW$/.test(p)?'draw':null;

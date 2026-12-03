@@ -1,7 +1,14 @@
 /* Consolidated prematch overlay; all source records retained. */
 (function setup(records){
  const sync=window.ROUND_SYNC_20261203;
- if(sync)records=records.concat(sync.records);
+ if(sync){
+   const rankNum=v=>{const m=String(v??"").match(/^R?([1-3])$/);return m?Number(m[1]):null;};
+   const norm=x=>x?{...x,rank:rankNum(x.rank)}:x;
+   records=records.concat(sync.records.map(r=>({...r,rows:r.rows.map(f=>({...f,
+     one:norm(f.one),ou:norm(f.ou),draw_research:norm(f.draw_research),
+     tracks:Object.fromEntries(Object.entries(f.tracks).map(([k,v])=>[k,norm(v)]))
+   }))})));
+ }
  const D=window.FOOTBALL_DATA;window.NEXT_ROUND_DATA=records;
  if(!D)throw Error("FOOTBALL_DATA missing");
  D.LATEST_PREMATCH={...(D.LATEST_PREMATCH||{})};
@@ -113,7 +120,7 @@
    if(r.league==="LALIGA"&&r.gw===15){
      const gates=r.rows.filter(f=>f.gates?.B||f.gates?.C);
      return '<div class="panel"><h2>西甲 GW15 和局／嚴格 Gate 研究</h2><p>正式單雙 PASS；85% 金選 R1 PASS。以下未升級 Official。</p>'
-     +tab(["比賽","1X2 基準","和局研究","研究方向封存價","B 嚴格 Gate","C 邊際 Gate"],r.rows.map(f=>[e(f.fixture),cell(f.one),cell(f.draw_research),e(fmtPrice(priceNum(f.market["1X2"][selectedKey({one:f.draw_research},"1X2")]))),f.gates.B?"通過":"—",f.gates.C?"通過":"—"]))+'<p>嚴格 Gate 有 '+gates.length+' 場。<a href="'+e(r.raw.source_paths[1])+'">原 1X2 和局研究封存</a> · <a href="'+e(r.source)+'">大小及 A／B／C 封存</a></p></div>';
+     +tab(["比賽","1X2 基準","和局研究","研究方向封存價","B 嚴格 Gate","C 邊際 Gate"],r.rows.map(f=>[e(f.fixture),cell(f.one),cell(f.draw_research),(()=>{const n=priceNum(f.market["1X2"][selectedKey({one:f.draw_research},"1X2")]);return isHigh(n)?highBadge(n):e(fmtPrice(n));})(),f.gates.B?"通過":"—",f.gates.C?"通過":"—"]))+'<p>嚴格 Gate 有 '+gates.length+' 場。<a href="'+e(r.raw.source_paths[1])+'">原 1X2 和局研究封存</a> · <a href="'+e(r.source)+'">大小及 A／B／C 封存</a></p></div>';
    }
    if(r.record_id==="EPL-2026-27-GW13-20261130-FIXED-V1-PROVISIONAL"){
      const x=r.raw.research,agree=x.agreement_ranked.map(id=>r.rows.find(f=>f.match_id===id));
