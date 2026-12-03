@@ -23,6 +23,21 @@ if(dec3){
  assert.ok(w.latestSettlementPanel('LALIGA').includes('9/10＝90.00%'));
  assert.ok(w.latestSettlementPanel('SERIEA').includes('6/6＝100.00%'));
 }
+const early=rs.find(r=>r.league==='EPL'&&r.gw===14);
+assert.ok(early && early.rows.length===10,'EPL GW14 ten fixtures');
+assert.deepEqual([...early.rows.map(f=>f.match_id)],Array.from({length:10},(_,i)=>'EPL-2026-27-GW14-'+String(i+1).padStart(2,'0')));
+assert.equal(early.rows[0].kickoff_utc,'2026-12-05T12:30:00Z');
+for(const get of [f=>f.one,f=>f.ou,...early.tracks.map(t=>f=>f.tracks[t])])
+  assert.deepEqual([...early.rows.map(f=>get(f).rank).filter(Boolean)].sort(),[1,2,3]);
+assert.ok(early.rows.every(f=>f.market.AH===null));
+const newestEpl=rs.filter(r=>r.league==='EPL').sort((a,b)=>b.gw-a.gw)[0];
+assert.equal(w.FOOTBALL_DATA.LATEST_PREMATCH.EPL,newestEpl.record_id);
+const earlyView=w.latestRoundView(early.record_id);
+assert.ok(earlyView.includes('85% 金選 R1：PASS')&&earlyView.includes('和局風險觀察'));
+assert.ok(earlyView.includes('Tottenham vs Arsenal'));
+assert.equal(w.FOOTBALL_DATA.results.filter(x=>x.record_id===early.record_id).length,0);
+assert.ok(w.latestSettlementPanel('EPL').includes('英超 GW13 賽後結算'));
+if(newestEpl.gw===14)assert.ok(w.latestRoundsView().includes('英超 GW14 · 10場'));
 function key(f,m){
  const p=String((m==='1X2'?f.one:f.ou)?.pick||'').toUpperCase();
  if(m==='1X2')return /主勝|^1$|^H$|^HOME$/.test(p)?'home':/客勝|^2$|^A$|^AWAY$/.test(p)?'away':/和|平|^X$|^D$|^DRAW$/.test(p)?'draw':null;

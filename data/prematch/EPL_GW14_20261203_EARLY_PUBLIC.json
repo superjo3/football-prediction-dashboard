@@ -1,0 +1,437 @@
+{
+  "schema": "DASHBOARD_PREMATCH_PUBLIC_V1",
+  "record_id": "EPL-2026-27-GW14-20261203-FIXED-V1-EARLY-PROVISIONAL",
+  "status": "PREMATCH_PROVISIONAL_NOT_AUTOMATICALLY_OFFICIAL",
+  "season": "2026-27",
+  "league": "EPL",
+  "gw": 14,
+  "prediction_cutoff_utc": "2026-12-03T07:25:00Z",
+  "first_kickoff_utc": "2026-12-05T12:30:00Z",
+  "market": {
+    "Bet365_OPEN": "MISSING",
+    "PRE_KICK": "PENDING",
+    "AH": "MISSING",
+    "parity_odds": "MISSING",
+    "1X2_OU25": "CROSSBOOK_MARKETPROXY"
+  },
+  "model_identity": {
+    "official": "EPL-R90-STYLE-MARKETPROXY-V0-FROZEN (not original Exact)",
+    "shadow": "R90-MATH5-Q-RECONSTRUCTION-V0-FROZEN (not original Exact)"
+  },
+  "integrity": {
+    "input_sha256": "6d7a61939b308668bf4ce34d3936fdbe7a718c8d5eda5fcb28e8e47af9944fd1",
+    "model_sha256": "c9142f32d71088fe2cdddd9c8b183962347a7b5aab041921c63eca5667909917",
+    "prior_sha256": "d2957668036bb51f21e11851d83a8c2de99fc88883fc8acedb7a89a970602e2c",
+    "runner_sha256": "d1a36f5da1594fbdcf39e953bdc4642a229be821351a8376963979e386841b13"
+  },
+  "fixture_source_url": "https://www.premierleague.com/en/news/4675097",
+  "coverage": "GW12 archived team inputs + 9 completed GW13 matches; Spurs/Fulham through GW12 only; no imputed result. Not independently re-audited full season totals.",
+  "research": {
+    "agreement_all": [
+      "EPL-2026-27-GW14-03",
+      "EPL-2026-27-GW14-05",
+      "EPL-2026-27-GW14-06",
+      "EPL-2026-27-GW14-10"
+    ],
+    "agreement_ranked": [
+      "EPL-2026-27-GW14-10"
+    ],
+    "A_R1_and_B_agree": {
+      "status": "PASS",
+      "picks": []
+    },
+    "B_R1_and_A_agree": {
+      "status": "PASS",
+      "picks": []
+    },
+    "SPARSE_R1_85": "NOT_VALIDATED; PASS",
+    "drawguard": "WATCH / TEST only, not promoted; no new challenger output in this package"
+  },
+  "skew": {
+    "A_odd": 6,
+    "B_odd": 2,
+    "OU_over": 8
+  },
+  "fixtures": [
+    {
+      "match_id": "EPL-2026-27-GW14-01",
+      "fixture": "Chelsea vs Liverpool",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "kickoff_utc": "2026-12-05T12:30:00Z",
+      "one": {
+        "pick": "客勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": 3
+      },
+      "tracks": {
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": null
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": 2
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 3.28,
+          "draw": 3.81,
+          "away": 2.09
+        },
+        "OU25": {
+          "over": 1.48,
+          "under": 2.55
+        },
+        "AH": null
+      },
+      "market_note": "12/03 跨莊參考價，非 Bet365 真初盤；單雙賠率缺失"
+    },
+    {
+      "match_id": "EPL-2026-27-GW14-02",
+      "fixture": "Aston Villa vs Crystal Palace",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "one": {
+        "pick": "主勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": 2
+      },
+      "tracks": {
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": null
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": 1
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 1.68,
+          "draw": 4.14,
+          "away": 4.78
+        },
+        "OU25": {
+          "over": 1.58,
+          "under": 2.38
+        },
+        "AH": null
+      },
+      "market_note": "12/03 跨莊參考價，非 Bet365 真初盤；單雙賠率缺失"
+    },
+    {
+      "match_id": "EPL-2026-27-GW14-03",
+      "fixture": "Bournemouth vs Hull City",
+      "home": "Bournemouth",
+      "away": "Hull City",
+      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "one": {
+        "pick": "主勝",
+        "rank": 1
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "tracks": {
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 1.39,
+          "draw": 5.02,
+          "away": 7.55
+        },
+        "OU25": {
+          "over": 1.59,
+          "under": 2.36
+        },
+        "AH": null
+      },
+      "market_note": "12/03 跨莊參考價，非 Bet365 真初盤；單雙賠率缺失"
+    },
+    {
+      "match_id": "EPL-2026-27-GW14-04",
+      "fixture": "Manchester United vs Coventry City",
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "one": {
+        "pick": "主勝",
+        "rank": 3
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": 1
+      },
+      "tracks": {
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": null
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": 3
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 1.5,
+          "draw": 4.77,
+          "away": 5.95
+        },
+        "OU25": {
+          "over": 1.45,
+          "under": 2.65
+        },
+        "AH": null
+      },
+      "market_note": "12/03 跨莊參考價，非 Bet365 真初盤；單雙賠率缺失"
+    },
+    {
+      "match_id": "EPL-2026-27-GW14-05",
+      "fixture": "Leeds United vs Ipswich Town",
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "one": {
+        "pick": "主勝",
+        "rank": 2
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "tracks": {
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 1.46,
+          "draw": 4.54,
+          "away": 6.77
+        },
+        "OU25": {
+          "over": 1.67,
+          "under": 2.2
+        },
+        "AH": null
+      },
+      "market_note": "12/03 跨莊參考價，非 Bet365 真初盤；單雙賠率缺失"
+    },
+    {
+      "match_id": "EPL-2026-27-GW14-06",
+      "fixture": "Nottingham Forest vs Brighton",
+      "home": "Nottingham Forest",
+      "away": "Brighton",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "one": {
+        "pick": "客勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "tracks": {
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 2.81,
+          "draw": 3.45,
+          "away": 2.49
+        },
+        "OU25": {
+          "over": 1.82,
+          "under": 2.01
+        },
+        "AH": null
+      },
+      "market_note": "12/03 跨莊參考價，非 Bet365 真初盤；單雙賠率缺失"
+    },
+    {
+      "match_id": "EPL-2026-27-GW14-07",
+      "fixture": "Brentford vs Manchester City",
+      "home": "Brentford",
+      "away": "Manchester City",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "one": {
+        "pick": "客勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "tracks": {
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null
+        },
+        "B · Recovery Shadow": {
+          "pick": "單",
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 3.23,
+          "draw": 3.91,
+          "away": 2.07
+        },
+        "OU25": {
+          "over": 1.52,
+          "under": 2.48
+        },
+        "AH": null
+      },
+      "market_note": "12/03 跨莊參考價，非 Bet365 真初盤；單雙賠率缺失"
+    },
+    {
+      "match_id": "EPL-2026-27-GW14-08",
+      "fixture": "Everton vs Fulham",
+      "home": "Everton",
+      "away": "Fulham",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "one": {
+        "pick": "主勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": null
+      },
+      "tracks": {
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": 2
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 2.35,
+          "draw": 3.39,
+          "away": 3.05
+        },
+        "OU25": {
+          "over": 1.9,
+          "under": 1.91
+        },
+        "AH": null
+      },
+      "market_note": "12/03 跨莊參考價，非 Bet365 真初盤；單雙賠率缺失"
+    },
+    {
+      "match_id": "EPL-2026-27-GW14-09",
+      "fixture": "Newcastle United vs Sunderland",
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "one": {
+        "pick": "主勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "tracks": {
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": 1
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 1.75,
+          "draw": 3.83,
+          "away": 4.6
+        },
+        "OU25": {
+          "over": 1.78,
+          "under": 2.03
+        },
+        "AH": null
+      },
+      "market_note": "12/03 跨莊參考價，非 Bet365 真初盤；單雙賠率缺失"
+    },
+    {
+      "match_id": "EPL-2026-27-GW14-10",
+      "fixture": "Tottenham vs Arsenal",
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "kickoff_utc": "2026-12-06T16:30:00Z",
+      "one": {
+        "pick": "客勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": null
+      },
+      "tracks": {
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": 3
+        },
+        "B · Recovery Shadow": {
+          "pick": "單",
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 3.64,
+          "draw": 3.5,
+          "away": 2.05
+        },
+        "OU25": {
+          "over": 1.89,
+          "under": 1.93
+        },
+        "AH": null
+      },
+      "market_note": "12/03 跨莊參考價，非 Bet365 真初盤；單雙賠率缺失"
+    }
+  ]
+}
