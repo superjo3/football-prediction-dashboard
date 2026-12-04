@@ -38,6 +38,25 @@ assert.ok(earlyView.includes('Tottenham vs Arsenal'));
 assert.equal(w.FOOTBALL_DATA.results.filter(x=>x.record_id===early.record_id).length,0);
 assert.ok(w.latestSettlementPanel('EPL').includes('英超 GW13 賽後結算'));
 if(newestEpl.gw===14)assert.ok(w.latestRoundsView().includes('英超 GW14 · 10場'));
+
+const final=w.EPL_GW13_FINAL_20261204.rounds[0];
+assert.equal(final.status,'SETTLEMENT_COMPLETE');
+assert.equal(final.fixtures.length,10);
+assert.deepEqual([...final.fixtures.at(-1).score],[1,1]);
+assert.deepEqual([...final.metrics.map(m=>m.h)],[6,6,4,4]);
+assert.deepEqual([...final.cumulative.map(m=>m.hits)],[9,14,11,10]);
+assert.equal(w.FOOTBALL_DATA.results.filter(x=>x.record_id===final.parent_record_id).length,10);
+const finalHtml=w.latestRoundView(final.parent_record_id);
+assert.ok(finalHtml.includes('EPL_GW13_20261204_FINAL_RESULT_ADDENDUM.json'));
+assert.ok(finalHtml.includes('10/10 場完賽')&&finalHtml.includes('英超 GW12–13 同口徑'));
+assert.ok(!finalHtml.includes('SETTLEMENT_INCOMPLETE'));
+assert.ok(w.latestRoundsView().includes('GW13 已完整結算'));
+vm.runInContext(fs.readFileSync(path.join(root,'verified-results-data.js'),'utf8'),context);
+const scores=w.FIVE_LEAGUE_VERIFIED_RESULTS.items;
+assert.equal(scores.length,58);
+assert.equal(new Set(scores.map(f=>f.id)).size,58);
+assert.deepEqual([...scores.find(f=>f.id==='FT-EPL-2026-27-GW13-10').score],[1,1]);
+
 function key(f,m){
  const p=String((m==='1X2'?f.one:f.ou)?.pick||'').toUpperCase();
  if(m==='1X2')return /主勝|^1$|^H$|^HOME$/.test(p)?'home':/客勝|^2$|^A$|^AWAY$/.test(p)?'away':/和|平|^X$|^D$|^DRAW$/.test(p)?'draw':null;

@@ -1,0 +1,323 @@
+{
+  "package_type": "DASHBOARD_UPDATE_PACKAGE",
+  "record_id": "EPL-2026-27-GW13-20261204-FINAL-RESULT-ADDENDUM",
+  "as_of_taipei": "2026-12-04",
+  "status": "SETTLEMENT_COMPLETE",
+  "scope": "EPL GW13 only; same-version cumulative for completed GW12–13",
+  "supersedes": "FIVE-LEAGUES-20261203-RESULT-ADDENDUM (EPL GW13 only)",
+  "original_prematch_records_unchanged": true,
+  "pre_kick": "NOT_EVALUABLE_NO_VALIDATED_SNAPSHOT",
+  "sources": {
+    "final_match_report": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
+    "official_fixture": "https://www.tottenhamhotspur.com/match/2645324/tottenham-hotspur-fulham?tab=overview"
+  },
+  "rounds": [
+    {
+      "league": "EPL",
+      "gw": 13,
+      "parent_record_id": "EPL-2026-27-GW13-20261130-FIXED-V1-PROVISIONAL",
+      "status": "SETTLEMENT_COMPLETE",
+      "source_results": "https://www.reuters.com/sports/soccer/haaland-reaches-100-home-goals-manchester-city-return-winning-ways-2026-12-02/",
+      "fixtures": [
+        {
+          "match_id": "EPL-2026-27-GW13-01",
+          "fixture": "Coventry City vs Ipswich Town",
+          "score": [
+            2,
+            0
+          ],
+          "status": "FT",
+          "source_url": "https://www.premierleague.com/en/news/4771158/match-report"
+        },
+        {
+          "match_id": "EPL-2026-27-GW13-02",
+          "fixture": "Chelsea vs Crystal Palace",
+          "score": [
+            2,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW13-03",
+          "fixture": "Hull City vs Nottingham Forest",
+          "score": [
+            1,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW13-04",
+          "fixture": "Liverpool vs Sunderland",
+          "score": [
+            2,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW13-05",
+          "fixture": "Manchester City vs Leeds United",
+          "score": [
+            2,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW13-06",
+          "fixture": "Bournemouth vs Brighton",
+          "score": [
+            0,
+            0
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW13-07",
+          "fixture": "Aston Villa vs Everton",
+          "score": [
+            2,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW13-08",
+          "fixture": "Brentford vs Arsenal",
+          "score": [
+            1,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW13-09",
+          "fixture": "Newcastle United vs Manchester United",
+          "score": [
+            2,
+            1
+          ],
+          "status": "FT"
+        },
+        {
+          "match_id": "EPL-2026-27-GW13-10",
+          "fixture": "Tottenham vs Fulham",
+          "score": [
+            1,
+            1
+          ],
+          "status": "FT",
+          "source_url": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates"
+        }
+      ],
+      "review": "KEEP：原封存不變。熱刺 1–1 富勒姆，主勝未中、小2.5 命中、A 單未中、B 雙命中。末場未入 R 位。WATCH：A 前三 2/3，B 0/3；不升級任何研究線。",
+      "extra": {
+        "note": "A 為現行模型代理；B 為 Recovery Shadow。GW14 提前版不因 GW13 補結算而改動。",
+        "rows": [
+          [
+            "兩版同向",
+            "—",
+            "—",
+            "—",
+            "—",
+            "1/4",
+            "5/9"
+          ],
+          [
+            "同向＋至少一線入 R 位",
+            "—",
+            "—",
+            "—",
+            "—",
+            "0/2",
+            "2/4"
+          ],
+          [
+            "同向＋兩線均入 R 位",
+            "—",
+            "—",
+            "—",
+            "—",
+            "無樣本",
+            "無樣本"
+          ]
+        ]
+      },
+      "official_promotion": "NONE",
+      "metrics": [
+        {
+          "name": "1X2",
+          "h": 6,
+          "n": 10,
+          "ranks": [
+            {
+              "rank": 1,
+              "match": "Liverpool vs Sunderland",
+              "hit": true
+            },
+            {
+              "rank": 2,
+              "match": "Chelsea vs Crystal Palace",
+              "hit": true
+            },
+            {
+              "rank": 3,
+              "match": "Manchester City vs Leeds United",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "name": "OU25",
+          "h": 6,
+          "n": 10,
+          "ranks": [
+            {
+              "rank": 1,
+              "match": "Chelsea vs Crystal Palace",
+              "hit": true
+            },
+            {
+              "rank": 2,
+              "match": "Newcastle United vs Manchester United",
+              "hit": true
+            },
+            {
+              "rank": 3,
+              "match": "Coventry City vs Ipswich Town",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "name": "A · 現行模型代理",
+          "h": 4,
+          "n": 10,
+          "ranks": [
+            {
+              "rank": 1,
+              "match": "Chelsea vs Crystal Palace",
+              "hit": true
+            },
+            {
+              "rank": 2,
+              "match": "Newcastle United vs Manchester United",
+              "hit": true
+            },
+            {
+              "rank": 3,
+              "match": "Aston Villa vs Everton",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "name": "B · Recovery Shadow",
+          "h": 4,
+          "n": 10,
+          "ranks": [
+            {
+              "rank": 1,
+              "match": "Newcastle United vs Manchester United",
+              "hit": false
+            },
+            {
+              "rank": 2,
+              "match": "Chelsea vs Crystal Palace",
+              "hit": false
+            },
+            {
+              "rank": 3,
+              "match": "Hull City vs Nottingham Forest",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "as_of_taipei": "2026/12/04",
+      "addendum_path": "data/packages/EPL_GW13_20261204_FINAL_RESULT_ADDENDUM.json",
+      "final_match_report": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
+      "cumulative_scope": "英超 GW12–13 同口徑已結算樣本（非原版 Official）",
+      "cumulative": [
+        {
+          "label": "1X2",
+          "hits": 9,
+          "n": 20,
+          "ranks": {
+            "R1": {
+              "hits": 2,
+              "n": 2
+            },
+            "R2": {
+              "hits": 1,
+              "n": 2
+            },
+            "R3": {
+              "hits": 1,
+              "n": 2
+            }
+          }
+        },
+        {
+          "label": "OU25",
+          "hits": 14,
+          "n": 20,
+          "ranks": {
+            "R1": {
+              "hits": 1,
+              "n": 2
+            },
+            "R2": {
+              "hits": 2,
+              "n": 2
+            },
+            "R3": {
+              "hits": 1,
+              "n": 2
+            }
+          }
+        },
+        {
+          "label": "A · 現行模型代理",
+          "hits": 11,
+          "n": 20,
+          "ranks": {
+            "R1": {
+              "hits": 2,
+              "n": 2
+            },
+            "R2": {
+              "hits": 1,
+              "n": 2
+            },
+            "R3": {
+              "hits": 1,
+              "n": 2
+            }
+          }
+        },
+        {
+          "label": "B · Recovery Shadow",
+          "hits": 10,
+          "n": 20,
+          "ranks": {
+            "R1": {
+              "hits": 1,
+              "n": 2
+            },
+            "R2": {
+              "hits": 0,
+              "n": 2
+            },
+            "R3": {
+              "hits": 1,
+              "n": 2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
