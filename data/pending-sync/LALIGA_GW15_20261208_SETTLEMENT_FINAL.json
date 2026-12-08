@@ -1,0 +1,994 @@
+{
+  "schema": "RESULT_ADDENDUM_FINAL_V1",
+  "round": "LALIGA-2026-27-GW15",
+  "created_taipei": "2026-12-08 14:35",
+  "status": "SETTLEMENT_COMPLETE",
+  "verified_completed": 10,
+  "total_fixtures": 10,
+  "pending": [],
+  "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-15",
+    "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+  ],
+  "source_predictions": [
+    {
+      "path": "data/prematch/LALIGA_GW15_20261201_RESEARCH_A_B_REBUILT_FROZEN.json",
+      "record_id": "LALIGA-2026-27-GW15-20261201-RESEARCH-A-B-REBUILT",
+      "blob_sha": "a9bc8ce0f7b9ff0adceaf356a8282fed09957106"
+    },
+    {
+      "path": "data/prematch/LALIGA_GW15_20261130_1X2_DRAW_RESEARCH_FROZEN.json",
+      "record_id": "LALIGA-2026-27-GW15-20261130-1X2-DRAW-RESEARCH",
+      "blob_sha": "b484a6c8acf0629b3e132dfbea70d6520cf43e7f"
+    }
+  ],
+  "no_prematch_edits": true,
+  "scope": "RESEARCH_ONLY",
+  "official": "PASS/NOT_RUN",
+  "rows": [
+    {
+      "match_id": "LALIGA-GW15-01",
+      "fixture": "艾拉維斯 vs 愛斯賓奴",
+      "kickoff_taipei": "2026-12-05 04:00",
+      "score": [
+        2,
+        2
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "和",
+        "ou": "大2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": null,
+        "hit": false
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false,
+        "p_odd": 0.49272977
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "margin_gate": false,
+        "p_odd": 0.51852041
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.92,
+          3.52,
+          4.07
+        ],
+        "over_under_2_5": [
+          2.05,
+          1.77
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW15-02",
+      "fixture": "桑坦德 vs 拉科魯尼亞",
+      "kickoff_taipei": "2026-12-05 21:00",
+      "score": [
+        1,
+        2
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "雙",
+        "rank": null,
+        "hit": false,
+        "strict_gate": false,
+        "p_odd": 0.49790776
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "margin_gate": false,
+        "p_odd": 0.5439051
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          2.31,
+          3.71,
+          2.9
+        ],
+        "over_under_2_5": [
+          1.57,
+          2.42
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW15-03",
+      "fixture": "華歷簡奴 vs 利雲特",
+      "kickoff_taipei": "2026-12-05 23:15",
+      "score": [
+        2,
+        1
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "主勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": true
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false,
+        "p_odd": 0.51657255
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "margin_gate": false,
+        "p_odd": 0.55312362
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.82,
+          3.87,
+          4.21
+        ],
+        "over_under_2_5": [
+          1.72,
+          2.13
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW15-04",
+      "fixture": "維拉利爾 vs 皇家蘇斯達",
+      "kickoff_taipei": "2026-12-06 01:30",
+      "score": [
+        3,
+        1
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "主勝",
+        "ou": "大2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": true
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": "R2",
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": null,
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "strict_gate": false,
+        "p_odd": 0.52564661
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "margin_gate": false,
+        "p_odd": 0.58520606
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.75,
+          4.3,
+          4.12
+        ],
+        "over_under_2_5": [
+          1.4,
+          2.83
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW15-05",
+      "fixture": "巴塞隆拿 vs 切爾達",
+      "kickoff_taipei": "2026-12-06 04:00",
+      "score": [
+        4,
+        1
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "主勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": "R1",
+        "hit": true
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": "R1",
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": "R1",
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": "R2",
+        "hit": true
+      },
+      "B": {
+        "pick": "單",
+        "rank": "R1",
+        "hit": true,
+        "strict_gate": true,
+        "p_odd": 0.63220399
+      },
+      "C": {
+        "pick": "單",
+        "rank": "R1",
+        "hit": true,
+        "margin_gate": true,
+        "p_odd": 0.62245131
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.12,
+          10.77,
+          19.18
+        ],
+        "over_under_2_5": [
+          1.18,
+          4.39
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW15-06",
+      "fixture": "奧沙辛拿 vs 艾爾切",
+      "kickoff_taipei": "2026-12-06 21:00",
+      "score": [
+        2,
+        0
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "主勝",
+        "ou": "小2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": true
+      },
+      "draw": {
+        "pick": "和",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false,
+        "p_odd": 0.47577135
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "margin_gate": false,
+        "p_odd": 0.53111367
+      },
+      "draw_gate": true,
+      "opening_proxy": {
+        "one_x_two": [
+          2.09,
+          3.54,
+          3.47
+        ],
+        "over_under_2_5": [
+          1.92,
+          1.9
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW15-07",
+      "fixture": "畢爾包 vs 皇家馬德里",
+      "kickoff_taipei": "2026-12-06 23:15",
+      "score": [
+        1,
+        1
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "和",
+        "ou": "小2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "客勝",
+        "rank": null,
+        "hit": false
+      },
+      "draw": {
+        "pick": "客勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": false
+      },
+      "A": {
+        "pick": "單",
+        "rank": "R1",
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": "R2",
+        "hit": false,
+        "strict_gate": true,
+        "p_odd": 0.58221277
+      },
+      "C": {
+        "pick": "單",
+        "rank": "R2",
+        "hit": false,
+        "margin_gate": true,
+        "p_odd": 0.61010381
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          4.79,
+          4.33,
+          1.65
+        ],
+        "over_under_2_5": [
+          1.51,
+          2.5
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW15-08",
+      "fixture": "加泰 vs 華倫西亞",
+      "kickoff_taipei": "2026-12-07 01:30",
+      "score": [
+        0,
+        3
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "draw": {
+        "pick": "和",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": "R3",
+        "hit": false
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false,
+        "p_odd": 0.50215387
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "margin_gate": false,
+        "p_odd": 0.53522954
+      },
+      "draw_gate": true,
+      "opening_proxy": {
+        "one_x_two": [
+          2.41,
+          3.02,
+          3.32
+        ],
+        "over_under_2_5": [
+          2.58,
+          1.48
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW15-09",
+      "fixture": "馬德里體育會 vs 貝迪斯",
+      "kickoff_taipei": "2026-12-07 04:00",
+      "score": [
+        5,
+        6
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": "R3",
+        "hit": false
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": "R3",
+        "hit": false
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": "R3",
+        "hit": true
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false,
+        "p_odd": 0.52089264
+      },
+      "C": {
+        "pick": "單",
+        "rank": "R3",
+        "hit": true,
+        "margin_gate": false,
+        "p_odd": 0.58672577
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.6,
+          4.39,
+          5.1
+        ],
+        "over_under_2_5": [
+          1.52,
+          2.49
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW15-10",
+      "fixture": "西維爾 vs 馬拉加",
+      "kickoff_taipei": "2026-12-08 04:00",
+      "score": [
+        6,
+        1
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "主勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": "R2",
+        "hit": true
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": "R2",
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": "R3",
+        "hit": true,
+        "strict_gate": false,
+        "p_odd": 0.54688062
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "margin_gate": false,
+        "p_odd": 0.5279119
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.46,
+          4.54,
+          6.78
+        ],
+        "over_under_2_5": [
+          1.78,
+          2.06
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    }
+  ],
+  "stats": {
+    "one": {
+      "hits": 5,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      }
+    },
+    "draw": {
+      "hits": 4,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      }
+    },
+    "ou": {
+      "hits": 7,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      }
+    },
+    "A": {
+      "hits": 6,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    },
+    "B": {
+      "hits": 7,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    },
+    "C": {
+      "hits": 6,
+      "n": 10,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    }
+  },
+  "gates": {
+    "B": {
+      "hits": 1,
+      "n": 2
+    },
+    "C": {
+      "hits": 1,
+      "n": 2
+    },
+    "GOLD": {
+      "status": "PASS",
+      "hits": 0,
+      "n": 0
+    },
+    "cumulative_B_GW13_15": {
+      "hits": 3,
+      "n": 5
+    },
+    "cumulative_C_GW14_15": {
+      "hits": 2,
+      "n": 4
+    },
+    "C_GW13_reconstructed_margin_only": {
+      "rows": [
+        {
+          "fixture": "皇家馬德里 vs 切爾達",
+          "hit": true,
+          "p": 0.619468
+        },
+        {
+          "fixture": "巴塞隆拿 vs 維拉利爾",
+          "hit": true,
+          "p": 0.643058
+        },
+        {
+          "fixture": "桑坦德 vs 皇家蘇斯達",
+          "hit": true,
+          "p": 0.641214
+        }
+      ],
+      "not_formal_gate": true
+    }
+  },
+  "actual_parity": {
+    "odd": 6,
+    "even": 4
+  },
+  "all_three_agree": {
+    "hits": 3,
+    "n": 5
+  },
+  "all_three_agree_ranked": {
+    "hits": 1,
+    "n": 2
+  },
+  "pairs": [
+    {
+      "pair": "AB",
+      "same": {
+        "hits": 5,
+        "n": 7
+      },
+      "ranked_both": {
+        "hits": 1,
+        "n": 2
+      }
+    },
+    {
+      "pair": "AC",
+      "same": {
+        "hits": 4,
+        "n": 6
+      },
+      "ranked_both": {
+        "hits": 2,
+        "n": 3
+      }
+    },
+    {
+      "pair": "BC",
+      "same": {
+        "hits": 5,
+        "n": 7
+      },
+      "ranked_both": {
+        "hits": 1,
+        "n": 2
+      }
+    }
+  ],
+  "draw_research": {
+    "triggered": {
+      "hits": 0,
+      "n": 2
+    },
+    "actual_draws": [
+      "艾拉維斯 vs 愛斯賓奴",
+      "畢爾包 vs 皇家馬德里"
+    ],
+    "baseline_hits_on_triggered": {
+      "hits": 1,
+      "n": 2
+    }
+  },
+  "cumulative": {
+    "scope": "GW13–15 completed research only",
+    "models": {
+      "A": {
+        "hits": 18,
+        "n": 30,
+        "ranks": {
+          "R1": {
+            "hits": 2,
+            "n": 3
+          },
+          "R2": {
+            "hits": 2,
+            "n": 3
+          },
+          "R3": {
+            "hits": 3,
+            "n": 3
+          }
+        }
+      },
+      "B": {
+        "hits": 21,
+        "n": 30,
+        "ranks": {
+          "R1": {
+            "hits": 3,
+            "n": 3
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3
+          }
+        }
+      },
+      "C": {
+        "hits": 19,
+        "n": 30,
+        "ranks": {
+          "R1": {
+            "hits": 3,
+            "n": 3
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3
+          },
+          "R3": {
+            "hits": 3,
+            "n": 3
+          }
+        }
+      }
+    },
+    "markets": {
+      "one": {
+        "hits": 14,
+        "n": 30,
+        "ranks": {
+          "R1": {
+            "hits": 2,
+            "n": 3
+          },
+          "R2": {
+            "hits": 3,
+            "n": 3
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3
+          }
+        }
+      },
+      "ou": {
+        "hits": 21,
+        "n": 30,
+        "ranks": {
+          "R1": {
+            "hits": 3,
+            "n": 3
+          },
+          "R2": {
+            "hits": 3,
+            "n": 3
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3
+          }
+        }
+      }
+    },
+    "draw_scope": "GW15 only"
+  },
+  "open_and_prekick": {
+    "opening": "11/30 multibook proxy; not Bet365 verified opening",
+    "prekick": "NOT_VERIFIED in inspected archives",
+    "movement": "NOT_EVALUABLE",
+    "parity_odds": "MISSING"
+  },
+  "user_parity": "No verified GW15 user selections in inspected records; not scored",
+  "review": {
+    "status": "COMPLETE",
+    "KEEP": [
+      "A/B/C unchanged through GW17",
+      "GOLD PASS"
+    ],
+    "WATCH": [
+      "A R1 Madrid missed, B/C R2 Madrid missed",
+      "C all odd again; 6/10 equals naive all-odd baseline",
+      "Strict B/C 1/2 this round",
+      "Draw gate 0/2, worsens baseline by 1"
+    ],
+    "TEST": [
+      "Draw-gate false negatives: Alaves-Espanyol and Athletic-Real Madrid; no posthoc threshold edits"
+    ],
+    "REJECT": [
+      "Promotion of 85% gold rule",
+      "Counting agreement as independent evidence"
+    ],
+    "PROMOTE": []
+  },
+  "dashboard_sync": {
+    "status": "DASHBOARD_SYNC_PENDING",
+    "mode": "prepared append-only result package; public dashboard not changed by this settlement"
+  }
+}
