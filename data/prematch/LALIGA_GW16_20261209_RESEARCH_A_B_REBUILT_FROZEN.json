@@ -1,0 +1,1027 @@
+{
+  "schema": "LALIGA_GW16_RESEARCH_FROZEN_V1",
+  "record_id": "LALIGA-2026-27-GW16-20261209-RESEARCH-A-B-REBUILT",
+  "league": "LALIGA",
+  "season": "2026-27",
+  "gw": 16,
+  "archive_date_taipei": "2026-12-09",
+  "scope": "RESEARCH_ONLY",
+  "original_model_promotion": false,
+  "official_parity": "PASS",
+  "model_metadata": {
+    "A": "V2 qualitative four-stage continuity; human logged decisions, not automatic exact replay. Analyst saw B/C outputs before A decisions; S4 not independent blinded evidence.",
+    "B": "same frozen EXTENDED coefficient and scaler; absolute margin ranking; strict gate abs margin >=.08 plus XOR/recent agreement and both n5 >=4",
+    "REBUILT": "same .30 XOR+.40(1-Pdraw)*prior+.30 recent total odd; strict margin >=.10",
+    "replay_GW15": {
+      "B_max_error": 4.887108606688173e-9,
+      "C_max_error": 4.781468332382133e-9,
+      "n": 10
+    },
+    "frozen_parameter_sha256": "6097bd446ada0a01ab42429044dbb3637279395b2aeb8195e3e7ce9f870fd647",
+    "history_B_n": 149,
+    "history_C_n": 82,
+    "history_cutoff": "GW15 finalized; excludes pending GW8 make-up Rayo-Athletic Dec 9",
+    "round_results_sources": [
+      "data/pending-sync/LALIGA_GW14_20261201_SETTLEMENT_FINAL.json",
+      "data/pending-sync/LALIGA_GW15_20261208_SETTLEMENT_FINAL.json"
+    ],
+    "prior_results_not_independently_reverified": true
+  },
+  "sources": {
+    "schedule": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-16",
+    "market": "https://www.global.betmonitor.com/mobile/odds-comparison/football/spain-la-liga/10000184",
+    "external_model": "https://lens90.com/en/la-liga-matchday-16",
+    "retrieval_date": "2026-12-09",
+    "market_scope": "multi-book best-price proxy; not verified Bet365 initial odds",
+    "bet365_open": "MISSING",
+    "prekick": "NOT_YET_CAPTURED",
+    "AH": "MISSING",
+    "parity_odds": "MISSING"
+  },
+  "rules_source": "research/LALIGA_RANK_RESONANCE_20261209.json",
+  "rules_blob": "f59f25a63cf6adb722d2500c8f5856e4d5a9bfc7",
+  "draw_rule": "p_draw>=.26 AND p_under>=.50 AND Lens90 draw>=both win probabilities",
+  "gold": {
+    "R1": "PASS",
+    "reason": "85% independent validation not established"
+  },
+  "fixtures": [
+    {
+      "match_id": "LALIGA-GW16-01",
+      "home": "艾爾切",
+      "away": "西維爾",
+      "home_en": "Elche",
+      "away_en": "Sevilla",
+      "kickoff_taipei": "2026-12-12 04:00",
+      "odds_1x2": [
+        3.72,
+        3.53,
+        2.03
+      ],
+      "odds_ou25": [
+        2,
+        1.84
+      ],
+      "p_market": [
+        0.2573117264112664,
+        0.271161366076462,
+        0.4715269075122715
+      ],
+      "p_under": 0.5208333333333334,
+      "lens90_percent": [
+        31,
+        35,
+        34
+      ],
+      "baseline": "客勝",
+      "challenger": "和",
+      "draw_gate": true,
+      "rank": null,
+      "market": {
+        "one_x_two": "客勝",
+        "draw_research": "和",
+        "one_rank": null,
+        "ou_2_5": "小2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "雙",
+        "rank": null,
+        "reason": "近5全場單35.7%、XOR46.9%，雙向一致，小球及和局風險支持雙。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.48871046,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.271161366,
+          "p_over": 0.479166667,
+          "p_fav": 0.471526908,
+          "xor5": 0.469387755,
+          "totalodd5": 0.357142857,
+          "draw5": 0.277777778,
+          "under5": 0.571428571,
+          "has5": 1,
+          "xor10": 0.527777778,
+          "totalodd10": 0.375,
+          "draw10": 0.285714286,
+          "under10": 0.5,
+          "venue_xor5": 0.653061224,
+          "market_draw_gap": 0.021161366,
+          "total_xor_gap": 0.112244898
+        },
+        "history_n5": [
+          5,
+          5
+        ]
+      },
+      "REBUILT": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.46896187,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7580645161290323,
+        "xor5": 0.469387755,
+        "recent_odd5": 0.357142857
+      },
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW16-02",
+      "home": "利雲特",
+      "away": "艾拉維斯",
+      "home_en": "Levante",
+      "away_en": "Alaves",
+      "kickoff_taipei": "2026-12-12 21:00",
+      "odds_1x2": [
+        2.67,
+        3.39,
+        2.65
+      ],
+      "odds_ou25": [
+        1.9,
+        1.92
+      ],
+      "p_market": [
+        0.3577615560148624,
+        0.2817768007550686,
+        0.3604616432300689
+      ],
+      "p_under": 0.4973821989528796,
+      "lens90_percent": [
+        46,
+        32,
+        22
+      ],
+      "baseline": "客勝",
+      "challenger": "客勝",
+      "draw_gate": false,
+      "rank": null,
+      "market": {
+        "one_x_two": "客勝",
+        "draw_research": "客勝",
+        "one_rank": null,
+        "ou_2_5": "大2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "雙",
+        "rank": null,
+        "reason": "近5全場單35.7%、XOR51.0%近中性，和局28.2%，偏雙；市場大小接近五五。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.49935861,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.281776801,
+          "p_over": 0.502617801,
+          "p_fav": 0.360461643,
+          "xor5": 0.510204082,
+          "totalodd5": 0.357142857,
+          "draw5": 0.333333333,
+          "under5": 0.428571429,
+          "has5": 1,
+          "xor10": 0.5,
+          "totalodd10": 0.375,
+          "draw10": 0.357142857,
+          "under10": 0.416666667,
+          "venue_xor5": 0.530612245,
+          "market_draw_gap": 0.031776801,
+          "total_xor_gap": 0.153061224
+        },
+        "history_n5": [
+          5,
+          5
+        ]
+      },
+      "REBUILT": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.47798789,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7580645161290323,
+        "xor5": 0.510204082,
+        "recent_odd5": 0.357142857
+      },
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW16-03",
+      "home": "維拉利爾",
+      "away": "華歷簡奴",
+      "home_en": "Villarreal",
+      "away_en": "Vallecano",
+      "kickoff_taipei": "2026-12-12 23:15",
+      "odds_1x2": [
+        1.65,
+        4.24,
+        4.82
+      ],
+      "odds_ou25": [
+        1.54,
+        2.43
+      ],
+      "p_market": [
+        0.57754240401517,
+        0.2247511713738279,
+        0.19770642461100216
+      ],
+      "p_under": 0.3879093198992443,
+      "lens90_percent": [
+        53,
+        28,
+        18
+      ],
+      "baseline": "主勝",
+      "challenger": "主勝",
+      "draw_gate": false,
+      "rank": null,
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": null,
+        "ou_2_5": "大2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "單",
+        "rank": "R3",
+        "reason": "近5全場單71.4%、大球61.2%、和局22.5%；XOR46.9%反向但衝突小於馬體會與皇馬候選。人工R3，非獨立盲排。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.54572677,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.224751171,
+          "p_over": 0.61209068,
+          "p_fav": 0.577542404,
+          "xor5": 0.469387755,
+          "totalodd5": 0.714285714,
+          "draw5": 0.111111111,
+          "under5": 0.5,
+          "has5": 1,
+          "xor10": 0.5,
+          "totalodd10": 0.625,
+          "draw10": 0.178571429,
+          "under10": 0.458333333,
+          "venue_xor5": 0.530612245,
+          "market_draw_gap": -0.025248829,
+          "total_xor_gap": 0.244897959
+        },
+        "history_n5": [
+          5,
+          5
+        ]
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": "R3",
+        "p_odd": 0.59017749,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7580645161290323,
+        "xor5": 0.469387755,
+        "recent_odd5": 0.714285714
+      },
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW16-04",
+      "home": "馬拉加",
+      "away": "巴塞隆拿",
+      "home_en": "Malaga",
+      "away_en": "Barcelona",
+      "kickoff_taipei": "2026-12-13 01:30",
+      "odds_1x2": [
+        15.65,
+        8.8,
+        1.15
+      ],
+      "odds_ou25": [
+        1.22,
+        4.06
+      ],
+      "p_market": [
+        0.06102359237205094,
+        0.10852491143438606,
+        0.830451496193563
+      ],
+      "p_under": 0.2310606060606061,
+      "lens90_percent": [
+        9,
+        16,
+        75
+      ],
+      "baseline": "客勝",
+      "challenger": "客勝",
+      "draw_gate": false,
+      "rank": "R1",
+      "market": {
+        "one_x_two": "客勝",
+        "draw_research": "客勝",
+        "one_rank": "R1",
+        "ou_2_5": "大2.5",
+        "ou_rank": "R1"
+      },
+      "A": {
+        "parity": "單",
+        "rank": "R1",
+        "reason": "近5全場單78.6%、XOR53.1%、低和局10.9%及大球76.9%同向。人工R1。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": "R1",
+        "p_odd": 0.6207515,
+        "strict_gate": true,
+        "features": {
+          "p_draw": 0.108524911,
+          "p_over": 0.768939394,
+          "p_fav": 0.830451496,
+          "xor5": 0.530612245,
+          "totalodd5": 0.785714286,
+          "draw5": 0.111111111,
+          "under5": 0.214285714,
+          "has5": 1,
+          "xor10": 0.444444444,
+          "totalodd10": 0.708333333,
+          "draw10": 0.142857143,
+          "under10": 0.25,
+          "venue_xor5": 0.469387755,
+          "market_draw_gap": -0.141475089,
+          "total_xor_gap": 0.255102041
+        },
+        "history_n5": [
+          5,
+          5
+        ]
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": "R1",
+        "p_odd": 0.66521621,
+        "formal_parity_margin_gate": true,
+        "prior_non_draw": 0.7580645161290323,
+        "xor5": 0.530612245,
+        "recent_odd5": 0.785714286
+      },
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW16-05",
+      "home": "貝迪斯",
+      "away": "桑坦德",
+      "home_en": "Betis",
+      "away_en": "Santander",
+      "kickoff_taipei": "2026-12-13 04:00",
+      "odds_1x2": [
+        1.4,
+        5.35,
+        6.85
+      ],
+      "odds_ou25": [
+        1.28,
+        3.55
+      ],
+      "p_market": [
+        0.6820994835047229,
+        0.17849332278628266,
+        0.1394071937089945
+      ],
+      "p_under": 0.2650103519668737,
+      "lens90_percent": [
+        55,
+        27,
+        18
+      ],
+      "baseline": "主勝",
+      "challenger": "主勝",
+      "draw_gate": false,
+      "rank": null,
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": null,
+        "ou_2_5": "大2.5",
+        "ou_rank": "R2"
+      },
+      "A": {
+        "parity": "單",
+        "rank": "R2",
+        "reason": "近5全場單64.3%、XOR53.1%、大球73.5%、和局17.8%同向。人工R2。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.57480911,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.178493323,
+          "p_over": 0.734989648,
+          "p_fav": 0.682099484,
+          "xor5": 0.530612245,
+          "totalodd5": 0.642857143,
+          "draw5": 0.166666667,
+          "under5": 0.357142857,
+          "has5": 1,
+          "xor10": 0.472222222,
+          "totalodd10": 0.625,
+          "draw10": 0.214285714,
+          "under10": 0.375,
+          "venue_xor5": 0.469387755,
+          "market_draw_gap": -0.071506677,
+          "total_xor_gap": 0.112244898
+        },
+        "history_n5": [
+          5,
+          5
+        ]
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": "R2",
+        "p_odd": 0.60114284,
+        "formal_parity_margin_gate": true,
+        "prior_non_draw": 0.7580645161290323,
+        "xor5": 0.530612245,
+        "recent_odd5": 0.642857143
+      },
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW16-06",
+      "home": "馬德里體育會",
+      "away": "華倫西亞",
+      "home_en": "Ath Madrid",
+      "away_en": "Valencia",
+      "kickoff_taipei": "2026-12-13 21:00",
+      "odds_1x2": [
+        1.32,
+        5.41,
+        9.73
+      ],
+      "odds_ou25": [
+        1.68,
+        2.19
+      ],
+      "p_market": [
+        0.724818620815955,
+        0.17685038437653616,
+        0.0983309948075088
+      ],
+      "p_under": 0.43410852713178294,
+      "lens90_percent": [
+        63,
+        26,
+        11
+      ],
+      "baseline": "主勝",
+      "challenger": "主勝",
+      "draw_gate": false,
+      "rank": "R3",
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": "R3",
+        "ou_2_5": "大2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "單",
+        "rank": null,
+        "reason": "近期全場單71.4%但XOR40.8%衝突，低和局17.7%使方向仍偏單；不入A精選。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": "R2",
+        "p_odd": 0.60100037,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.176850384,
+          "p_over": 0.565891473,
+          "p_fav": 0.724818621,
+          "xor5": 0.408163265,
+          "totalodd5": 0.714285714,
+          "draw5": 0.166666667,
+          "under5": 0.428571429,
+          "has5": 1,
+          "xor10": 0.486111111,
+          "totalodd10": 0.708333333,
+          "draw10": 0.178571429,
+          "under10": 0.416666667,
+          "venue_xor5": 0.469387755,
+          "market_draw_gap": -0.073149616,
+          "total_xor_gap": 0.306122449
+        },
+        "history_n5": [
+          5,
+          5
+        ]
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5863349,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7580645161290323,
+        "xor5": 0.408163265,
+        "recent_odd5": 0.714285714
+      },
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW16-07",
+      "home": "拉科魯尼亞",
+      "away": "畢爾包",
+      "home_en": "La Coruna",
+      "away_en": "Ath Bilbao",
+      "kickoff_taipei": "2026-12-13 23:15",
+      "odds_1x2": [
+        3.19,
+        3.43,
+        2.27
+      ],
+      "odds_ou25": [
+        1.95,
+        1.87
+      ],
+      "p_market": [
+        0.2998217111875268,
+        0.2788429325621604,
+        0.42133535625031293
+      ],
+      "p_under": 0.5104712041884817,
+      "lens90_percent": [
+        29,
+        34,
+        37
+      ],
+      "baseline": "客勝",
+      "challenger": "客勝",
+      "draw_gate": false,
+      "rank": null,
+      "market": {
+        "one_x_two": "客勝",
+        "draw_research": "客勝",
+        "one_rank": null,
+        "ou_2_5": "小2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "雙",
+        "rank": null,
+        "reason": "近期單50%、XOR49.0%中性，和局27.9%及小球51.0%，弱雙。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.50853017,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.278842933,
+          "p_over": 0.489528796,
+          "p_fav": 0.421335356,
+          "xor5": 0.489795918,
+          "totalodd5": 0.5,
+          "draw5": 0.277777778,
+          "under5": 0.428571429,
+          "has5": 1,
+          "xor10": 0.486111111,
+          "totalodd10": 0.416666667,
+          "draw10": 0.357142857,
+          "under10": 0.541666667,
+          "venue_xor5": 0.510204082,
+          "market_draw_gap": 0.028842933,
+          "total_xor_gap": 0.010204082
+        },
+        "history_n5": [
+          5,
+          5
+        ]
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.51561221,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7580645161290323,
+        "xor5": 0.489795918,
+        "recent_odd5": 0.5
+      },
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW16-08",
+      "home": "皇家蘇斯達",
+      "away": "加泰",
+      "home_en": "Sociedad",
+      "away_en": "Getafe",
+      "kickoff_taipei": "2026-12-14 01:30",
+      "odds_1x2": [
+        1.57,
+        4.22,
+        5.71
+      ],
+      "odds_ou25": [
+        1.79,
+        2.02
+      ],
+      "p_market": [
+        0.6071667048830452,
+        0.2258890347550666,
+        0.1669442603618881
+      ],
+      "p_under": 0.46981627296587924,
+      "lens90_percent": [
+        51,
+        33,
+        16
+      ],
+      "baseline": "主勝",
+      "challenger": "主勝",
+      "draw_gate": false,
+      "rank": null,
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": null,
+        "ou_2_5": "大2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "單",
+        "rank": null,
+        "reason": "XOR53.1%、近期單50%、大球53.0%，弱單。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.49249784,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.225889035,
+          "p_over": 0.530183727,
+          "p_fav": 0.607166705,
+          "xor5": 0.530612245,
+          "totalodd5": 0.5,
+          "draw5": 0.166666667,
+          "under5": 0.357142857,
+          "has5": 1,
+          "xor10": 0.527777778,
+          "totalodd10": 0.625,
+          "draw10": 0.142857143,
+          "under10": 0.333333333,
+          "venue_xor5": 0.448979592,
+          "market_draw_gap": -0.024110965,
+          "total_xor_gap": 0.030612245
+        },
+        "history_n5": [
+          5,
+          5
+        ]
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5439141,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7580645161290323,
+        "xor5": 0.530612245,
+        "recent_odd5": 0.5
+      },
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW16-09",
+      "home": "皇家馬德里",
+      "away": "奧沙辛拿",
+      "home_en": "Real Madrid",
+      "away_en": "Osasuna",
+      "kickoff_taipei": "2026-12-14 04:00",
+      "odds_1x2": [
+        1.16,
+        8.53,
+        15.8
+      ],
+      "odds_ou25": [
+        1.3,
+        3.36
+      ],
+      "p_market": [
+        0.8268505884778107,
+        0.1124439252795147,
+        0.060705486242674696
+      ],
+      "p_under": 0.27896995708154504,
+      "lens90_percent": [
+        80,
+        15,
+        5
+      ],
+      "baseline": "主勝",
+      "challenger": "主勝",
+      "draw_gate": false,
+      "rank": "R2",
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": "R2",
+        "ou_2_5": "大2.5",
+        "ou_rank": "R3"
+      },
+      "A": {
+        "parity": "單",
+        "rank": null,
+        "reason": "近期單57.1%、大球72.1%、低和局11.2%偏單；XOR40.8%反向，不入A精選。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": "R3",
+        "p_odd": 0.58640913,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.112443925,
+          "p_over": 0.721030043,
+          "p_fav": 0.826850588,
+          "xor5": 0.408163265,
+          "totalodd5": 0.571428571,
+          "draw5": 0.277777778,
+          "under5": 0.5,
+          "has5": 1,
+          "xor10": 0.5,
+          "totalodd10": 0.583333333,
+          "draw10": 0.214285714,
+          "under10": 0.458333333,
+          "venue_xor5": 0.489795918,
+          "market_draw_gap": -0.137556075,
+          "total_xor_gap": 0.163265306
+        },
+        "history_n5": [
+          5,
+          5
+        ]
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.56300746,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7580645161290323,
+        "xor5": 0.408163265,
+        "recent_odd5": 0.571428571
+      },
+      "score": null
+    },
+    {
+      "match_id": "LALIGA-GW16-10",
+      "home": "愛斯賓奴",
+      "away": "切爾達",
+      "home_en": "Espanol",
+      "away_en": "Celta",
+      "kickoff_taipei": "2026-12-15 04:00",
+      "odds_1x2": [
+        2.6,
+        3.24,
+        2.82
+      ],
+      "odds_ou25": [
+        2.09,
+        1.74
+      ],
+      "p_market": [
+        0.3670458927882761,
+        0.2945430003856536,
+        0.3384111068260702
+      ],
+      "p_under": 0.5456919060052219,
+      "lens90_percent": [
+        34,
+        36,
+        30
+      ],
+      "baseline": "主勝",
+      "challenger": "和",
+      "draw_gate": true,
+      "rank": null,
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "和",
+        "one_rank": null,
+        "ou_2_5": "小2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "雙",
+        "rank": null,
+        "reason": "近期單57.1%反向；和局29.5%及小球54.6%支持弱雙。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.53217865,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.294543,
+          "p_over": 0.454308094,
+          "p_fav": 0.367045893,
+          "xor5": 0.510204082,
+          "totalodd5": 0.571428571,
+          "draw5": 0.333333333,
+          "under5": 0.5,
+          "has5": 1,
+          "xor10": 0.5,
+          "totalodd10": 0.541666667,
+          "draw10": 0.357142857,
+          "under10": 0.5,
+          "venue_xor5": 0.510204082,
+          "market_draw_gap": 0.044543,
+          "total_xor_gap": 0.06122449
+        },
+        "history_n5": [
+          5,
+          5
+        ]
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.53840256,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7580645161290323,
+        "xor5": 0.510204082,
+        "recent_odd5": 0.571428571
+      },
+      "score": null
+    }
+  ],
+  "research_lines": [
+    {
+      "id": "S1",
+      "rule": "B R1",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-04",
+          "fixture": "馬拉加 vs 巴塞隆拿",
+          "pick": "單",
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 3,
+        "n": 3
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 0,
+        "pending": 1
+      }
+    },
+    {
+      "id": "S2",
+      "rule": "C R1",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-04",
+          "fixture": "馬拉加 vs 巴塞隆拿",
+          "pick": "單",
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 3,
+        "n": 3
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 0,
+        "pending": 1
+      }
+    },
+    {
+      "id": "S3",
+      "rule": "B/C same R1 and same direction",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-04",
+          "fixture": "馬拉加 vs 巴塞隆拿",
+          "pick": "單",
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 2,
+        "n": 2
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 0,
+        "pending": 1
+      }
+    },
+    {
+      "id": "S4",
+      "rule": "A/C same R3 and same direction",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-03",
+          "fixture": "維拉利爾 vs 華歷簡奴",
+          "pick": "單",
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 3,
+        "n": 3
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 0,
+        "pending": 1
+      }
+    },
+    {
+      "id": "C13",
+      "rule": "C R1 + R3 direction",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-03",
+          "fixture": "維拉利爾 vs 華歷簡奴",
+          "pick": "單",
+          "actual": null,
+          "hit": null
+        },
+        {
+          "match_id": "LALIGA-GW16-04",
+          "fixture": "馬拉加 vs 巴塞隆拿",
+          "pick": "單",
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 6,
+        "n": 6
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 0,
+        "pending": 2
+      }
+    },
+    {
+      "id": "X13",
+      "rule": "C R1 + R3 selection, B direction",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-03",
+          "fixture": "維拉利爾 vs 華歷簡奴",
+          "pick": "單",
+          "actual": null,
+          "hit": null
+        },
+        {
+          "match_id": "LALIGA-GW16-04",
+          "fixture": "馬拉加 vs 巴塞隆拿",
+          "pick": "單",
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 6,
+        "n": 6
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 0,
+        "pending": 2
+      }
+    }
+  ],
+  "unique_research_fixture_count": 2,
+  "settlement": null,
+  "dashboard_sync": "PENDING"
+}
