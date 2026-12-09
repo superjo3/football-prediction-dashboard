@@ -1,0 +1,419 @@
+{
+  "schema": "LALIGA_RANK_RESONANCE_RESEARCH_V1",
+  "date_taipei": "2026-12-09",
+  "status": "RESEARCH_WATCH_ONLY",
+  "sources": [
+    {
+      "path": "data/pending-sync/LALIGA_GW13_20261124_SETTLEMENT_FINAL.json",
+      "blob_sha": "f74ce251d8ad02c5b98d9b42d63babd057b48957"
+    },
+    {
+      "path": "data/pending-sync/LALIGA_GW14_20261201_SETTLEMENT_FINAL.json",
+      "blob_sha": "288a91ac0c0274a81a89c8d03a8039a81f95d600"
+    },
+    {
+      "path": "data/pending-sync/LALIGA_GW15_20261208_SETTLEMENT_FINAL.json",
+      "blob_sha": "ee668e3aa47c3a8e9b605f9de81616e448ce8c24"
+    },
+    {
+      "path": "data/packages/DASHBOARD_UPDATE_PACKAGE_LALIGA_GW13_20261116_V2_REBUILT.json",
+      "blob_sha": "81fefd5df6ca7a61a325f23fef61ed3b7f8411ac"
+    }
+  ],
+  "recent": {
+    "scope": "GW13-15 archived settlements, not independently re-verified external scores in this audit",
+    "rules": [
+      {
+        "id": "S1",
+        "rule": "B.rank == R1; use B.pick",
+        "hits": 3,
+        "n": 3,
+        "picks": [
+          {
+            "gw": 13,
+            "fixture": "皇家馬德里 vs 切爾達",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 14,
+            "fixture": "皇家馬德里 vs 艾拉維斯",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 15,
+            "fixture": "巴塞隆拿 vs 切爾達",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "id": "S2",
+        "rule": "C.rank == R1; use C.pick",
+        "hits": 3,
+        "n": 3,
+        "picks": [
+          {
+            "gw": 13,
+            "fixture": "巴塞隆拿 vs 維拉利爾",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 14,
+            "fixture": "皇家馬德里 vs 艾拉維斯",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 15,
+            "fixture": "巴塞隆拿 vs 切爾達",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "id": "S3",
+        "rule": "B.rank == R1 AND C.rank == R1 AND B.pick == C.pick; use B.pick; otherwise PASS",
+        "hits": 2,
+        "n": 2,
+        "picks": [
+          {
+            "gw": 14,
+            "fixture": "皇家馬德里 vs 艾拉維斯",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 15,
+            "fixture": "巴塞隆拿 vs 切爾達",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "id": "S4",
+        "rule": "A.rank == R3 AND C.rank == R3 AND A.pick == C.pick; use A.pick; otherwise PASS",
+        "hits": 3,
+        "n": 3,
+        "picks": [
+          {
+            "gw": 13,
+            "fixture": "皇家馬德里 vs 切爾達",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 14,
+            "fixture": "艾爾切 vs 馬德里體育會",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 15,
+            "fixture": "馬德里體育會 vs 貝迪斯",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "id": "C13",
+        "rule": "C.rank in [R1,R3]; use C.pick",
+        "hits": 6,
+        "n": 6,
+        "picks": [
+          {
+            "gw": 13,
+            "fixture": "皇家馬德里 vs 切爾達",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 13,
+            "fixture": "巴塞隆拿 vs 維拉利爾",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 14,
+            "fixture": "艾爾切 vs 馬德里體育會",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 14,
+            "fixture": "皇家馬德里 vs 艾拉維斯",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 15,
+            "fixture": "巴塞隆拿 vs 切爾達",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 15,
+            "fixture": "馬德里體育會 vs 貝迪斯",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "id": "X13",
+        "rule": "C.rank in [R1,R3]; use B.pick",
+        "hits": 6,
+        "n": 6,
+        "picks": [
+          {
+            "gw": 13,
+            "fixture": "皇家馬德里 vs 切爾達",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 13,
+            "fixture": "巴塞隆拿 vs 維拉利爾",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 14,
+            "fixture": "艾爾切 vs 馬德里體育會",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 14,
+            "fixture": "皇家馬德里 vs 艾拉維斯",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 15,
+            "fixture": "巴塞隆拿 vs 切爾達",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 15,
+            "fixture": "馬德里體育會 vs 貝迪斯",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "id": "X2",
+        "rule": "C.rank == R2; use B.pick",
+        "hits": 1,
+        "n": 3,
+        "picks": [
+          {
+            "gw": 13,
+            "fixture": "桑坦德 vs 皇家蘇斯達",
+            "pick": "單",
+            "actual": "單",
+            "hit": true
+          },
+          {
+            "gw": 14,
+            "fixture": "拉科魯尼亞 vs 巴塞隆拿",
+            "pick": "單",
+            "actual": "雙",
+            "hit": false
+          },
+          {
+            "gw": 15,
+            "fixture": "畢爾包 vs 皇家馬德里",
+            "pick": "單",
+            "actual": "雙",
+            "hit": false
+          }
+        ]
+      }
+    ]
+  },
+  "historical": {
+    "scope": "1520 historical feature rows 2022-23 to 2025-26; season walk-forward B, C proxy; calendar week, not official GW; previously inspected dataset, not blind",
+    "rank": "abs margin descending, date/home/away ascending tie break",
+    "groups": 145,
+    "counts": {
+      "S1": {
+        "development": [
+          35,
+          72
+        ],
+        "later": [
+          36,
+          73
+        ],
+        "all": [
+          71,
+          145
+        ]
+      },
+      "S2": {
+        "development": [
+          41,
+          72
+        ],
+        "later": [
+          43,
+          73
+        ],
+        "all": [
+          84,
+          145
+        ]
+      },
+      "S3": {
+        "development": [
+          8,
+          9
+        ],
+        "later": [
+          9,
+          19
+        ],
+        "all": [
+          17,
+          28
+        ],
+        "season": [
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "exact_10_week": [
+          8,
+          15
+        ]
+      },
+      "S4": "NOT_TESTABLE: no historical A ranks",
+      "C_R3": {
+        "all": [
+          70,
+          141
+        ]
+      },
+      "C13": {
+        "all": [
+          154,
+          286
+        ]
+      },
+      "X13": {
+        "all": [
+          143,
+          286
+        ],
+        "later": [
+          72,
+          143
+        ]
+      },
+      "X13_disagreement": {
+        "all": [
+          31,
+          73
+        ]
+      },
+      "X2": {
+        "all": [
+          70,
+          142
+        ],
+        "later": [
+          40,
+          70
+        ]
+      }
+    },
+    "note": "Historical counts computed in separate local Python run; CSV summary and picks retained as conversation artifacts."
+  },
+  "forward": {
+    "start_gw": 16,
+    "scope": "Predeclare selector rules only; no GW16 predictions generated by this audit; append new observations after each GW; do not backdate",
+    "rules": [
+      {
+        "id": "S1",
+        "rule": "B.rank == R1; use B.pick",
+        "status": "REFERENCE_TEST"
+      },
+      {
+        "id": "S2",
+        "rule": "C.rank == R1; use C.pick",
+        "status": "REFERENCE_TEST"
+      },
+      {
+        "id": "S3",
+        "rule": "B.rank == R1 AND C.rank == R1 AND B.pick == C.pick; use B.pick; otherwise PASS",
+        "status": "WATCH_HISTORICAL_INSTABILITY"
+      },
+      {
+        "id": "S4",
+        "rule": "A.rank == R3 AND C.rank == R3 AND A.pick == C.pick; use A.pick; otherwise PASS",
+        "status": "WATCH_NO_LONG_HISTORY"
+      },
+      {
+        "id": "C13",
+        "rule": "C.rank in [R1,R3]; use C.pick",
+        "status": "REFERENCE_TEST"
+      },
+      {
+        "id": "X13",
+        "rule": "C.rank in [R1,R3]; use B.pick",
+        "status": "TEST_NEGATIVE_HISTORICAL"
+      }
+    ],
+    "max_one_pick_S3_S4_per_rule_per_gw": true,
+    "missing_rank_or_direction": "PASS; no fabricated pick",
+    "dedup_across_rules_for_combined_stats": "one physical fixture counted once; conflicting picks separate",
+    "promotion": "none; GOLD R1-only remains PASS unless independently validated 85% criterion met",
+    "original_ABC_unchanged_through_GW17": true,
+    "public_dashboard": "not changed"
+  }
+}
