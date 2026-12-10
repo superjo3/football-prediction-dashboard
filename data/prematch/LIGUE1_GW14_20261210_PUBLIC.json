@@ -1,0 +1,3392 @@
+{
+  "league": "LIGUE1",
+  "gw": 14,
+  "record_id": "LIGUE1-2026-27-GW14-20261210-FIXED-OPENPROXY",
+  "status": "PREMATCH_FROZEN_OPENPROXY_DATA_LIMITED",
+  "model": "R80 V2.1 DrawGuard / 1X2 Blend V0.1 · Fixed Runner",
+  "tracks": [
+    "原模型 Shadow",
+    "正式 sparse selector",
+    "XUAN_V1 / BASE",
+    "XUAN_V1 / BAZI",
+    "XUAN_V1 / MEIHUA",
+    "XUAN_V1 / ZIWEI",
+    "XUAN_V1 / XUAN-VOTE",
+    "XUAN_V1 / XUAN-MEAN",
+    "XUAN_V1 / CAL-BASE",
+    "XUAN_V1 / TIME-ONLY",
+    "XUAN_V1 / TIME-CONTROL",
+    "XUAN_V1 / XUAN-CAL",
+    "XUAN_V1 / TIME+XUAN",
+    "OVERLAP_V1 / BASE",
+    "OVERLAP_V1 / BAZI",
+    "OVERLAP_V1 / MEIHUA",
+    "OVERLAP_V1 / XUAN-VOTE",
+    "OVERLAP_V1 / TIME-ONLY",
+    "OVERLAP_V1 / TIME-CONTROL",
+    "OVERLAP_V1 / MARKET_ONLY",
+    "OVERLAP_V1 / OVERLAP_COUNT",
+    "OVERLAP_V1 / OVERLAP_BORDA",
+    "OVERLAP_V1 / OVERLAP_MARKET",
+    "OVERLAP_V1 / MARKET_OVERLAP",
+    "OVERLAP_V1 / TIME_OVERLAP_CONTROL",
+    "OVERLAP_V1 / BM_FIRST",
+    "OVERLAP_V1 / BV_FIRST",
+    "OVERLAP_V1 / MV_FIRST",
+    "SPARSE_EXPANSION_V1 / L0_NONE",
+    "SPARSE_EXPANSION_V1 / L0.25_NONE",
+    "SPARSE_EXPANSION_V1 / L0_VOTE2",
+    "SPARSE_EXPANSION_V1 / L0.75_VOTE2",
+    "SPARSE_EXPANSION_V1 / ASYM_1_0",
+    "SPARSE_EXPANSION_V1 / L1.5_VOTE2",
+    "SPARSE_EXPANSION_V1 / L2_VOTE2",
+    "SPARSE_EXPANSION_V1 / FORCED_STRUCT_XUAN_0",
+    "R1_ULTRA_V1 / R1_ULTRA_A",
+    "R1_ULTRA_V1 / R1_ULTRA_B"
+  ],
+  "note": "12/10 20:19（台北）封存；觀察2/5。正式大小／單雙Sparse及金選A/B均PASS。36條研究線不升級正式；代理盤非Bet365真初盤，PRE-KICK待擷取。",
+  "source": "data/prematch/LIGUE1_GW14_20261210_PUBLIC.json",
+  "raw": {
+    "record_id": "LIGUE1-2026-27-GW14-20261210-FIXED-OPENPROXY",
+    "archive_time_utc": "2026-12-10T12:19:03.765992+00:00",
+    "gw": 14,
+    "season": "2026-27",
+    "observation_round": "2/5",
+    "summary": {
+      "parity_formal_selector": "PASS_0_TRIGGERS",
+      "ou_formal_selector": "PASS_0_TRIGGERS",
+      "parity_direction_count": {
+        "odd": 3,
+        "even": 6
+      }
+    },
+    "research_forecasts": [
+      {
+        "source": "XUAN_V1",
+        "method": "BASE",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 6,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        }
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "BAZI",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          },
+          {
+            "rank": "R2",
+            "match": "Angers vs Strasbourg",
+            "pick": "單"
+          },
+          {
+            "rank": "R3",
+            "match": "Paris SG vs Paris FC",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "Top3": {
+            "hits": 3,
+            "n": 9,
+            "rate": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "MEIHUA",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Rennes vs Monaco",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Le Havre vs Le Mans",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "Top3": {
+            "hits": 4,
+            "n": 9,
+            "rate": 0.4444444444444444
+          }
+        }
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "ZIWEI",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Paris SG vs Paris FC",
+            "pick": "單"
+          },
+          {
+            "rank": "R2",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Auxerre vs Toulouse",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        }
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "XUAN-VOTE",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Auxerre vs Toulouse",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          },
+          {
+            "rank": "R3",
+            "match": "Angers vs Strasbourg",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 3,
+            "n": 6,
+            "rate": 0.5
+          },
+          "Top3": {
+            "hits": 5,
+            "n": 9,
+            "rate": 0.5555555555555556
+          }
+        }
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "XUAN-MEAN",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Paris SG vs Paris FC",
+            "pick": "單"
+          },
+          {
+            "rank": "R2",
+            "match": "Auxerre vs Toulouse",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "Top3": {
+            "hits": 4,
+            "n": 9,
+            "rate": 0.4444444444444444
+          }
+        }
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "CAL-BASE",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 6,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        }
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "TIME-ONLY",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Auxerre vs Toulouse",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R2": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 4,
+            "n": 6,
+            "rate": 0.6666666666666666
+          },
+          "Top3": {
+            "hits": 5,
+            "n": 9,
+            "rate": 0.5555555555555556
+          }
+        }
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "TIME-CONTROL",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "Top3": {
+            "hits": 3,
+            "n": 9,
+            "rate": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "XUAN-CAL",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Paris SG vs Paris FC",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        }
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "TIME+XUAN",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Auxerre vs Toulouse",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "BASE",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 6,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "BAZI",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          },
+          {
+            "rank": "R2",
+            "match": "Angers vs Strasbourg",
+            "pick": "單"
+          },
+          {
+            "rank": "R3",
+            "match": "Paris SG vs Paris FC",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "Top3": {
+            "hits": 3,
+            "n": 9,
+            "rate": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "MEIHUA",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Rennes vs Monaco",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Le Havre vs Le Mans",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "Top3": {
+            "hits": 4,
+            "n": 9,
+            "rate": 0.4444444444444444
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "XUAN-VOTE",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Auxerre vs Toulouse",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          },
+          {
+            "rank": "R3",
+            "match": "Angers vs Strasbourg",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 3,
+            "n": 6,
+            "rate": 0.5
+          },
+          "Top3": {
+            "hits": 5,
+            "n": 9,
+            "rate": 0.5555555555555556
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "TIME-ONLY",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Auxerre vs Toulouse",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R2": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 4,
+            "n": 6,
+            "rate": 0.6666666666666666
+          },
+          "Top3": {
+            "hits": 5,
+            "n": 9,
+            "rate": 0.5555555555555556
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "TIME-CONTROL",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "Top3": {
+            "hits": 3,
+            "n": 9,
+            "rate": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "MARKET_ONLY",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Le Havre vs Le Mans",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "OVERLAP_COUNT",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          },
+          {
+            "rank": "R2",
+            "match": "Angers vs Strasbourg",
+            "pick": "單"
+          },
+          {
+            "rank": "R3",
+            "match": "Rennes vs Monaco",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 4,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "OVERLAP_BORDA",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          },
+          {
+            "rank": "R2",
+            "match": "Angers vs Strasbourg",
+            "pick": "單"
+          },
+          {
+            "rank": "R3",
+            "match": "Rennes vs Monaco",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 4,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "OVERLAP_MARKET",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Angers vs Strasbourg",
+            "pick": "單"
+          },
+          {
+            "rank": "R2",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          },
+          {
+            "rank": "R3",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "MARKET_OVERLAP",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Le Havre vs Le Mans",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "TIME_OVERLAP_CONTROL",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          },
+          {
+            "rank": "R3",
+            "match": "Brest vs Troyes",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "BM_FIRST",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Rennes vs Monaco",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          },
+          {
+            "rank": "R3",
+            "match": "Paris SG vs Paris FC",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 4,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 6,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "BV_FIRST",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          },
+          {
+            "rank": "R2",
+            "match": "Angers vs Strasbourg",
+            "pick": "單"
+          },
+          {
+            "rank": "R3",
+            "match": "Auxerre vs Toulouse",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 4,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 6,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "MV_FIRST",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Auxerre vs Toulouse",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Rennes vs Monaco",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Nice vs Lens",
+            "pick": "單"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R3": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L0_NONE",
+        "predictions": [],
+        "status": "PASS",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L0.25_NONE",
+        "predictions": [],
+        "status": "PASS",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L0_VOTE2",
+        "predictions": [],
+        "status": "PASS",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L0.75_VOTE2",
+        "predictions": [],
+        "status": "PASS",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "ASYM_1_0",
+        "predictions": [],
+        "status": "PASS",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L1.5_VOTE2",
+        "predictions": [],
+        "status": "PASS",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 1,
+            "rate": 1
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L2_VOTE2",
+        "predictions": [],
+        "status": "PASS",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 1,
+            "rate": 1
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "FORCED_STRUCT_XUAN_0",
+        "predictions": [
+          {
+            "rank": "R1",
+            "match": "Nice vs Lens",
+            "pick": "雙"
+          },
+          {
+            "rank": "R2",
+            "match": "Le Havre vs Le Mans",
+            "pick": "雙"
+          },
+          {
+            "rank": "R3",
+            "match": "Lyon vs Marseille",
+            "pick": "雙"
+          }
+        ],
+        "status": "SELECTED",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R3": {
+            "hits": 2,
+            "n": 2,
+            "rate": 1
+          },
+          "Top3": {
+            "hits": 3,
+            "n": 6,
+            "rate": 0.5
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "R1_ULTRA_V1",
+        "method": "R1_ULTRA_A",
+        "predictions": [],
+        "status": "PASS",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        }
+      },
+      {
+        "source": "R1_ULTRA_V1",
+        "method": "R1_ULTRA_B",
+        "predictions": [],
+        "status": "PASS",
+        "strict_forward_before_gw14": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        }
+      }
+    ],
+    "strict_forward_before_gw14": {
+      "1x2": {
+        "R1": {
+          "hits": 5,
+          "n": 5,
+          "rate": 1
+        },
+        "R2": {
+          "hits": 3,
+          "n": 5,
+          "rate": 0.6
+        },
+        "R3": {
+          "hits": 3,
+          "n": 5,
+          "rate": 0.6
+        },
+        "R1+R2": {
+          "hits": 8,
+          "n": 10,
+          "rate": 0.8
+        },
+        "R1+R2+R3": {
+          "hits": 11,
+          "n": 15,
+          "rate": 0.7333333333333333
+        }
+      },
+      "ou25_relative": {
+        "R1": {
+          "hits": 5,
+          "n": 9,
+          "rate": 0.5555555555555556
+        },
+        "R2": {
+          "hits": 8,
+          "n": 9,
+          "rate": 0.8888888888888888
+        },
+        "R3": {
+          "hits": 2,
+          "n": 5,
+          "rate": 0.4
+        },
+        "R1+R2": {
+          "hits": 13,
+          "n": 18,
+          "rate": 0.7222222222222222
+        },
+        "R1+R2+R3_since_GW9": {
+          "hits": 8,
+          "n": 15,
+          "rate": 0.5333333333333333
+        }
+      },
+      "parity_shadow": {
+        "R1": {
+          "hits": 3,
+          "n": 9,
+          "rate": 0.3333333333333333
+        },
+        "R2": {
+          "hits": 4,
+          "n": 9,
+          "rate": 0.4444444444444444
+        },
+        "R3": {
+          "hits": 4,
+          "n": 5,
+          "rate": 0.8
+        },
+        "R1+R2": {
+          "hits": 7,
+          "n": 18,
+          "rate": 0.3888888888888889
+        },
+        "R1+R2+R3_since_GW9": {
+          "hits": 7,
+          "n": 15,
+          "rate": 0.4666666666666667
+        }
+      }
+    },
+    "previous_gold": {
+      "A": {
+        "historical_evaluation": "15/15",
+        "forward": "0/1"
+      },
+      "B": {
+        "historical_evaluation": "17/18",
+        "forward": "0/1"
+      },
+      "B_only": {
+        "forward": "0/0",
+        "status": "PASS"
+      }
+    },
+    "draw_selector": {
+      "method": "DRAW_SELECTOR_V1",
+      "picks": [
+        {
+          "match": "Lorient vs Lille",
+          "pick": "和局",
+          "rank": "R1",
+          "blend_d": 0.30634734376073736,
+          "dc_pD": 0.31317566082533
+        }
+      ],
+      "previous_forward": "0/1",
+      "historical": "22/46"
+    },
+    "integrity": {
+      "input_sha256": "8134e05b657948f55a59a669e18b77d54f2bafcc7d30c1dd88f7e83443747d94",
+      "manifest_sha256": "84e72100966a253a56683e3d1c9c6793c7037db1114c636fafbed49b613dcd38",
+      "official_two_run_byte_identical": true,
+      "no_model_change": true
+    },
+    "source_and_cutoff": {
+      "prediction_cutoff_utc": "2026-12-10T12:19:03.765992+00:00",
+      "first_kickoff_utc": "2026-12-11T19:45:00Z",
+      "fixture_source": "https://totalodds.co.uk/ligue-1/fixtures?matchweek=14",
+      "market_note": "CACHED_OPENPROXY_CURRENT_NOT_BET365_NOT_LIVE; Rennes OU25 mixed SingleBet reference",
+      "history_through_gw": 13
+    }
+  },
+  "rows": [
+    {
+      "match_id": "LIGUE1-2026-27-GW14-01",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "fixture": "歐塞爾 vs 圖盧茲",
+      "kickoff_utc": "2026-12-11T19:45:00Z",
+      "kickoff_taipei": "2026-12-12 03:45",
+      "one": {
+        "pick": "客勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "draw_research": null,
+      "tracks": {
+        "原模型 Shadow": {
+          "pick": "雙",
+          "rank": null
+        },
+        "正式 sparse selector": {
+          "pick": null,
+          "rank": null
+        },
+        "XUAN_V1 / BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / ZIWEI": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "XUAN_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "XUAN_V1 / XUAN-MEAN": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "XUAN_V1 / CAL-BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "XUAN_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-CAL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME+XUAN": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "OVERLAP_V1 / BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "OVERLAP_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "OVERLAP_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_COUNT": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_BORDA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_MARKET": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_OVERLAP": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME_OVERLAP_CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BM_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BV_FIRST": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "OVERLAP_V1 / MV_FIRST": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "SPARSE_EXPANSION_V1 / L0_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.25_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.75_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / ASYM_1_0": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L1.5_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L2_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / FORCED_STRUCT_XUAN_0": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_A": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_B": {
+          "pick": null,
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 4.27,
+          "draw": 3.83,
+          "away": 1.862
+        },
+        "OU25": {
+          "over": 1.833,
+          "under": 2.07
+        },
+        "AH": {
+          "line_home": 0.5,
+          "home": 2.05,
+          "away": 1.862
+        }
+      },
+      "market_note": "Pinnacle快取代理，非同步，PRE-KICK缺"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW14-02",
+      "home": "Paris SG",
+      "away": "Paris FC",
+      "fixture": "巴黎聖日耳曼 vs 巴黎FC",
+      "kickoff_utc": "2026-12-12T16:15:00Z",
+      "kickoff_taipei": "2026-12-13 00:15",
+      "one": {
+        "pick": "主勝",
+        "rank": 1
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": 1
+      },
+      "draw_research": null,
+      "tracks": {
+        "原模型 Shadow": {
+          "pick": "單",
+          "rank": null
+        },
+        "正式 sparse selector": {
+          "pick": null,
+          "rank": null
+        },
+        "XUAN_V1 / BASE": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / BAZI": {
+          "pick": "單",
+          "rank": 3
+        },
+        "XUAN_V1 / MEIHUA": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / ZIWEI": {
+          "pick": "單",
+          "rank": 1
+        },
+        "XUAN_V1 / XUAN-VOTE": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-MEAN": {
+          "pick": "單",
+          "rank": 1
+        },
+        "XUAN_V1 / CAL-BASE": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-ONLY": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-CONTROL": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-CAL": {
+          "pick": "單",
+          "rank": 3
+        },
+        "XUAN_V1 / TIME+XUAN": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / BASE": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / BAZI": {
+          "pick": "單",
+          "rank": 3
+        },
+        "OVERLAP_V1 / MEIHUA": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / XUAN-VOTE": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-ONLY": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-CONTROL": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_ONLY": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_COUNT": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_BORDA": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_MARKET": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_OVERLAP": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME_OVERLAP_CONTROL": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / BM_FIRST": {
+          "pick": "單",
+          "rank": 3
+        },
+        "OVERLAP_V1 / BV_FIRST": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / MV_FIRST": {
+          "pick": "單",
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.25_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.75_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / ASYM_1_0": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L1.5_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L2_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / FORCED_STRUCT_XUAN_0": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_A": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_B": {
+          "pick": null,
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 1.444,
+          "draw": 5.4,
+          "away": 6.36
+        },
+        "OU25": {
+          "over": 1.478,
+          "under": 2.69
+        },
+        "AH": {
+          "line_home": -1.25,
+          "home": 1.925,
+          "away": 1.98
+        }
+      },
+      "market_note": "Pinnacle快取代理，非同步，PRE-KICK缺"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW14-03",
+      "home": "Nice",
+      "away": "Lens",
+      "fixture": "尼斯 vs 朗斯",
+      "kickoff_utc": "2026-12-12T19:45:00Z",
+      "kickoff_taipei": "2026-12-13 03:45",
+      "one": {
+        "pick": "主勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "draw_research": null,
+      "tracks": {
+        "原模型 Shadow": {
+          "pick": "單",
+          "rank": 3
+        },
+        "正式 sparse selector": {
+          "pick": null,
+          "rank": null
+        },
+        "XUAN_V1 / BASE": {
+          "pick": "單",
+          "rank": 3
+        },
+        "XUAN_V1 / BAZI": {
+          "pick": "單",
+          "rank": 1
+        },
+        "XUAN_V1 / MEIHUA": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / ZIWEI": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-VOTE": {
+          "pick": "單",
+          "rank": 2
+        },
+        "XUAN_V1 / XUAN-MEAN": {
+          "pick": "單",
+          "rank": 3
+        },
+        "XUAN_V1 / CAL-BASE": {
+          "pick": "單",
+          "rank": 3
+        },
+        "XUAN_V1 / TIME-ONLY": {
+          "pick": "單",
+          "rank": 3
+        },
+        "XUAN_V1 / TIME-CONTROL": {
+          "pick": "單",
+          "rank": 3
+        },
+        "XUAN_V1 / XUAN-CAL": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / TIME+XUAN": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / BASE": {
+          "pick": "單",
+          "rank": 3
+        },
+        "OVERLAP_V1 / BAZI": {
+          "pick": "單",
+          "rank": 1
+        },
+        "OVERLAP_V1 / MEIHUA": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / XUAN-VOTE": {
+          "pick": "單",
+          "rank": 2
+        },
+        "OVERLAP_V1 / TIME-ONLY": {
+          "pick": "單",
+          "rank": 3
+        },
+        "OVERLAP_V1 / TIME-CONTROL": {
+          "pick": "單",
+          "rank": 3
+        },
+        "OVERLAP_V1 / MARKET_ONLY": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_COUNT": {
+          "pick": "單",
+          "rank": 1
+        },
+        "OVERLAP_V1 / OVERLAP_BORDA": {
+          "pick": "單",
+          "rank": 1
+        },
+        "OVERLAP_V1 / OVERLAP_MARKET": {
+          "pick": "單",
+          "rank": 2
+        },
+        "OVERLAP_V1 / MARKET_OVERLAP": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME_OVERLAP_CONTROL": {
+          "pick": "單",
+          "rank": 2
+        },
+        "OVERLAP_V1 / BM_FIRST": {
+          "pick": "單",
+          "rank": 2
+        },
+        "OVERLAP_V1 / BV_FIRST": {
+          "pick": "單",
+          "rank": 1
+        },
+        "OVERLAP_V1 / MV_FIRST": {
+          "pick": "單",
+          "rank": 3
+        },
+        "SPARSE_EXPANSION_V1 / L0_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.25_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.75_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / ASYM_1_0": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L1.5_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L2_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / FORCED_STRUCT_XUAN_0": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_A": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_B": {
+          "pick": null,
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 2.36,
+          "draw": 3.67,
+          "away": 2.99
+        },
+        "OU25": {
+          "over": 1.649,
+          "under": 2.33
+        },
+        "AH": {
+          "line_home": -0.25,
+          "home": 2.06,
+          "away": 1.854
+        }
+      },
+      "market_note": "Pinnacle快取代理，非同步，PRE-KICK缺"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW14-04",
+      "home": "Le Havre",
+      "away": "Le Mans",
+      "fixture": "勒阿弗爾 vs 勒芒",
+      "kickoff_utc": "2026-12-12T19:45:00Z",
+      "kickoff_taipei": "2026-12-13 03:45",
+      "one": {
+        "pick": "客勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "draw_research": null,
+      "tracks": {
+        "原模型 Shadow": {
+          "pick": "雙",
+          "rank": null
+        },
+        "正式 sparse selector": {
+          "pick": null,
+          "rank": null
+        },
+        "XUAN_V1 / BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "XUAN_V1 / ZIWEI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-MEAN": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / CAL-BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-CAL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME+XUAN": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "OVERLAP_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_ONLY": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "OVERLAP_V1 / OVERLAP_COUNT": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_BORDA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_MARKET": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_OVERLAP": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "OVERLAP_V1 / TIME_OVERLAP_CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BM_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BV_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MV_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.25_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.75_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / ASYM_1_0": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L1.5_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L2_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / FORCED_STRUCT_XUAN_0": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_A": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_B": {
+          "pick": null,
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 2.78,
+          "draw": 3.49,
+          "away": 2.6
+        },
+        "OU25": {
+          "over": 1.819,
+          "under": 2.06
+        },
+        "AH": {
+          "line_home": 0,
+          "home": 2.02,
+          "away": 1.884
+        }
+      },
+      "market_note": "Pinnacle快取代理，非同步，PRE-KICK缺"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW14-05",
+      "home": "Brest",
+      "away": "Troyes",
+      "fixture": "布雷斯特 vs 特魯瓦",
+      "kickoff_utc": "2026-12-12T19:45:00Z",
+      "kickoff_taipei": "2026-12-13 03:45",
+      "one": {
+        "pick": "主勝",
+        "rank": 2
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "draw_research": null,
+      "tracks": {
+        "原模型 Shadow": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "正式 sparse selector": {
+          "pick": null,
+          "rank": null
+        },
+        "XUAN_V1 / BASE": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "XUAN_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "XUAN_V1 / ZIWEI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-MEAN": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / CAL-BASE": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "XUAN_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "XUAN_V1 / XUAN-CAL": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "XUAN_V1 / TIME+XUAN": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "OVERLAP_V1 / BASE": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "OVERLAP_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "OVERLAP_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "OVERLAP_V1 / MARKET_ONLY": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "OVERLAP_V1 / OVERLAP_COUNT": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_BORDA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_MARKET": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "OVERLAP_V1 / MARKET_OVERLAP": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "OVERLAP_V1 / TIME_OVERLAP_CONTROL": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "OVERLAP_V1 / BM_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BV_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MV_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.25_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.75_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / ASYM_1_0": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L1.5_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L2_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / FORCED_STRUCT_XUAN_0": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_A": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_B": {
+          "pick": null,
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 1.775,
+          "draw": 3.97,
+          "away": 4.6
+        },
+        "OU25": {
+          "over": 1.84,
+          "under": 2.06
+        },
+        "AH": {
+          "line_home": -0.75,
+          "home": 2,
+          "away": 1.892
+        }
+      },
+      "market_note": "Pinnacle快取代理，非同步，PRE-KICK缺"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW14-06",
+      "home": "Angers",
+      "away": "Strasbourg",
+      "fixture": "昂熱 vs 史特拉斯堡",
+      "kickoff_utc": "2026-12-12T19:45:00Z",
+      "kickoff_taipei": "2026-12-13 03:45",
+      "one": {
+        "pick": "客勝",
+        "rank": 3
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "draw_research": null,
+      "tracks": {
+        "原模型 Shadow": {
+          "pick": "單",
+          "rank": null
+        },
+        "正式 sparse selector": {
+          "pick": null,
+          "rank": null
+        },
+        "XUAN_V1 / BASE": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / BAZI": {
+          "pick": "單",
+          "rank": 2
+        },
+        "XUAN_V1 / MEIHUA": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / ZIWEI": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-VOTE": {
+          "pick": "單",
+          "rank": 3
+        },
+        "XUAN_V1 / XUAN-MEAN": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / CAL-BASE": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-ONLY": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-CONTROL": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-CAL": {
+          "pick": "單",
+          "rank": null
+        },
+        "XUAN_V1 / TIME+XUAN": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / BASE": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / BAZI": {
+          "pick": "單",
+          "rank": 2
+        },
+        "OVERLAP_V1 / MEIHUA": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / XUAN-VOTE": {
+          "pick": "單",
+          "rank": 3
+        },
+        "OVERLAP_V1 / TIME-ONLY": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-CONTROL": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_ONLY": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_COUNT": {
+          "pick": "單",
+          "rank": 2
+        },
+        "OVERLAP_V1 / OVERLAP_BORDA": {
+          "pick": "單",
+          "rank": 2
+        },
+        "OVERLAP_V1 / OVERLAP_MARKET": {
+          "pick": "單",
+          "rank": 1
+        },
+        "OVERLAP_V1 / MARKET_OVERLAP": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME_OVERLAP_CONTROL": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / BM_FIRST": {
+          "pick": "單",
+          "rank": null
+        },
+        "OVERLAP_V1 / BV_FIRST": {
+          "pick": "單",
+          "rank": 2
+        },
+        "OVERLAP_V1 / MV_FIRST": {
+          "pick": "單",
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.25_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.75_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / ASYM_1_0": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L1.5_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L2_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / FORCED_STRUCT_XUAN_0": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_A": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_B": {
+          "pick": null,
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 3.98,
+          "draw": 3.83,
+          "away": 1.925
+        },
+        "OU25": {
+          "over": 1.709,
+          "under": 2.23
+        },
+        "AH": {
+          "line_home": 0.5,
+          "home": 1.98,
+          "away": 1.925
+        }
+      },
+      "market_note": "Pinnacle快取代理，非同步，PRE-KICK缺"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW14-07",
+      "home": "Lorient",
+      "away": "Lille",
+      "fixture": "洛里昂 vs 里爾",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
+      "kickoff_taipei": "2026-12-13 22:00",
+      "one": {
+        "pick": "客勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": 2
+      },
+      "draw_research": {
+        "pick": "和局",
+        "rank": 1
+      },
+      "tracks": {
+        "原模型 Shadow": {
+          "pick": "雙",
+          "rank": null
+        },
+        "正式 sparse selector": {
+          "pick": null,
+          "rank": null
+        },
+        "XUAN_V1 / BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / ZIWEI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-MEAN": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / CAL-BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-CAL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME+XUAN": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_COUNT": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_BORDA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_MARKET": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_OVERLAP": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME_OVERLAP_CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BM_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BV_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MV_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.25_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.75_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / ASYM_1_0": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L1.5_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L2_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / FORCED_STRUCT_XUAN_0": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_A": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_B": {
+          "pick": null,
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 3.06,
+          "draw": 3.2,
+          "away": 2.56
+        },
+        "OU25": {
+          "over": 2.52,
+          "under": 1.564
+        },
+        "AH": {
+          "line_home": 0,
+          "home": 2.15,
+          "away": 1.793
+        }
+      },
+      "market_note": "Pinnacle快取代理，非同步，PRE-KICK缺"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW14-08",
+      "home": "Rennes",
+      "away": "Monaco",
+      "fixture": "雷恩 vs 摩納哥",
+      "kickoff_utc": "2026-12-13T16:15:00Z",
+      "kickoff_taipei": "2026-12-14 00:15",
+      "one": {
+        "pick": "主勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": 3
+      },
+      "draw_research": null,
+      "tracks": {
+        "原模型 Shadow": {
+          "pick": "雙",
+          "rank": null
+        },
+        "正式 sparse selector": {
+          "pick": null,
+          "rank": null
+        },
+        "XUAN_V1 / BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "XUAN_V1 / ZIWEI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-MEAN": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / CAL-BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-CAL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / TIME+XUAN": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BASE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "OVERLAP_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_ONLY": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_COUNT": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "OVERLAP_V1 / OVERLAP_BORDA": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "OVERLAP_V1 / OVERLAP_MARKET": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_OVERLAP": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME_OVERLAP_CONTROL": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BM_FIRST": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "OVERLAP_V1 / BV_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MV_FIRST": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "SPARSE_EXPANSION_V1 / L0_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.25_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.75_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / ASYM_1_0": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L1.5_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L2_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / FORCED_STRUCT_XUAN_0": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_A": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_B": {
+          "pick": null,
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 2.51,
+          "draw": 3.73,
+          "away": 2.75
+        },
+        "OU25": {
+          "over": 1.62,
+          "under": 2.3
+        },
+        "AH": {
+          "line_home": 0,
+          "home": 1.862,
+          "away": 2.05
+        }
+      },
+      "market_note": "Pinnacle快取；OU25為SingleBet所列Bet365代理"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW14-09",
+      "home": "Lyon",
+      "away": "Marseille",
+      "fixture": "里昂 vs 馬賽",
+      "kickoff_utc": "2026-12-13T19:45:00Z",
+      "kickoff_taipei": "2026-12-14 03:45",
+      "one": {
+        "pick": "主勝",
+        "rank": null
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null
+      },
+      "draw_research": null,
+      "tracks": {
+        "原模型 Shadow": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "正式 sparse selector": {
+          "pick": null,
+          "rank": null
+        },
+        "XUAN_V1 / BASE": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "XUAN_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / ZIWEI": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "XUAN_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / XUAN-MEAN": {
+          "pick": "雙",
+          "rank": null
+        },
+        "XUAN_V1 / CAL-BASE": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "XUAN_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "XUAN_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "XUAN_V1 / XUAN-CAL": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "XUAN_V1 / TIME+XUAN": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "OVERLAP_V1 / BASE": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "OVERLAP_V1 / BAZI": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MEIHUA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / XUAN-VOTE": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / TIME-ONLY": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "OVERLAP_V1 / TIME-CONTROL": {
+          "pick": "雙",
+          "rank": 2
+        },
+        "OVERLAP_V1 / MARKET_ONLY": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "OVERLAP_V1 / OVERLAP_COUNT": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_BORDA": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / OVERLAP_MARKET": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MARKET_OVERLAP": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "OVERLAP_V1 / TIME_OVERLAP_CONTROL": {
+          "pick": "雙",
+          "rank": 1
+        },
+        "OVERLAP_V1 / BM_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / BV_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "OVERLAP_V1 / MV_FIRST": {
+          "pick": "雙",
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.25_NONE": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L0.75_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / ASYM_1_0": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L1.5_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / L2_VOTE2": {
+          "pick": null,
+          "rank": null
+        },
+        "SPARSE_EXPANSION_V1 / FORCED_STRUCT_XUAN_0": {
+          "pick": "雙",
+          "rank": 3
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_A": {
+          "pick": null,
+          "rank": null
+        },
+        "R1_ULTRA_V1 / R1_ULTRA_B": {
+          "pick": null,
+          "rank": null
+        }
+      },
+      "market": {
+        "1X2": {
+          "home": 2.15,
+          "draw": 3.69,
+          "away": 3.38
+        },
+        "OU25": {
+          "over": 1.719,
+          "under": 2.21
+        },
+        "AH": {
+          "line_home": -0.25,
+          "home": 1.877,
+          "away": 2.03
+        }
+      },
+      "market_note": "Pinnacle快取代理，非同步，PRE-KICK缺"
+    }
+  ]
+}
