@@ -1,0 +1,3848 @@
+{
+  "schema": "DASHBOARD_UPDATE_PACKAGE_V1",
+  "schema_version": "1.2",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "gw": 13,
+  "record_id": "LIGUE1-2026-27-GW13-20261130-FIXED-OPENPROXY",
+  "archive_time_utc": "2026-11-30T09:37:38.300897+00:00",
+  "status": "PREMATCH_FROZEN_OPENPROXY_DATA_LIMITED",
+  "dashboard_sync": "PENDING",
+  "observation_round": "1/5",
+  "model": {
+    "1x2": "LIGUE1-1X2-BLEND-V0.1-FROZEN",
+    "ou_parity": "LIGUE1-R80-V2.1-DRAWGUARD-FROZEN",
+    "runner": "LIGUE1-FIXED-RUNNER-V1-20261113",
+    "official_model_change": "NONE"
+  },
+  "predictions": [
+    {
+      "away": "Paris SG",
+      "black_swan_score": "1-1",
+      "black_swan_selected": false,
+      "blend_a": 0.6180743544583014,
+      "blend_d": 0.19994447473911492,
+      "blend_h": 0.18198117080258353,
+      "blend_margin": 0.41812987971918647,
+      "dc_p00": 0.0361427116010942,
+      "dc_p11": 0.09247581025377775,
+      "dc_p22": 0.06091442991596434,
+      "dc_pA": 0.574529302506656,
+      "dc_pD": 0.21177981787623631,
+      "dc_pH": 0.21369087961710753,
+      "deep_draw": true,
+      "draw_risk": false,
+      "gray_zone": false,
+      "high_entropy": false,
+      "home": "Toulouse",
+      "kickoff_utc": "2026-12-04T19:45:00+00:00",
+      "match_id": "LIGUE1-2026-27-GW13-01",
+      "ou_formal_rank": null,
+      "ou_formal_selected": false,
+      "ou_prob_over": 0.6572548359905257,
+      "parity_formal_pick": null,
+      "parity_formal_rank": null,
+      "parity_formal_selected": false,
+      "parity_prob_odd": 0.4973334196887871,
+      "pick_1x2": "客勝",
+      "pick_ou25": "大2.5",
+      "pick_parity_base": "雙",
+      "rank_1x2": null,
+      "rank_ou25_relative": "R1",
+      "rank_parity_shadow": "R3",
+      "selected_1x2_gt_1_80": false,
+      "selected_1x2_odds": 1.518,
+      "selected_ou25_gt_1_80": false,
+      "selected_ou25_odds": 1.444,
+      "strong_draw": false
+    },
+    {
+      "away": "Auxerre",
+      "black_swan_score": "1-1",
+      "black_swan_selected": false,
+      "blend_a": 0.17136040589006643,
+      "blend_d": 0.2361812012284395,
+      "blend_h": 0.592458392881494,
+      "blend_margin": 0.35627719165305455,
+      "dc_p00": 0.08469777068102406,
+      "dc_p11": 0.11855717755511569,
+      "dc_p22": 0.04040903920315257,
+      "dc_pA": 0.18128441484157704,
+      "dc_pD": 0.25067069400806075,
+      "dc_pH": 0.5680448911503622,
+      "deep_draw": true,
+      "draw_risk": false,
+      "gray_zone": false,
+      "high_entropy": false,
+      "home": "Lille",
+      "kickoff_utc": "2026-12-05T16:15:00+00:00",
+      "match_id": "LIGUE1-2026-27-GW13-02",
+      "ou_formal_rank": null,
+      "ou_formal_selected": false,
+      "ou_prob_over": 0.5197626839413714,
+      "parity_formal_pick": null,
+      "parity_formal_rank": null,
+      "parity_formal_selected": false,
+      "parity_prob_odd": 0.501085051711989,
+      "pick_1x2": "主勝",
+      "pick_ou25": "大2.5",
+      "pick_parity_base": "單",
+      "rank_1x2": null,
+      "rank_ou25_relative": null,
+      "rank_parity_shadow": null,
+      "selected_1x2_gt_1_80": false,
+      "selected_1x2_odds": 1.602,
+      "selected_ou25_gt_1_80": true,
+      "selected_ou25_odds": 1.877,
+      "strong_draw": false
+    },
+    {
+      "away": "Le Havre",
+      "black_swan_score": "1-1",
+      "black_swan_selected": false,
+      "blend_a": 0.16260199891079707,
+      "blend_d": 0.20296088746841573,
+      "blend_h": 0.634437113620787,
+      "blend_margin": 0.4314762261523713,
+      "dc_p00": 0.06095048524258683,
+      "dc_p11": 0.11592572219263514,
+      "dc_p22": 0.05497877081259819,
+      "dc_pA": 0.24029667451395534,
+      "dc_pD": 0.2456044341503723,
+      "dc_pH": 0.5140988913356723,
+      "deep_draw": false,
+      "draw_risk": false,
+      "gray_zone": false,
+      "high_entropy": false,
+      "home": "Lens",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "match_id": "LIGUE1-2026-27-GW13-03",
+      "ou_formal_rank": null,
+      "ou_formal_selected": false,
+      "ou_prob_over": 0.6301999752139984,
+      "parity_formal_pick": null,
+      "parity_formal_rank": null,
+      "parity_formal_selected": false,
+      "parity_prob_odd": 0.500667684234544,
+      "pick_1x2": "主勝",
+      "pick_ou25": "大2.5",
+      "pick_parity_base": "單",
+      "rank_1x2": "R2",
+      "rank_ou25_relative": "R3",
+      "rank_parity_shadow": null,
+      "selected_1x2_gt_1_80": false,
+      "selected_1x2_odds": 1.408,
+      "selected_ou25_gt_1_80": false,
+      "selected_ou25_odds": 1.549,
+      "strong_draw": false
+    },
+    {
+      "away": "Angers",
+      "black_swan_score": "1-1",
+      "black_swan_selected": false,
+      "blend_a": 0.1133799206987302,
+      "blend_d": 0.1784055185591319,
+      "blend_h": 0.7082145607421378,
+      "blend_margin": 0.529809042183006,
+      "dc_p00": 0.07575923795488536,
+      "dc_p11": 0.11002005392404345,
+      "dc_p22": 0.03900043305695829,
+      "dc_pA": 0.15417178791781164,
+      "dc_pD": 0.23183866887584806,
+      "dc_pH": 0.6139895432063402,
+      "deep_draw": false,
+      "draw_risk": false,
+      "gray_zone": false,
+      "high_entropy": false,
+      "home": "Monaco",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "match_id": "LIGUE1-2026-27-GW13-04",
+      "ou_formal_rank": null,
+      "ou_formal_selected": false,
+      "ou_prob_over": 0.643076624986082,
+      "parity_formal_pick": null,
+      "parity_formal_rank": null,
+      "parity_formal_selected": false,
+      "parity_prob_odd": 0.5012631702641717,
+      "pick_1x2": "主勝",
+      "pick_ou25": "大2.5",
+      "pick_parity_base": "單",
+      "rank_1x2": "R1",
+      "rank_ou25_relative": "R2",
+      "rank_parity_shadow": null,
+      "selected_1x2_gt_1_80": false,
+      "selected_1x2_odds": 1.29,
+      "selected_ou25_gt_1_80": false,
+      "selected_ou25_odds": 1.518,
+      "strong_draw": false
+    },
+    {
+      "away": "Le Mans",
+      "black_swan_score": "1-1",
+      "black_swan_selected": false,
+      "blend_a": 0.15713792705259944,
+      "blend_d": 0.21004499857695344,
+      "blend_h": 0.632817074370447,
+      "blend_margin": 0.4227720757934935,
+      "dc_p00": 0.05962619010789518,
+      "dc_p11": 0.10926595488903874,
+      "dc_p22": 0.04976267304768224,
+      "dc_pA": 0.19034576190143315,
+      "dc_pD": 0.2305450079374381,
+      "dc_pH": 0.5791092301611287,
+      "deep_draw": false,
+      "draw_risk": false,
+      "gray_zone": false,
+      "high_entropy": false,
+      "home": "Paris FC",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "match_id": "LIGUE1-2026-27-GW13-05",
+      "ou_formal_rank": null,
+      "ou_formal_selected": false,
+      "ou_prob_over": 0.5771725997945949,
+      "parity_formal_pick": null,
+      "parity_formal_rank": null,
+      "parity_formal_selected": false,
+      "parity_prob_odd": 0.5045056175536939,
+      "pick_1x2": "主勝",
+      "pick_ou25": "大2.5",
+      "pick_parity_base": "單",
+      "rank_1x2": "R3",
+      "rank_ou25_relative": null,
+      "rank_parity_shadow": "R2",
+      "selected_1x2_gt_1_80": false,
+      "selected_1x2_odds": 1.473,
+      "selected_ou25_gt_1_80": false,
+      "selected_ou25_odds": 1.641,
+      "strong_draw": false
+    },
+    {
+      "away": "Lorient",
+      "black_swan_score": "1-1",
+      "black_swan_selected": false,
+      "blend_a": 0.29094779295157586,
+      "blend_d": 0.2784678844972297,
+      "blend_h": 0.4305843225511943,
+      "blend_margin": 0.13963652959961842,
+      "dc_p00": 0.08786229996089912,
+      "dc_p11": 0.1340557141162011,
+      "dc_p22": 0.050098906686327944,
+      "dc_pA": 0.37112207177154455,
+      "dc_pD": 0.2816260645450276,
+      "dc_pH": 0.34725186368342775,
+      "deep_draw": false,
+      "draw_risk": true,
+      "gray_zone": true,
+      "high_entropy": false,
+      "home": "Strasbourg",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "match_id": "LIGUE1-2026-27-GW13-06",
+      "ou_formal_rank": null,
+      "ou_formal_selected": false,
+      "ou_prob_over": 0.47142028997414953,
+      "parity_formal_pick": null,
+      "parity_formal_rank": null,
+      "parity_formal_selected": false,
+      "parity_prob_odd": 0.5024628549340437,
+      "pick_1x2": "主勝",
+      "pick_ou25": "小2.5",
+      "pick_parity_base": "單",
+      "rank_1x2": null,
+      "rank_ou25_relative": null,
+      "rank_parity_shadow": null,
+      "selected_1x2_gt_1_80": true,
+      "selected_1x2_odds": 2.08,
+      "selected_ou25_gt_1_80": true,
+      "selected_ou25_odds": 1.847,
+      "strong_draw": false
+    },
+    {
+      "away": "Lyon",
+      "black_swan_score": "1-1",
+      "black_swan_selected": false,
+      "blend_a": 0.5335905103025133,
+      "blend_d": 0.2529240608674171,
+      "blend_h": 0.2134854288300696,
+      "blend_margin": 0.28066644943509617,
+      "dc_p00": 0.08759928077093249,
+      "dc_p11": 0.1140048769127542,
+      "dc_p22": 0.035962449755029456,
+      "dc_pA": 0.6004365683685815,
+      "dc_pD": 0.2432986371466692,
+      "dc_pH": 0.15626479448474936,
+      "deep_draw": false,
+      "draw_risk": false,
+      "gray_zone": false,
+      "high_entropy": false,
+      "home": "Troyes",
+      "kickoff_utc": "2026-12-06T14:00:00+00:00",
+      "match_id": "LIGUE1-2026-27-GW13-07",
+      "ou_formal_rank": null,
+      "ou_formal_selected": false,
+      "ou_prob_over": 0.5113343487134568,
+      "parity_formal_pick": null,
+      "parity_formal_rank": null,
+      "parity_formal_selected": false,
+      "parity_prob_odd": 0.49359995679979973,
+      "pick_1x2": "客勝",
+      "pick_ou25": "大2.5",
+      "pick_parity_base": "雙",
+      "rank_1x2": null,
+      "rank_ou25_relative": null,
+      "rank_parity_shadow": "R1",
+      "selected_1x2_gt_1_80": true,
+      "selected_1x2_odds": 1.909,
+      "selected_ou25_gt_1_80": true,
+      "selected_ou25_odds": 1.847,
+      "strong_draw": false
+    },
+    {
+      "away": "Brest",
+      "black_swan_score": "1-1",
+      "black_swan_selected": false,
+      "blend_a": 0.26904708005091166,
+      "blend_d": 0.2514833135314455,
+      "blend_h": 0.4794696064176427,
+      "blend_margin": 0.21042252636673103,
+      "dc_p00": 0.05637224349163434,
+      "dc_p11": 0.11641361138980517,
+      "dc_p22": 0.06041706072585787,
+      "dc_pA": 0.29266911917017124,
+      "dc_pD": 0.2499387931017815,
+      "dc_pH": 0.457392087728047,
+      "deep_draw": false,
+      "draw_risk": false,
+      "gray_zone": false,
+      "high_entropy": false,
+      "home": "Rennes",
+      "kickoff_utc": "2026-12-06T16:15:00+00:00",
+      "match_id": "LIGUE1-2026-27-GW13-08",
+      "ou_formal_rank": null,
+      "ou_formal_selected": false,
+      "ou_prob_over": 0.5609287094660862,
+      "parity_formal_pick": null,
+      "parity_formal_rank": null,
+      "parity_formal_selected": false,
+      "parity_prob_odd": 0.5007466247313698,
+      "pick_1x2": "主勝",
+      "pick_ou25": "大2.5",
+      "pick_parity_base": "單",
+      "rank_1x2": null,
+      "rank_ou25_relative": null,
+      "rank_parity_shadow": null,
+      "selected_1x2_gt_1_80": true,
+      "selected_1x2_odds": 1.97,
+      "selected_ou25_gt_1_80": false,
+      "selected_ou25_odds": 1.689,
+      "strong_draw": false
+    },
+    {
+      "away": "Nice",
+      "black_swan_score": "1-1",
+      "black_swan_selected": false,
+      "blend_a": 0.3235306206994798,
+      "blend_d": 0.23661813485756067,
+      "blend_h": 0.4398512444429595,
+      "blend_margin": 0.11632062374347968,
+      "dc_p00": 0.025717561403364914,
+      "dc_p11": 0.0829231857467374,
+      "dc_p22": 0.07117676454775551,
+      "dc_pA": 0.4744995050873979,
+      "dc_pD": 0.21560427492951467,
+      "dc_pH": 0.3098962199830873,
+      "deep_draw": false,
+      "draw_risk": false,
+      "gray_zone": false,
+      "high_entropy": false,
+      "home": "Marseille",
+      "kickoff_utc": "2026-12-06T19:45:00+00:00",
+      "match_id": "LIGUE1-2026-27-GW13-09",
+      "ou_formal_rank": null,
+      "ou_formal_selected": false,
+      "ou_prob_over": 0.5925225769907121,
+      "parity_formal_pick": null,
+      "parity_formal_rank": null,
+      "parity_formal_selected": false,
+      "parity_prob_odd": 0.49966006102128113,
+      "pick_1x2": "主勝",
+      "pick_ou25": "大2.5",
+      "pick_parity_base": "雙",
+      "rank_1x2": null,
+      "rank_ou25_relative": null,
+      "rank_parity_shadow": null,
+      "selected_1x2_gt_1_80": true,
+      "selected_1x2_odds": 1.943,
+      "selected_ou25_gt_1_80": false,
+      "selected_ou25_odds": 1.595,
+      "strong_draw": false
+    }
+  ],
+  "summary": {
+    "1x2_ranks": [
+      "LIGUE1-2026-27-GW13-04",
+      "LIGUE1-2026-27-GW13-03",
+      "LIGUE1-2026-27-GW13-05"
+    ],
+    "ou_formal_selector": "PASS_0_TRIGGERS",
+    "ou_relative_ranks": [
+      "LIGUE1-2026-27-GW13-01",
+      "LIGUE1-2026-27-GW13-04",
+      "LIGUE1-2026-27-GW13-03"
+    ],
+    "parity_direction_count": {
+      "even": 3,
+      "odd": 6
+    },
+    "parity_formal_selector": "PASS_0_TRIGGERS",
+    "parity_shadow_ranks": [
+      "LIGUE1-2026-27-GW13-07",
+      "LIGUE1-2026-27-GW13-05",
+      "LIGUE1-2026-27-GW13-01"
+    ]
+  },
+  "research_forecasts": [
+    {
+      "source": "XUAN_V1",
+      "method": "BASE",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "XUAN_V1",
+      "method": "BAZI",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Strasbourg vs Lorient",
+          "pick": "單"
+        }
+      ]
+    },
+    {
+      "source": "XUAN_V1",
+      "method": "MEIHUA",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "XUAN_V1",
+      "method": "ZIWEI",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Lille vs Auxerre",
+          "pick": "單"
+        },
+        {
+          "rank": "R2",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Strasbourg vs Lorient",
+          "pick": "單"
+        }
+      ]
+    },
+    {
+      "source": "XUAN_V1",
+      "method": "XUAN-VOTE",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "XUAN_V1",
+      "method": "XUAN-MEAN",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "XUAN_V1",
+      "method": "CAL-BASE",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "XUAN_V1",
+      "method": "TIME-ONLY",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Lens vs Le Havre",
+          "pick": "單"
+        }
+      ]
+    },
+    {
+      "source": "XUAN_V1",
+      "method": "TIME-CONTROL",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R2",
+          "match": "Strasbourg vs Lorient",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "XUAN_V1",
+      "method": "XUAN-CAL",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Lille vs Auxerre",
+          "pick": "單"
+        },
+        {
+          "rank": "R2",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Strasbourg vs Lorient",
+          "pick": "單"
+        }
+      ]
+    },
+    {
+      "source": "XUAN_V1",
+      "method": "TIME+XUAN",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R2",
+          "match": "Strasbourg vs Lorient",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Lille vs Auxerre",
+          "pick": "單"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "BASE",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "BAZI",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Strasbourg vs Lorient",
+          "pick": "單"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "MEIHUA",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "XUAN-VOTE",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "TIME-ONLY",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Lens vs Le Havre",
+          "pick": "單"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "TIME-CONTROL",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R2",
+          "match": "Strasbourg vs Lorient",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "MARKET_ONLY",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "OVERLAP_COUNT",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "OVERLAP_BORDA",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "OVERLAP_MARKET",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "MARKET_OVERLAP",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "TIME_OVERLAP_CONTROL",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Strasbourg vs Lorient",
+          "pick": "單"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "BM_FIRST",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "BV_FIRST",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Paris FC vs Le Mans",
+          "pick": "單"
+        },
+        {
+          "rank": "R3",
+          "match": "Strasbourg vs Lorient",
+          "pick": "單"
+        }
+      ]
+    },
+    {
+      "source": "OVERLAP_V1",
+      "method": "MV_FIRST",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Troyes vs Lyon",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙"
+        }
+      ]
+    },
+    {
+      "source": "SPARSE_EXPANSION_V1",
+      "method": "L0_NONE",
+      "predictions": [],
+      "status": "PASS"
+    },
+    {
+      "source": "SPARSE_EXPANSION_V1",
+      "method": "L0.25_NONE",
+      "predictions": [],
+      "status": "PASS"
+    },
+    {
+      "source": "SPARSE_EXPANSION_V1",
+      "method": "L0_VOTE2",
+      "predictions": [],
+      "status": "PASS"
+    },
+    {
+      "source": "SPARSE_EXPANSION_V1",
+      "method": "L0.75_VOTE2",
+      "predictions": [],
+      "status": "PASS"
+    },
+    {
+      "source": "SPARSE_EXPANSION_V1",
+      "method": "ASYM_1_0",
+      "predictions": [],
+      "status": "PASS"
+    },
+    {
+      "source": "SPARSE_EXPANSION_V1",
+      "method": "L1.5_VOTE2",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Rennes vs Brest",
+          "pick": "雙"
+        }
+      ],
+      "status": "SELECTED"
+    },
+    {
+      "source": "SPARSE_EXPANSION_V1",
+      "method": "L2_VOTE2",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Rennes vs Brest",
+          "pick": "雙"
+        }
+      ],
+      "status": "SELECTED"
+    },
+    {
+      "source": "SPARSE_EXPANSION_V1",
+      "method": "FORCED_STRUCT_XUAN_0",
+      "predictions": [
+        {
+          "rank": "R1",
+          "match": "Rennes vs Brest",
+          "pick": "雙"
+        },
+        {
+          "rank": "R2",
+          "match": "Marseille vs Nice",
+          "pick": "雙"
+        },
+        {
+          "rank": "R3",
+          "match": "Lille vs Auxerre",
+          "pick": "雙"
+        }
+      ],
+      "status": "SELECTED"
+    },
+    {
+      "source": "R1_ULTRA_V1",
+      "method": "R1_ULTRA_A",
+      "predictions": [],
+      "status": "PASS"
+    },
+    {
+      "source": "R1_ULTRA_V1",
+      "method": "R1_ULTRA_B",
+      "predictions": [],
+      "status": "PASS"
+    }
+  ],
+  "strict_forward_before_gw13": {
+    "1x2": {
+      "R1": {
+        "hits": 4,
+        "n": 4,
+        "rate": 1
+      },
+      "R2": {
+        "hits": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "R3": {
+        "hits": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "R1+R2": {
+        "hits": 7,
+        "n": 8,
+        "rate": 0.875
+      },
+      "R1+R2+R3": {
+        "hits": 10,
+        "n": 12,
+        "rate": 0.8333333333333334
+      }
+    },
+    "ou25_relative": {
+      "R1": {
+        "hits": 5,
+        "n": 8,
+        "rate": 0.625
+      },
+      "R2": {
+        "hits": 7,
+        "n": 8,
+        "rate": 0.875
+      },
+      "R3": {
+        "hits": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "R1+R2": {
+        "hits": 12,
+        "n": 16,
+        "rate": 0.75
+      },
+      "R1+R2+R3_since_GW9": {
+        "hits": 7,
+        "n": 12,
+        "rate": 0.5833333333333334
+      }
+    },
+    "parity_shadow": {
+      "R1": {
+        "hits": 3,
+        "n": 8,
+        "rate": 0.375
+      },
+      "R2": {
+        "hits": 4,
+        "n": 8,
+        "rate": 0.5
+      },
+      "R3": {
+        "hits": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "R1+R2": {
+        "hits": 7,
+        "n": 16,
+        "rate": 0.4375
+      },
+      "R1+R2+R3_since_GW9": {
+        "hits": 6,
+        "n": 12,
+        "rate": 0.5
+      }
+    }
+  },
+  "previous_gold": {
+    "A": {
+      "historical_evaluation": "15/15",
+      "forward": "0/1"
+    },
+    "B": {
+      "historical_evaluation": "17/18",
+      "forward": "0/1"
+    },
+    "B_only": {
+      "forward": "0/0",
+      "status": "PASS"
+    }
+  },
+  "market_odds": [
+    {
+      "match_id": "LIGUE1-2026-27-GW13-01",
+      "home": "Toulouse",
+      "away": "Paris SG",
+      "kickoff_utc": "2026-12-04T19:45:00Z",
+      "market_odds": {
+        "1X2": {
+          "home": 5.74,
+          "draw": 4.96,
+          "away": 1.518
+        },
+        "OU25": {
+          "over": 1.444,
+          "under": 2.81
+        },
+        "AH": {
+          "line_home": 1.25,
+          "home": 1.833,
+          "away": 2.08
+        },
+        "correct_score": {
+          "0-0": null,
+          "1-1": null,
+          "2-2": null
+        }
+      },
+      "source_label": "Pinnacle cached Oddshistory proxy; independent page snapshots, not synchronized"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW13-02",
+      "home": "Lille",
+      "away": "Auxerre",
+      "kickoff_utc": "2026-12-05T16:15:00Z",
+      "market_odds": {
+        "1X2": {
+          "home": 1.602,
+          "draw": 4.2,
+          "away": 5.78
+        },
+        "OU25": {
+          "over": 1.877,
+          "under": 1.98
+        },
+        "AH": {
+          "line_home": -1,
+          "home": 2.04,
+          "away": 1.869
+        },
+        "correct_score": {
+          "0-0": null,
+          "1-1": null,
+          "2-2": null
+        }
+      },
+      "source_label": "Pinnacle cached Oddshistory proxy; independent page snapshots, not synchronized"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW13-03",
+      "home": "Lens",
+      "away": "Le Havre",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "market_odds": {
+        "1X2": {
+          "home": 1.408,
+          "draw": 5.23,
+          "away": 7.47
+        },
+        "OU25": {
+          "over": 1.549,
+          "under": 2.56
+        },
+        "AH": {
+          "line_home": -1.25,
+          "home": 1.869,
+          "away": 2.05
+        },
+        "correct_score": {
+          "0-0": null,
+          "1-1": null,
+          "2-2": null
+        }
+      },
+      "source_label": "Pinnacle cached Oddshistory proxy; independent page snapshots, not synchronized"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW13-04",
+      "home": "Monaco",
+      "away": "Angers",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "market_odds": {
+        "1X2": {
+          "home": 1.29,
+          "draw": 6.21,
+          "away": 10.07
+        },
+        "OU25": {
+          "over": 1.518,
+          "under": 2.65
+        },
+        "AH": {
+          "line_home": -1.5,
+          "home": 1.826,
+          "away": 2.1
+        },
+        "correct_score": {
+          "0-0": null,
+          "1-1": null,
+          "2-2": null
+        }
+      },
+      "source_label": "Pinnacle cached Oddshistory proxy; independent page snapshots, not synchronized"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW13-05",
+      "home": "Paris FC",
+      "away": "Le Mans",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "market_odds": {
+        "1X2": {
+          "home": 1.473,
+          "draw": 4.8,
+          "away": 6.76
+        },
+        "OU25": {
+          "over": 1.641,
+          "under": 2.34
+        },
+        "AH": {
+          "line_home": -1.25,
+          "home": 2.03,
+          "away": 1.884
+        },
+        "correct_score": {
+          "0-0": null,
+          "1-1": null,
+          "2-2": null
+        }
+      },
+      "source_label": "Pinnacle cached Oddshistory proxy; independent page snapshots, not synchronized"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW13-06",
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "market_odds": {
+        "1X2": {
+          "home": 2.08,
+          "draw": 3.5,
+          "away": 3.78
+        },
+        "OU25": {
+          "over": 2.05,
+          "under": 1.847
+        },
+        "AH": {
+          "line_home": -0.5,
+          "home": 2.07,
+          "away": 1.826
+        },
+        "correct_score": {
+          "0-0": null,
+          "1-1": null,
+          "2-2": null
+        }
+      },
+      "source_label": "Pinnacle cached Oddshistory proxy; independent page snapshots, not synchronized"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW13-07",
+      "home": "Troyes",
+      "away": "Lyon",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "market_odds": {
+        "1X2": {
+          "home": 4.05,
+          "draw": 3.75,
+          "away": 1.909
+        },
+        "OU25": {
+          "over": 1.847,
+          "under": 2.009
+        },
+        "AH": {
+          "line_home": 0.5,
+          "home": 1.97,
+          "away": 1.909
+        },
+        "correct_score": {
+          "0-0": null,
+          "1-1": null,
+          "2-2": null
+        }
+      },
+      "source_label": "Pinnacle cached Oddshistory proxy; independent page snapshots, not synchronized"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW13-08",
+      "home": "Rennes",
+      "away": "Brest",
+      "kickoff_utc": "2026-12-06T16:15:00Z",
+      "market_odds": {
+        "1X2": {
+          "home": 1.97,
+          "draw": 3.82,
+          "away": 3.72
+        },
+        "OU25": {
+          "over": 1.689,
+          "under": 2.24
+        },
+        "AH": {
+          "line_home": -0.5,
+          "home": 1.943,
+          "away": 1.909
+        },
+        "correct_score": {
+          "0-0": null,
+          "1-1": null,
+          "2-2": null
+        }
+      },
+      "source_label": "Pinnacle cached Oddshistory proxy; independent page snapshots, not synchronized"
+    },
+    {
+      "match_id": "LIGUE1-2026-27-GW13-09",
+      "home": "Marseille",
+      "away": "Nice",
+      "kickoff_utc": "2026-12-06T19:45:00Z",
+      "market_odds": {
+        "1X2": {
+          "home": 1.943,
+          "draw": 3.92,
+          "away": 3.72
+        },
+        "OU25": {
+          "over": 1.595,
+          "under": 2.42
+        },
+        "AH": {
+          "line_home": -0.5,
+          "home": 1.934,
+          "away": 1.917
+        },
+        "correct_score": {
+          "0-0": null,
+          "1-1": null,
+          "2-2": null
+        }
+      },
+      "source_label": "Pinnacle cached Oddshistory proxy; independent page snapshots, not synchronized"
+    }
+  ],
+  "source_and_cutoff": {
+    "purpose": "PREMATCH",
+    "season": "2026-27",
+    "gw": 13,
+    "record_id": "LIGUE1-2026-27-GW13-20261130-FIXED-OPENPROXY",
+    "prediction_cutoff_utc": "2026-11-30T09:37:38.300897+00:00",
+    "prediction_cutoff_status": "RETRIEVAL_FREEZE_CLOCK_VERIFIED; PROVIDER_REFRESH_TIMESTAMP_MISSING",
+    "first_kickoff_utc": "2026-12-04T19:45:00Z",
+    "fixture_snapshot": {
+      "source_url": "https://m.dongqiudi.com/en/round/27400-13",
+      "captured_at_utc": "2026-11-30T09:37:38.300897+00:00",
+      "capture_time_verified": true
+    },
+    "market_snapshot": {
+      "source_url": "https://oddshistory.io/match/2026-12-04-toulouse-vs-paris-saint-germain",
+      "captured_at_utc": "2026-11-30T09:37:38.300897+00:00",
+      "capture_time_verified": true,
+      "market_type": "CACHED_OPENPROXY_CURRENT_NOT_BET365_NOT_LIVE",
+      "source_urls": [
+        "https://oddshistory.io/match/2026-12-04-toulouse-vs-paris-saint-germain",
+        "https://oddshistory.io/match/2026-12-05-lille-vs-auxerre",
+        "https://oddshistory.io/match/2026-12-05-lens-vs-le-havre",
+        "https://oddshistory.io/match/2026-12-05-monaco-vs-angers",
+        "https://oddshistory.io/match/2026-12-05-paris-fc-vs-le-mans",
+        "https://oddshistory.io/match/2026-12-05-strasbourg-vs-lorient",
+        "https://oddshistory.io/match/2026-12-06-troyes-vs-lyon",
+        "https://oddshistory.io/match/2026-12-06-rennes-vs-brest",
+        "https://oddshistory.io/match/2026-12-06-marseille-vs-nice"
+      ],
+      "source_timestamp_status": "CACHED_PAGES_DIFFERENT_REFRESHES; NOT_SIMULTANEOUS"
+    },
+    "history_snapshot": {
+      "source_url": "https://sportalic.com/fixtures/france/ligue-1",
+      "captured_at_utc": "2026-11-30T09:37:38.300897+00:00",
+      "capture_time_verified": true,
+      "through_gw": 12,
+      "provenance": "GW12 archived sequence plus settled scores"
+    },
+    "notes": "No target round results; cached proxies not verified live, not Bet365. No rule changes."
+  },
+  "integrity": {
+    "input_sha256": "eaadb4a6c90289ad9952b4c011ad09dccc5ad934bbe58c9dedd2df40a670f6f7",
+    "manifest_sha256": "84e72100966a253a56683e3d1c9c6793c7037db1114c636fafbed49b613dcd38",
+    "official_two_run_byte_identical": true,
+    "no_model_change": true
+  },
+  "odds_tracking": {
+    "type": "cached Pinnacle proxy",
+    "bet365_open": null,
+    "pre_kick": null,
+    "movement": "not comparable with verified Bet365"
+  },
+  "settlement": {
+    "id": "LIGUE1-2026-27-GW13-20261208-RESULT",
+    "date": "2026-12-08",
+    "source_record_id": "LIGUE1-2026-27-GW13-20261130-FIXED-OPENPROXY",
+    "original_package_sha256": "20375ee840f87a43b54bea34e6e8a7a6122b2ff0d10a9e74ae9661d5ffb747ca",
+    "status": "SETTLED_OPENPROXY_DATA_LIMITED",
+    "sources": [
+      "https://www.psg.fr/en/content/results-of-matchday-13-of-ligue-1-2026-2027",
+      "https://m.dongqiudi.com/en/round/27400-13"
+    ],
+    "rows": [
+      {
+        "match": "Toulouse vs Paris SG",
+        "match_id": "LIGUE1-2026-27-GW13-01",
+        "score": "0:2",
+        "actual": {
+          "1x2": "客勝",
+          "ou25": "小2.5",
+          "parity": "雙"
+        },
+        "picks": {
+          "1x2": "客勝",
+          "ou25": "大2.5",
+          "parity": "雙"
+        },
+        "hits": {
+          "1x2": true,
+          "ou25": false,
+          "parity": true
+        }
+      },
+      {
+        "match": "Lille vs Auxerre",
+        "match_id": "LIGUE1-2026-27-GW13-02",
+        "score": "1:1",
+        "actual": {
+          "1x2": "和局",
+          "ou25": "小2.5",
+          "parity": "雙"
+        },
+        "picks": {
+          "1x2": "主勝",
+          "ou25": "大2.5",
+          "parity": "單"
+        },
+        "hits": {
+          "1x2": false,
+          "ou25": false,
+          "parity": false
+        }
+      },
+      {
+        "match": "Lens vs Le Havre",
+        "match_id": "LIGUE1-2026-27-GW13-03",
+        "score": "0:1",
+        "actual": {
+          "1x2": "客勝",
+          "ou25": "小2.5",
+          "parity": "單"
+        },
+        "picks": {
+          "1x2": "主勝",
+          "ou25": "大2.5",
+          "parity": "單"
+        },
+        "hits": {
+          "1x2": false,
+          "ou25": false,
+          "parity": true
+        }
+      },
+      {
+        "match": "Monaco vs Angers",
+        "match_id": "LIGUE1-2026-27-GW13-04",
+        "score": "2:1",
+        "actual": {
+          "1x2": "主勝",
+          "ou25": "大2.5",
+          "parity": "單"
+        },
+        "picks": {
+          "1x2": "主勝",
+          "ou25": "大2.5",
+          "parity": "單"
+        },
+        "hits": {
+          "1x2": true,
+          "ou25": true,
+          "parity": true
+        }
+      },
+      {
+        "match": "Paris FC vs Le Mans",
+        "match_id": "LIGUE1-2026-27-GW13-05",
+        "score": "0:0",
+        "actual": {
+          "1x2": "和局",
+          "ou25": "小2.5",
+          "parity": "雙"
+        },
+        "picks": {
+          "1x2": "主勝",
+          "ou25": "大2.5",
+          "parity": "單"
+        },
+        "hits": {
+          "1x2": false,
+          "ou25": false,
+          "parity": false
+        }
+      },
+      {
+        "match": "Strasbourg vs Lorient",
+        "match_id": "LIGUE1-2026-27-GW13-06",
+        "score": "0:2",
+        "actual": {
+          "1x2": "客勝",
+          "ou25": "小2.5",
+          "parity": "雙"
+        },
+        "picks": {
+          "1x2": "主勝",
+          "ou25": "小2.5",
+          "parity": "單"
+        },
+        "hits": {
+          "1x2": false,
+          "ou25": true,
+          "parity": false
+        }
+      },
+      {
+        "match": "Troyes vs Lyon",
+        "match_id": "LIGUE1-2026-27-GW13-07",
+        "score": "1:2",
+        "actual": {
+          "1x2": "客勝",
+          "ou25": "大2.5",
+          "parity": "單"
+        },
+        "picks": {
+          "1x2": "客勝",
+          "ou25": "大2.5",
+          "parity": "雙"
+        },
+        "hits": {
+          "1x2": true,
+          "ou25": true,
+          "parity": false
+        }
+      },
+      {
+        "match": "Rennes vs Brest",
+        "match_id": "LIGUE1-2026-27-GW13-08",
+        "score": "4:3",
+        "actual": {
+          "1x2": "主勝",
+          "ou25": "大2.5",
+          "parity": "單"
+        },
+        "picks": {
+          "1x2": "主勝",
+          "ou25": "大2.5",
+          "parity": "單"
+        },
+        "hits": {
+          "1x2": true,
+          "ou25": true,
+          "parity": true
+        }
+      },
+      {
+        "match": "Marseille vs Nice",
+        "match_id": "LIGUE1-2026-27-GW13-09",
+        "score": "1:0",
+        "actual": {
+          "1x2": "主勝",
+          "ou25": "小2.5",
+          "parity": "單"
+        },
+        "picks": {
+          "1x2": "主勝",
+          "ou25": "大2.5",
+          "parity": "雙"
+        },
+        "hits": {
+          "1x2": true,
+          "ou25": false,
+          "parity": false
+        }
+      }
+    ],
+    "summary": {
+      "1x2": {
+        "hits": 5,
+        "n": 9,
+        "rate": 0.5555555555555556
+      },
+      "ou25": {
+        "hits": 4,
+        "n": 9,
+        "rate": 0.4444444444444444
+      },
+      "parity": {
+        "hits": 4,
+        "n": 9,
+        "rate": 0.4444444444444444
+      },
+      "all": {
+        "hits": 13,
+        "n": 27,
+        "rate": 0.48148148148148145
+      }
+    },
+    "ranks": {
+      "1x2": {
+        "R2": {
+          "match": "Lens vs Le Havre",
+          "pick": "主勝",
+          "actual": "客勝",
+          "hit": false
+        },
+        "R1": {
+          "match": "Monaco vs Angers",
+          "pick": "主勝",
+          "actual": "主勝",
+          "hit": true
+        },
+        "R3": {
+          "match": "Paris FC vs Le Mans",
+          "pick": "主勝",
+          "actual": "和局",
+          "hit": false
+        }
+      },
+      "ou25_relative": {
+        "R1": {
+          "match": "Toulouse vs Paris SG",
+          "pick": "大2.5",
+          "actual": "小2.5",
+          "hit": false
+        },
+        "R3": {
+          "match": "Lens vs Le Havre",
+          "pick": "大2.5",
+          "actual": "小2.5",
+          "hit": false
+        },
+        "R2": {
+          "match": "Monaco vs Angers",
+          "pick": "大2.5",
+          "actual": "大2.5",
+          "hit": true
+        }
+      },
+      "parity_shadow": {
+        "R3": {
+          "match": "Toulouse vs Paris SG",
+          "pick": "雙",
+          "actual": "雙",
+          "hit": true
+        },
+        "R2": {
+          "match": "Paris FC vs Le Mans",
+          "pick": "單",
+          "actual": "雙",
+          "hit": false
+        },
+        "R1": {
+          "match": "Troyes vs Lyon",
+          "pick": "雙",
+          "actual": "單",
+          "hit": false
+        }
+      }
+    },
+    "strict_forward": {
+      "1x2": {
+        "R1": {
+          "hits": 5,
+          "n": 5,
+          "rate": 1
+        },
+        "R2": {
+          "hits": 3,
+          "n": 5,
+          "rate": 0.6
+        },
+        "R3": {
+          "hits": 3,
+          "n": 5,
+          "rate": 0.6
+        },
+        "R1+R2": {
+          "hits": 8,
+          "n": 10,
+          "rate": 0.8
+        },
+        "R1+R2+R3": {
+          "hits": 11,
+          "n": 15,
+          "rate": 0.7333333333333333
+        }
+      },
+      "ou25_relative": {
+        "R1": {
+          "hits": 5,
+          "n": 9,
+          "rate": 0.5555555555555556
+        },
+        "R2": {
+          "hits": 8,
+          "n": 9,
+          "rate": 0.8888888888888888
+        },
+        "R3": {
+          "hits": 2,
+          "n": 5,
+          "rate": 0.4
+        },
+        "R1+R2": {
+          "hits": 13,
+          "n": 18,
+          "rate": 0.7222222222222222
+        },
+        "R1+R2+R3_since_GW9": {
+          "hits": 8,
+          "n": 15,
+          "rate": 0.5333333333333333
+        }
+      },
+      "parity_shadow": {
+        "R1": {
+          "hits": 3,
+          "n": 9,
+          "rate": 0.3333333333333333
+        },
+        "R2": {
+          "hits": 4,
+          "n": 9,
+          "rate": 0.4444444444444444
+        },
+        "R3": {
+          "hits": 4,
+          "n": 5,
+          "rate": 0.8
+        },
+        "R1+R2": {
+          "hits": 7,
+          "n": 18,
+          "rate": 0.3888888888888889
+        },
+        "R1+R2+R3_since_GW9": {
+          "hits": 7,
+          "n": 15,
+          "rate": 0.4666666666666667
+        }
+      }
+    },
+    "research": [
+      {
+        "source": "XUAN_V1",
+        "method": "BASE",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 6,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "BAZI",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Strasbourg vs Lorient",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 0,
+          "n": 3,
+          "rate": 0
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "Top3": {
+            "hits": 3,
+            "n": 9,
+            "rate": 0.3333333333333333
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "MEIHUA",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "Top3": {
+            "hits": 4,
+            "n": 9,
+            "rate": 0.4444444444444444
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "ZIWEI",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Lille vs Auxerre",
+            "pick": "單",
+            "actual": "雙",
+            "score": "1:1",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Strasbourg vs Lorient",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 0,
+          "n": 3,
+          "rate": 0
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "XUAN-VOTE",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 3,
+            "n": 6,
+            "rate": 0.5
+          },
+          "Top3": {
+            "hits": 5,
+            "n": 9,
+            "rate": 0.5555555555555556
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "XUAN-MEAN",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "Top3": {
+            "hits": 4,
+            "n": 9,
+            "rate": 0.4444444444444444
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "CAL-BASE",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 6,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "TIME-ONLY",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          },
+          {
+            "rank": "R3",
+            "match": "Lens vs Le Havre",
+            "pick": "單",
+            "actual": "單",
+            "score": "0:1",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R2": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 4,
+            "n": 6,
+            "rate": 0.6666666666666666
+          },
+          "Top3": {
+            "hits": 5,
+            "n": 9,
+            "rate": 0.5555555555555556
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "TIME-CONTROL",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Strasbourg vs Lorient",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "Top3": {
+            "hits": 3,
+            "n": 9,
+            "rate": 0.3333333333333333
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "XUAN-CAL",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Lille vs Auxerre",
+            "pick": "單",
+            "actual": "雙",
+            "score": "1:1",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Strasbourg vs Lorient",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 0,
+          "n": 3,
+          "rate": 0
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "XUAN_V1",
+        "method": "TIME+XUAN",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Strasbourg vs Lorient",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Lille vs Auxerre",
+            "pick": "單",
+            "actual": "雙",
+            "score": "1:1",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 0,
+          "n": 3,
+          "rate": 0
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        },
+        "forward_scope": "GW11 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "BASE",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 6,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 9,
+            "rate": 0.2222222222222222
+          }
+        },
+        "forward_scope": "shared comparator; GW11 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "BAZI",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Strasbourg vs Lorient",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 0,
+          "n": 3,
+          "rate": 0
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "Top3": {
+            "hits": 3,
+            "n": 9,
+            "rate": 0.3333333333333333
+          }
+        },
+        "forward_scope": "shared comparator; GW11 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "MEIHUA",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "Top3": {
+            "hits": 4,
+            "n": 9,
+            "rate": 0.4444444444444444
+          }
+        },
+        "forward_scope": "shared comparator; GW11 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "XUAN-VOTE",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R2": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 3,
+            "n": 6,
+            "rate": 0.5
+          },
+          "Top3": {
+            "hits": 5,
+            "n": 9,
+            "rate": 0.5555555555555556
+          }
+        },
+        "forward_scope": "shared comparator; GW11 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "TIME-ONLY",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          },
+          {
+            "rank": "R3",
+            "match": "Lens vs Le Havre",
+            "pick": "單",
+            "actual": "單",
+            "score": "0:1",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R2": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "R3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 4,
+            "n": 6,
+            "rate": 0.6666666666666666
+          },
+          "Top3": {
+            "hits": 5,
+            "n": 9,
+            "rate": 0.5555555555555556
+          }
+        },
+        "forward_scope": "shared comparator; GW11 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "TIME-CONTROL",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Strasbourg vs Lorient",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 3,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "R3": {
+            "hits": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "Top3": {
+            "hits": 3,
+            "n": 9,
+            "rate": 0.3333333333333333
+          }
+        },
+        "forward_scope": "shared comparator; GW11 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "MARKET_ONLY",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          },
+          {
+            "rank": "R3",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "OVERLAP_COUNT",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 4,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "OVERLAP_BORDA",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 4,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "OVERLAP_MARKET",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          },
+          {
+            "rank": "R3",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "MARKET_OVERLAP",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          },
+          {
+            "rank": "R3",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "TIME_OVERLAP_CONTROL",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          },
+          {
+            "rank": "R2",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Strasbourg vs Lorient",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "BM_FIRST",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 0,
+          "n": 3,
+          "rate": 0
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 4,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 6,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "BV_FIRST",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Paris FC vs Le Mans",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Strasbourg vs Lorient",
+            "pick": "單",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 0,
+          "n": 3,
+          "rate": 0
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R3": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 4,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 6,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "OVERLAP_V1",
+        "method": "MV_FIRST",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Troyes vs Lyon",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:2",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Toulouse vs Paris SG",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "0:2",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R3": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "Top2": {
+            "hits": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "Top3": {
+            "hits": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L0_NONE",
+        "picks": [],
+        "status": "PASS",
+        "round": {
+          "hits": 0,
+          "n": 0,
+          "rate": null
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L0.25_NONE",
+        "picks": [],
+        "status": "PASS",
+        "round": {
+          "hits": 0,
+          "n": 0,
+          "rate": null
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L0_VOTE2",
+        "picks": [],
+        "status": "PASS",
+        "round": {
+          "hits": 0,
+          "n": 0,
+          "rate": null
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L0.75_VOTE2",
+        "picks": [],
+        "status": "PASS",
+        "round": {
+          "hits": 0,
+          "n": 0,
+          "rate": null
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "ASYM_1_0",
+        "picks": [],
+        "status": "PASS",
+        "round": {
+          "hits": 0,
+          "n": 0,
+          "rate": null
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L1.5_VOTE2",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Rennes vs Brest",
+            "pick": "雙",
+            "actual": "單",
+            "score": "4:3",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 0,
+          "n": 1,
+          "rate": 0
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 1,
+            "rate": 1
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "L2_VOTE2",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Rennes vs Brest",
+            "pick": "雙",
+            "actual": "單",
+            "score": "4:3",
+            "hit": false
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 0,
+          "n": 1,
+          "rate": 0
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 1,
+            "rate": 1
+          },
+          "Top3": {
+            "hits": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "SPARSE_EXPANSION_V1",
+        "method": "FORCED_STRUCT_XUAN_0",
+        "picks": [
+          {
+            "rank": "R1",
+            "match": "Rennes vs Brest",
+            "pick": "雙",
+            "actual": "單",
+            "score": "4:3",
+            "hit": false
+          },
+          {
+            "rank": "R2",
+            "match": "Marseille vs Nice",
+            "pick": "雙",
+            "actual": "單",
+            "score": "1:0",
+            "hit": false
+          },
+          {
+            "rank": "R3",
+            "match": "Lille vs Auxerre",
+            "pick": "雙",
+            "actual": "雙",
+            "score": "1:1",
+            "hit": true
+          }
+        ],
+        "status": "SETTLED",
+        "round": {
+          "hits": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          },
+          "R2": {
+            "hits": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "R3": {
+            "hits": 2,
+            "n": 2,
+            "rate": 1
+          },
+          "Top3": {
+            "hits": 3,
+            "n": 6,
+            "rate": 0.5
+          },
+          "Top2": {
+            "hits": 0,
+            "n": 2,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "R1_ULTRA_V1",
+        "method": "R1_ULTRA_A",
+        "picks": [],
+        "status": "PASS",
+        "round": {
+          "hits": 0,
+          "n": 0,
+          "rate": null
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      },
+      {
+        "source": "R1_ULTRA_V1",
+        "method": "R1_ULTRA_B",
+        "picks": [],
+        "status": "PASS",
+        "round": {
+          "hits": 0,
+          "n": 0,
+          "rate": null
+        },
+        "strict_forward": {
+          "R1": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          },
+          "Top3": {
+            "hits": 0,
+            "n": 1,
+            "rate": 0
+          }
+        },
+        "forward_scope": "GW12 onward"
+      }
+    ],
+    "gold": {
+      "A": {
+        "historical_evaluation": "15/15",
+        "forward": "0/1"
+      },
+      "B": {
+        "historical_evaluation": "17/18",
+        "forward": "0/1"
+      },
+      "B_only": {
+        "forward": "0/0",
+        "status": "PASS"
+      }
+    },
+    "gold_current": {
+      "A": "PASS",
+      "B": "PASS",
+      "B_only": "PASS"
+    },
+    "ou_formal": "PASS",
+    "parity_formal": "PASS",
+    "draw_selector": {
+      "match": "Strasbourg vs Lorient",
+      "prediction": "和局",
+      "predicted_score": "1:1",
+      "actual": "客勝",
+      "score": "0:2",
+      "hit": false,
+      "forward": {
+        "hits": 0,
+        "n": 1,
+        "rate": 0
+      },
+      "base_hit": false,
+      "override_1x2": {
+        "hits": 5,
+        "n": 9,
+        "rate": 0.5555555555555556
+      },
+      "historical_eval": "22/46",
+      "source": "LIGUE1_DRAW_SELECTOR_V1_20261130.zip"
+    },
+    "pre_kick": "NOT_EVALUABLE_NO_VERIFIED_ARCHIVE_FOUND",
+    "observation": "GW13-GW17 1/5",
+    "review": {
+      "KEEP": [
+        "original frozen rules through GW17",
+        "separate draw research and gold A/B; PASS not counted"
+      ],
+      "WATCH": [
+        "parity GW12 1/9, GW13 4/9; shadow 0/3 then 1/3",
+        "DrawGuard first observation misses; two actual draws omitted",
+        "five-round observation 1/5"
+      ],
+      "PROMOTE": [],
+      "REJECT": [
+        "posthoc direction changes",
+        "reconstructing PRE-KICK from postmatch odds"
+      ]
+    }
+  },
+  "result_addendum_id": "LIGUE1-2026-27-GW13-20261208-RESULT",
+  "original_prematch_package_sha256": "20375ee840f87a43b54bea34e6e8a7a6122b2ff0d10a9e74ae9661d5ffb747ca"
+}
