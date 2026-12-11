@@ -1,0 +1,1571 @@
+{
+  "package_type": "DASHBOARD_UPDATE_PACKAGE",
+  "record_id": "SERIEA-2026-27-GW15-20261210-ABC-RESEARCH",
+  "season": "2026-27",
+  "league": "Serie A",
+  "matchday": 15,
+  "status": "RESEARCH_PREMATCH_FROZEN",
+  "dashboard_sync_status": "DASHBOARD_SYNC_PENDING",
+  "website_updated": false,
+  "github_updated": false,
+  "official_performance_eligible": false,
+  "settlement_status": "PENDING",
+  "prediction_cutoff_utc": "2026-12-10T11:58:54.534247+00:00",
+  "first_kickoff_utc": "2026-12-11T19:45:00+00:00",
+  "market_snapshot": {
+    "capture_time_verified": true,
+    "captured_at_utc": "2026-12-10T11:58:54.534247+00:00",
+    "source_url": "https://betmonitor.com/mobile/odds-comparison/football/italy-serie-a/10000124",
+    "type": "CURRENT_MARKETPROXY",
+    "note": "public page retrieved 2026-12-10, page crawl today; exact bookmaker quote timestamp not verified; AH and Bet365 first tick missing",
+    "market_dates": {
+      "1X2": "2026-12-10",
+      "OU25": "2026-12-10",
+      "AH": null,
+      "parity_odds": null
+    }
+  },
+  "results_snapshot": {
+    "capture_time_verified": true,
+    "captured_at_utc": "2026-12-10T11:58:54.534247+00:00",
+    "source_url": "https://www.legaseriea.it/serie-a/calendario-risultati",
+    "through_gw": 14,
+    "ordering_note": "GW1-10 inherited date-only source order; GW11-14 minute precision"
+  },
+  "PRE_KICK": "PENDING",
+  "bet365_first_tick": "MISSING",
+  "AH": "MISSING",
+  "tracks": {
+    "A": "EARLY_MARKETPROXY + RESEARCH_PARITY_CONSENSUS",
+    "B": "SERIEA-R90-STYLE-REPRO-V1-FROZEN / Challenger",
+    "C": "XUAN-ROBUST-VOTE-V1 / Shadow"
+  },
+  "fixtures": [
+    {
+      "match_id": "SERIEA-2026-27-GW15-Udinese Calcio-Frosinone Calcio",
+      "home": "Udinese Calcio",
+      "away": "Frosinone Calcio",
+      "kickoff_utc": "2026-12-11T19:45:00+00:00",
+      "market_odds": {
+        "1X2": {
+          "home": 3.13,
+          "draw": 3.81,
+          "away": 2.15
+        },
+        "OU25": {
+          "over": 1.48,
+          "under": 2.57
+        },
+        "AH": null
+      },
+      "A": {
+        "match_id": "SERIEA-2026-27-GW15-Udinese Calcio-Frosinone Calcio",
+        "home": "Udinese Calcio",
+        "away": "Frosinone Calcio",
+        "kickoff_utc": "2026-12-11T19:45:00+00:00",
+        "odd_score": 0.44999999999999996,
+        "avg5_odd_rate": 0.5,
+        "avg3_odd_rate": 0.3333333333333333,
+        "parity": "EVEN",
+        "parity_margin": 0.050000000000000044,
+        "1X2": "AWAY",
+        "1X2_prob": 0.44420646420549575,
+        "1X2_odds": 2.15,
+        "OU25": "OVER",
+        "OU25_prob": 0.634567901234568,
+        "OU25_odds": 1.48,
+        "rank_parity": null,
+        "rank_1X2": null,
+        "rank_OU25": 2,
+        "selected_1X2_odds": 2.15,
+        "selected_OU25_odds": 1.48
+      },
+      "B": {
+        "match_id": "SERIEA-2026-27-GW15-Udinese Calcio-Frosinone Calcio",
+        "home": "Udinese Calcio",
+        "away": "Frosinone Calcio",
+        "kickoff_utc": "2026-12-11T19:45:00+00:00",
+        "fair_home": 0.30512584601974946,
+        "fair_draw": 0.25066768977475484,
+        "fair_away": 0.44420646420549575,
+        "pick_1x2": "AWAY",
+        "p_1x2_pick": 0.44420646420549575,
+        "rank_1x2": null,
+        "selected_1x2_odds": 2.15,
+        "selected_1x2_gt_1_80": true,
+        "fair_over25": 0.634567901234568,
+        "fair_under25": 0.36543209876543215,
+        "pick_ou25": "OVER",
+        "p_ou_pick": 0.634567901234568,
+        "rank_ou25": "R2",
+        "selected_ou25_odds": 1.48,
+        "selected_ou25_gt_1_80": false,
+        "parity_direction": "ODD",
+        "rank_parity": 2,
+        "parity_p_odd": 0.6093418670634978,
+        "parity_model_agreement": 1.0,
+        "parity_margin": 0.1093418670634978,
+        "parity_confidence": "HIGH",
+        "ah_line_home": null,
+        "parity": "ODD",
+        "agreement": 1.0
+      },
+      "C": {
+        "match_id": "SERIEA-2026-27-GW15-Udinese Calcio-Frosinone Calcio",
+        "parity": "ODD",
+        "confidence": 0.01557906545763521,
+        "prob_bazi": 0.5765328933928037,
+        "prob_meihua": 0.4477932557139981,
+        "prob_ziwei": 0.5224110472661037,
+        "rank_parity": null
+      }
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW15-Cagliari Calcio-Venezia FC",
+      "home": "Cagliari Calcio",
+      "away": "Venezia FC",
+      "kickoff_utc": "2026-12-12T14:00:00+00:00",
+      "market_odds": {
+        "1X2": {
+          "home": 2.63,
+          "draw": 3.3,
+          "away": 2.75
+        },
+        "OU25": {
+          "over": 2.01,
+          "under": 1.81
+        },
+        "AH": null
+      },
+      "A": {
+        "match_id": "SERIEA-2026-27-GW15-Cagliari Calcio-Venezia FC",
+        "home": "Cagliari Calcio",
+        "away": "Venezia FC",
+        "kickoff_utc": "2026-12-12T14:00:00+00:00",
+        "odd_score": 0.52,
+        "avg5_odd_rate": 0.6,
+        "avg3_odd_rate": 0.3333333333333333,
+        "parity": "ODD",
+        "parity_margin": 0.020000000000000018,
+        "1X2": "HOME",
+        "1X2_prob": 0.36319612590799033,
+        "1X2_odds": 2.63,
+        "OU25": "UNDER",
+        "OU25_prob": 0.5261780104712042,
+        "OU25_odds": 1.81,
+        "rank_parity": null,
+        "rank_1X2": null,
+        "rank_OU25": null,
+        "selected_1X2_odds": 2.63,
+        "selected_OU25_odds": 1.81
+      },
+      "B": {
+        "match_id": "SERIEA-2026-27-GW15-Cagliari Calcio-Venezia FC",
+        "home": "Cagliari Calcio",
+        "away": "Venezia FC",
+        "kickoff_utc": "2026-12-12T14:00:00+00:00",
+        "fair_home": 0.36319612590799033,
+        "fair_draw": 0.28945630640545894,
+        "fair_away": 0.34734756768655073,
+        "pick_1x2": "HOME",
+        "p_1x2_pick": 0.36319612590799033,
+        "rank_1x2": null,
+        "selected_1x2_odds": 2.63,
+        "selected_1x2_gt_1_80": true,
+        "fair_over25": 0.47382198952879584,
+        "fair_under25": 0.5261780104712042,
+        "pick_ou25": "UNDER",
+        "p_ou_pick": 0.5261780104712042,
+        "rank_ou25": null,
+        "selected_ou25_odds": 1.81,
+        "selected_ou25_gt_1_80": true,
+        "parity_direction": "EVEN",
+        "rank_parity": null,
+        "parity_p_odd": 0.4524301236911971,
+        "parity_model_agreement": 1.0,
+        "parity_margin": 0.04756987630880288,
+        "parity_confidence": "HIGH",
+        "ah_line_home": null,
+        "parity": "EVEN",
+        "agreement": 1.0
+      },
+      "C": {
+        "match_id": "SERIEA-2026-27-GW15-Cagliari Calcio-Venezia FC",
+        "parity": "ODD",
+        "confidence": 0.05550476160997897,
+        "prob_bazi": 0.574760689314801,
+        "prob_meihua": 0.5736577788139212,
+        "prob_ziwei": 0.5180958167012149,
+        "rank_parity": 3
+      }
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW15-US Lecce-US Sassuolo Calcio",
+      "home": "US Lecce",
+      "away": "US Sassuolo Calcio",
+      "kickoff_utc": "2026-12-12T17:00:00+00:00",
+      "market_odds": {
+        "1X2": {
+          "home": 2.6,
+          "draw": 3.47,
+          "away": 2.67
+        },
+        "OU25": {
+          "over": 1.8,
+          "under": 2.05
+        },
+        "AH": null
+      },
+      "A": {
+        "match_id": "SERIEA-2026-27-GW15-US Lecce-US Sassuolo Calcio",
+        "home": "US Lecce",
+        "away": "US Sassuolo Calcio",
+        "kickoff_utc": "2026-12-12T17:00:00+00:00",
+        "odd_score": 0.62,
+        "avg5_odd_rate": 0.6,
+        "avg3_odd_rate": 0.6666666666666666,
+        "parity": "ODD",
+        "parity_margin": 0.12,
+        "1X2": "HOME",
+        "1X2_prob": 0.3672336090753065,
+        "1X2_odds": 2.6,
+        "OU25": "OVER",
+        "OU25_prob": 0.5324675324675325,
+        "OU25_odds": 1.8,
+        "rank_parity": 2,
+        "rank_1X2": null,
+        "rank_OU25": null,
+        "selected_1X2_odds": 2.6,
+        "selected_OU25_odds": 1.8
+      },
+      "B": {
+        "match_id": "SERIEA-2026-27-GW15-US Lecce-US Sassuolo Calcio",
+        "home": "US Lecce",
+        "away": "US Sassuolo Calcio",
+        "kickoff_utc": "2026-12-12T17:00:00+00:00",
+        "fair_home": 0.3672336090753065,
+        "fair_draw": 0.27516062927832763,
+        "fair_away": 0.3576057616463659,
+        "pick_1x2": "HOME",
+        "p_1x2_pick": 0.3672336090753065,
+        "rank_1x2": null,
+        "selected_1x2_odds": 2.6,
+        "selected_1x2_gt_1_80": true,
+        "fair_over25": 0.5324675324675325,
+        "fair_under25": 0.4675324675324676,
+        "pick_ou25": "OVER",
+        "p_ou_pick": 0.5324675324675325,
+        "rank_ou25": null,
+        "selected_ou25_odds": 1.8,
+        "selected_ou25_gt_1_80": false,
+        "parity_direction": "ODD",
+        "rank_parity": null,
+        "parity_p_odd": 0.5133958855678692,
+        "parity_model_agreement": 0.6,
+        "parity_margin": 0.013395885567869192,
+        "parity_confidence": "LOW",
+        "ah_line_home": null,
+        "parity": "ODD",
+        "agreement": 0.6
+      },
+      "C": {
+        "match_id": "SERIEA-2026-27-GW15-US Lecce-US Sassuolo Calcio",
+        "parity": "ODD",
+        "confidence": 0.03808304426891762,
+        "prob_bazi": 0.5499646593417883,
+        "prob_meihua": 0.5643888114349337,
+        "prob_ziwei": 0.4998956620300308,
+        "rank_parity": null
+      }
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW15-Como 1907-Bologna FC 1909",
+      "home": "Como 1907",
+      "away": "Bologna FC 1909",
+      "kickoff_utc": "2026-12-12T19:45:00+00:00",
+      "market_odds": {
+        "1X2": {
+          "home": 1.6,
+          "draw": 4.05,
+          "away": 5.92
+        },
+        "OU25": {
+          "over": 1.79,
+          "under": 2.05
+        },
+        "AH": null
+      },
+      "A": {
+        "match_id": "SERIEA-2026-27-GW15-Como 1907-Bologna FC 1909",
+        "home": "Como 1907",
+        "away": "Bologna FC 1909",
+        "kickoff_utc": "2026-12-12T19:45:00+00:00",
+        "odd_score": 0.44999999999999996,
+        "avg5_odd_rate": 0.5,
+        "avg3_odd_rate": 0.3333333333333333,
+        "parity": "EVEN",
+        "parity_margin": 0.050000000000000044,
+        "1X2": "HOME",
+        "1X2_prob": 0.6004808655580044,
+        "1X2_odds": 1.6,
+        "OU25": "OVER",
+        "OU25_prob": 0.5338541666666666,
+        "OU25_odds": 1.79,
+        "rank_parity": null,
+        "rank_1X2": null,
+        "rank_OU25": null,
+        "selected_1X2_odds": 1.6,
+        "selected_OU25_odds": 1.79
+      },
+      "B": {
+        "match_id": "SERIEA-2026-27-GW15-Como 1907-Bologna FC 1909",
+        "home": "Como 1907",
+        "away": "Bologna FC 1909",
+        "kickoff_utc": "2026-12-12T19:45:00+00:00",
+        "fair_home": 0.6004808655580044,
+        "fair_draw": 0.23722700861550794,
+        "fair_away": 0.1622921258264877,
+        "pick_1x2": "HOME",
+        "p_1x2_pick": 0.6004808655580044,
+        "rank_1x2": null,
+        "selected_1x2_odds": 1.6,
+        "selected_1x2_gt_1_80": false,
+        "fair_over25": 0.5338541666666666,
+        "fair_under25": 0.46614583333333337,
+        "pick_ou25": "OVER",
+        "p_ou_pick": 0.5338541666666666,
+        "rank_ou25": null,
+        "selected_ou25_odds": 1.79,
+        "selected_ou25_gt_1_80": false,
+        "parity_direction": "EVEN",
+        "rank_parity": null,
+        "parity_p_odd": 0.45735356402354277,
+        "parity_model_agreement": 1.0,
+        "parity_margin": 0.04264643597645723,
+        "parity_confidence": "HIGH",
+        "ah_line_home": null,
+        "parity": "EVEN",
+        "agreement": 1.0
+      },
+      "C": {
+        "match_id": "SERIEA-2026-27-GW15-Como 1907-Bologna FC 1909",
+        "parity": "ODD",
+        "confidence": 0.045703430365836906,
+        "prob_bazi": 0.5723480796418547,
+        "prob_meihua": 0.5287330546886027,
+        "prob_ziwei": 0.5360291567670534,
+        "rank_parity": null
+      }
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW15-SS Lazio-AS Roma",
+      "home": "SS Lazio",
+      "away": "AS Roma",
+      "kickoff_utc": "2026-12-13T11:30:00+00:00",
+      "market_odds": {
+        "1X2": {
+          "home": 3.59,
+          "draw": 3.61,
+          "away": 2.03
+        },
+        "OU25": {
+          "over": 1.62,
+          "under": 2.32
+        },
+        "AH": null
+      },
+      "A": {
+        "match_id": "SERIEA-2026-27-GW15-SS Lazio-AS Roma",
+        "home": "SS Lazio",
+        "away": "AS Roma",
+        "kickoff_utc": "2026-12-13T11:30:00+00:00",
+        "odd_score": 0.57,
+        "avg5_odd_rate": 0.6,
+        "avg3_odd_rate": 0.5,
+        "parity": "ODD",
+        "parity_margin": 0.06999999999999995,
+        "1X2": "AWAY",
+        "1X2_prob": 0.4699719682766474,
+        "1X2_odds": 2.03,
+        "OU25": "OVER",
+        "OU25_prob": 0.5888324873096447,
+        "OU25_odds": 1.62,
+        "rank_parity": null,
+        "rank_1X2": null,
+        "rank_OU25": 3,
+        "selected_1X2_odds": 2.03,
+        "selected_OU25_odds": 1.62
+      },
+      "B": {
+        "match_id": "SERIEA-2026-27-GW15-SS Lazio-AS Roma",
+        "home": "SS Lazio",
+        "away": "AS Roma",
+        "kickoff_utc": "2026-12-13T11:30:00+00:00",
+        "fair_home": 0.2657501659057365,
+        "fair_draw": 0.2642778658176161,
+        "fair_away": 0.4699719682766474,
+        "pick_1x2": "AWAY",
+        "p_1x2_pick": 0.4699719682766474,
+        "rank_1x2": null,
+        "selected_1x2_odds": 2.03,
+        "selected_1x2_gt_1_80": true,
+        "fair_over25": 0.5888324873096447,
+        "fair_under25": 0.4111675126903554,
+        "pick_ou25": "OVER",
+        "p_ou_pick": 0.5888324873096447,
+        "rank_ou25": "R3",
+        "selected_ou25_odds": 1.62,
+        "selected_ou25_gt_1_80": false,
+        "parity_direction": "ODD",
+        "rank_parity": 3,
+        "parity_p_odd": 0.5535016613440593,
+        "parity_model_agreement": 1.0,
+        "parity_margin": 0.053501661344059315,
+        "parity_confidence": "HIGH",
+        "ah_line_home": null,
+        "parity": "ODD",
+        "agreement": 1.0
+      },
+      "C": {
+        "match_id": "SERIEA-2026-27-GW15-SS Lazio-AS Roma",
+        "parity": "ODD",
+        "confidence": 0.06150601638130626,
+        "prob_bazi": 0.5863939842314381,
+        "prob_meihua": 0.5031606900413427,
+        "prob_ziwei": 0.5949633748711379,
+        "rank_parity": 1
+      }
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW15-FC Internazionale Milano-Torino FC",
+      "home": "FC Internazionale Milano",
+      "away": "Torino FC",
+      "kickoff_utc": "2026-12-13T14:00:00+00:00",
+      "market_odds": {
+        "1X2": {
+          "home": 1.24,
+          "draw": 6.61,
+          "away": 11.59
+        },
+        "OU25": {
+          "over": 1.37,
+          "under": 2.95
+        },
+        "AH": null
+      },
+      "A": {
+        "match_id": "SERIEA-2026-27-GW15-FC Internazionale Milano-Torino FC",
+        "home": "FC Internazionale Milano",
+        "away": "Torino FC",
+        "kickoff_utc": "2026-12-13T14:00:00+00:00",
+        "odd_score": 0.24,
+        "avg5_odd_rate": 0.2,
+        "avg3_odd_rate": 0.3333333333333333,
+        "parity": "EVEN",
+        "parity_margin": 0.26,
+        "1X2": "HOME",
+        "1X2_prob": 0.7724493057425091,
+        "1X2_odds": 1.24,
+        "OU25": "OVER",
+        "OU25_prob": 0.6828703703703703,
+        "OU25_odds": 1.37,
+        "rank_parity": 1,
+        "rank_1X2": 1,
+        "rank_OU25": 1,
+        "selected_1X2_odds": 1.24,
+        "selected_OU25_odds": 1.37
+      },
+      "B": {
+        "match_id": "SERIEA-2026-27-GW15-FC Internazionale Milano-Torino FC",
+        "home": "FC Internazionale Milano",
+        "away": "Torino FC",
+        "kickoff_utc": "2026-12-13T14:00:00+00:00",
+        "fair_home": 0.7724493057425091,
+        "fair_draw": 0.1449072827716658,
+        "fair_away": 0.08264341148582496,
+        "pick_1x2": "HOME",
+        "p_1x2_pick": 0.7724493057425091,
+        "rank_1x2": "R1",
+        "selected_1x2_odds": 1.24,
+        "selected_1x2_gt_1_80": false,
+        "fair_over25": 0.6828703703703703,
+        "fair_under25": 0.3171296296296296,
+        "pick_ou25": "OVER",
+        "p_ou_pick": 0.6828703703703703,
+        "rank_ou25": "R1",
+        "selected_ou25_odds": 1.37,
+        "selected_ou25_gt_1_80": false,
+        "parity_direction": "ODD",
+        "rank_parity": null,
+        "parity_p_odd": 0.5470665990541181,
+        "parity_model_agreement": 1.0,
+        "parity_margin": 0.04706659905411814,
+        "parity_confidence": "HIGH",
+        "ah_line_home": null,
+        "parity": "ODD",
+        "agreement": 1.0
+      },
+      "C": {
+        "match_id": "SERIEA-2026-27-GW15-FC Internazionale Milano-Torino FC",
+        "parity": "ODD",
+        "confidence": -0.005340705653098521,
+        "prob_bazi": 0.5511501558280896,
+        "prob_meihua": 0.4147319105114,
+        "prob_ziwei": 0.5180958167012149,
+        "rank_parity": null
+      }
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW15-Parma Calcio 1913-ACF Fiorentina",
+      "home": "Parma Calcio 1913",
+      "away": "ACF Fiorentina",
+      "kickoff_utc": "2026-12-13T17:00:00+00:00",
+      "market_odds": {
+        "1X2": {
+          "home": 5.65,
+          "draw": 4.17,
+          "away": 1.59
+        },
+        "OU25": {
+          "over": 1.74,
+          "under": 2.12
+        },
+        "AH": null
+      },
+      "A": {
+        "match_id": "SERIEA-2026-27-GW15-Parma Calcio 1913-ACF Fiorentina",
+        "home": "Parma Calcio 1913",
+        "away": "ACF Fiorentina",
+        "kickoff_utc": "2026-12-13T17:00:00+00:00",
+        "odd_score": 0.62,
+        "avg5_odd_rate": 0.6,
+        "avg3_odd_rate": 0.6666666666666666,
+        "parity": "ODD",
+        "parity_margin": 0.12,
+        "1X2": "AWAY",
+        "1X2_prob": 0.6014274664767463,
+        "1X2_odds": 1.59,
+        "OU25": "OVER",
+        "OU25_prob": 0.5492227979274612,
+        "OU25_odds": 1.74,
+        "rank_parity": 3,
+        "rank_1X2": 3,
+        "rank_OU25": null,
+        "selected_1X2_odds": 1.59,
+        "selected_OU25_odds": 1.74
+      },
+      "B": {
+        "match_id": "SERIEA-2026-27-GW15-Parma Calcio 1913-ACF Fiorentina",
+        "home": "Parma Calcio 1913",
+        "away": "ACF Fiorentina",
+        "kickoff_utc": "2026-12-13T17:00:00+00:00",
+        "fair_home": 0.16925126932708434,
+        "fair_draw": 0.22932126419616944,
+        "fair_away": 0.6014274664767463,
+        "pick_1x2": "AWAY",
+        "p_1x2_pick": 0.6014274664767463,
+        "rank_1x2": "R3",
+        "selected_1x2_odds": 1.59,
+        "selected_1x2_gt_1_80": false,
+        "fair_over25": 0.5492227979274612,
+        "fair_under25": 0.45077720207253885,
+        "pick_ou25": "OVER",
+        "p_ou_pick": 0.5492227979274612,
+        "rank_ou25": null,
+        "selected_ou25_odds": 1.74,
+        "selected_ou25_gt_1_80": false,
+        "parity_direction": "ODD",
+        "rank_parity": null,
+        "parity_p_odd": 0.5454686973747055,
+        "parity_model_agreement": 1.0,
+        "parity_margin": 0.04546869737470549,
+        "parity_confidence": "HIGH",
+        "ah_line_home": null,
+        "parity": "ODD",
+        "agreement": 1.0
+      },
+      "C": {
+        "match_id": "SERIEA-2026-27-GW15-Parma Calcio 1913-ACF Fiorentina",
+        "parity": "ODD",
+        "confidence": 0.02005714849574247,
+        "prob_bazi": 0.5497739022646305,
+        "prob_meihua": 0.4844848166657318,
+        "prob_ziwei": 0.5259127265568653,
+        "rank_parity": null
+      }
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW15-SSC Napoli-AC Milan",
+      "home": "SSC Napoli",
+      "away": "AC Milan",
+      "kickoff_utc": "2026-12-13T19:45:00+00:00",
+      "market_odds": {
+        "1X2": {
+          "home": 2.32,
+          "draw": 3.45,
+          "away": 3.11
+        },
+        "OU25": {
+          "over": 1.84,
+          "under": 1.99
+        },
+        "AH": null
+      },
+      "A": {
+        "match_id": "SERIEA-2026-27-GW15-SSC Napoli-AC Milan",
+        "home": "SSC Napoli",
+        "away": "AC Milan",
+        "kickoff_utc": "2026-12-13T19:45:00+00:00",
+        "odd_score": 0.5499999999999999,
+        "avg5_odd_rate": 0.5,
+        "avg3_odd_rate": 0.6666666666666666,
+        "parity": "ODD",
+        "parity_margin": 0.04999999999999993,
+        "1X2": "HOME",
+        "1X2_prob": 0.4134889223737605,
+        "1X2_odds": 2.32,
+        "OU25": "OVER",
+        "OU25_prob": 0.5195822454308094,
+        "OU25_odds": 1.84,
+        "rank_parity": null,
+        "rank_1X2": null,
+        "rank_OU25": null,
+        "selected_1X2_odds": 2.32,
+        "selected_OU25_odds": 1.84
+      },
+      "B": {
+        "match_id": "SERIEA-2026-27-GW15-SSC Napoli-AC Milan",
+        "home": "SSC Napoli",
+        "away": "AC Milan",
+        "kickoff_utc": "2026-12-13T19:45:00+00:00",
+        "fair_home": 0.4134889223737605,
+        "fair_draw": 0.2780563188136592,
+        "fair_away": 0.30845475881258017,
+        "pick_1x2": "HOME",
+        "p_1x2_pick": 0.4134889223737605,
+        "rank_1x2": null,
+        "selected_1x2_odds": 2.32,
+        "selected_1x2_gt_1_80": true,
+        "fair_over25": 0.5195822454308094,
+        "fair_under25": 0.4804177545691906,
+        "pick_ou25": "OVER",
+        "p_ou_pick": 0.5195822454308094,
+        "rank_ou25": null,
+        "selected_ou25_odds": 1.84,
+        "selected_ou25_gt_1_80": true,
+        "parity_direction": "EVEN",
+        "rank_parity": null,
+        "parity_p_odd": 0.4728687966582704,
+        "parity_model_agreement": 1.0,
+        "parity_margin": 0.02713120334172958,
+        "parity_confidence": "MEDIUM",
+        "ah_line_home": null,
+        "parity": "EVEN",
+        "agreement": 1.0
+      },
+      "C": {
+        "match_id": "SERIEA-2026-27-GW15-SSC Napoli-AC Milan",
+        "parity": "ODD",
+        "confidence": 0.003309100890391381,
+        "prob_bazi": 0.5835023709259061,
+        "prob_meihua": 0.4040138844791645,
+        "prob_ziwei": 0.5224110472661037,
+        "rank_parity": null
+      }
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW15-Atalanta BC-Genoa CFC",
+      "home": "Atalanta BC",
+      "away": "Genoa CFC",
+      "kickoff_utc": "2026-12-14T17:30:00+00:00",
+      "market_odds": {
+        "1X2": {
+          "home": 1.82,
+          "draw": 3.86,
+          "away": 4.26
+        },
+        "OU25": {
+          "over": 1.7,
+          "under": 2.19
+        },
+        "AH": null
+      },
+      "A": {
+        "match_id": "SERIEA-2026-27-GW15-Atalanta BC-Genoa CFC",
+        "home": "Atalanta BC",
+        "away": "Genoa CFC",
+        "kickoff_utc": "2026-12-14T17:30:00+00:00",
+        "odd_score": 0.39999999999999997,
+        "avg5_odd_rate": 0.5,
+        "avg3_odd_rate": 0.16666666666666666,
+        "parity": "EVEN",
+        "parity_margin": 0.10000000000000003,
+        "1X2": "HOME",
+        "1X2_prob": 0.5266670937159695,
+        "1X2_odds": 1.82,
+        "OU25": "OVER",
+        "OU25_prob": 0.5629820051413882,
+        "OU25_odds": 1.7,
+        "rank_parity": null,
+        "rank_1X2": null,
+        "rank_OU25": null,
+        "selected_1X2_odds": 1.82,
+        "selected_OU25_odds": 1.7
+      },
+      "B": {
+        "match_id": "SERIEA-2026-27-GW15-Atalanta BC-Genoa CFC",
+        "home": "Atalanta BC",
+        "away": "Genoa CFC",
+        "kickoff_utc": "2026-12-14T17:30:00+00:00",
+        "fair_home": 0.5266670937159695,
+        "fair_draw": 0.24832489910960226,
+        "fair_away": 0.22500800717442832,
+        "pick_1x2": "HOME",
+        "p_1x2_pick": 0.5266670937159695,
+        "rank_1x2": null,
+        "selected_1x2_odds": 1.82,
+        "selected_1x2_gt_1_80": true,
+        "fair_over25": 0.5629820051413882,
+        "fair_under25": 0.4370179948586118,
+        "pick_ou25": "OVER",
+        "p_ou_pick": 0.5629820051413882,
+        "rank_ou25": null,
+        "selected_ou25_odds": 1.7,
+        "selected_ou25_gt_1_80": false,
+        "parity_direction": "ODD",
+        "rank_parity": 1,
+        "parity_p_odd": 0.6169584269197277,
+        "parity_model_agreement": 1.0,
+        "parity_margin": 0.11695842691972769,
+        "parity_confidence": "HIGH",
+        "ah_line_home": null,
+        "parity": "ODD",
+        "agreement": 1.0
+      },
+      "C": {
+        "match_id": "SERIEA-2026-27-GW15-Atalanta BC-Genoa CFC",
+        "parity": "ODD",
+        "confidence": -0.0015898405750514044,
+        "prob_bazi": 0.5588845678892963,
+        "prob_meihua": 0.42617032185846526,
+        "prob_ziwei": 0.5101755885270841,
+        "rank_parity": null
+      }
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW15-Juventus FC-AC Monza",
+      "home": "Juventus FC",
+      "away": "AC Monza",
+      "kickoff_utc": "2026-12-14T19:45:00+00:00",
+      "market_odds": {
+        "1X2": {
+          "home": 1.42,
+          "draw": 4.78,
+          "away": 7.53
+        },
+        "OU25": {
+          "over": 1.7,
+          "under": 2.16
+        },
+        "AH": null
+      },
+      "A": {
+        "match_id": "SERIEA-2026-27-GW15-Juventus FC-AC Monza",
+        "home": "Juventus FC",
+        "away": "AC Monza",
+        "kickoff_utc": "2026-12-14T19:45:00+00:00",
+        "odd_score": 0.37999999999999995,
+        "avg5_odd_rate": 0.4,
+        "avg3_odd_rate": 0.3333333333333333,
+        "parity": "EVEN",
+        "parity_margin": 0.12000000000000005,
+        "1X2": "HOME",
+        "1X2_prob": 0.6731059812692619,
+        "1X2_odds": 1.42,
+        "OU25": "OVER",
+        "OU25_prob": 0.5595854922279793,
+        "OU25_odds": 1.7,
+        "rank_parity": null,
+        "rank_1X2": 2,
+        "rank_OU25": null,
+        "selected_1X2_odds": 1.42,
+        "selected_OU25_odds": 1.7
+      },
+      "B": {
+        "match_id": "SERIEA-2026-27-GW15-Juventus FC-AC Monza",
+        "home": "Juventus FC",
+        "away": "AC Monza",
+        "kickoff_utc": "2026-12-14T19:45:00+00:00",
+        "fair_home": 0.6731059812692619,
+        "fair_draw": 0.1999603542682744,
+        "fair_away": 0.1269336644624637,
+        "pick_1x2": "HOME",
+        "p_1x2_pick": 0.6731059812692619,
+        "rank_1x2": "R2",
+        "selected_1x2_odds": 1.42,
+        "selected_1x2_gt_1_80": false,
+        "fair_over25": 0.5595854922279793,
+        "fair_under25": 0.4404145077720207,
+        "pick_ou25": "OVER",
+        "p_ou_pick": 0.5595854922279793,
+        "rank_ou25": null,
+        "selected_ou25_odds": 1.7,
+        "selected_ou25_gt_1_80": false,
+        "parity_direction": "ODD",
+        "rank_parity": null,
+        "parity_p_odd": 0.5370102145514803,
+        "parity_model_agreement": 1.0,
+        "parity_margin": 0.03701021455148035,
+        "parity_confidence": "MEDIUM",
+        "ah_line_home": null,
+        "parity": "ODD",
+        "agreement": 1.0
+      },
+      "C": {
+        "match_id": "SERIEA-2026-27-GW15-Juventus FC-AC Monza",
+        "parity": "ODD",
+        "confidence": 0.05844907042778058,
+        "prob_bazi": 0.5894526887731777,
+        "prob_meihua": 0.5084242509195219,
+        "prob_ziwei": 0.5774702715906422,
+        "rank_parity": 2
+      }
+    }
+  ],
+  "sparse_watch": {
+    "X01": {
+      "status": "PASS",
+      "triggers": [],
+      "R1": null,
+      "historical_exploratory": "7/7",
+      "prospective_through_GW14": "0/0"
+    },
+    "X02": {
+      "status": "PASS",
+      "triggers": [],
+      "R1": null,
+      "historical_exploratory": "13/13",
+      "prospective_through_GW14": "0/0"
+    }
+  },
+  "model_checks": {
+    "B_two_runs_equal": true,
+    "C_GW14_replay_all_equal": true
+  },
+  "source_urls": [
+    "https://www.legaseriea.it/serie-a/calendario-risultati",
+    "https://betmonitor.com/mobile/odds-comparison/football/italy-serie-a/10000124"
+  ],
+  "limitations": [
+    "Current multi-book market proxy, not Bet365 opening or executable odds",
+    "A/B/C research/challenger/shadow, no Official merge",
+    "C uses event-clock proxy and frozen historical encodings; astrology not established predictive method",
+    "Inherited history date-only ordering for GW1-10"
+  ],
+  "D_research": {
+    "status": "TEST_ONLY",
+    "rules": {
+      "D01": {
+        "status": "PASS",
+        "all_triggers": [],
+        "R1": null,
+        "rank_rule": "match_id ascending; maximum one per round",
+        "rule_id": 293712
+      },
+      "D02": {
+        "status": "PASS",
+        "all_triggers": [],
+        "R1": null,
+        "rank_rule": "match_id ascending; maximum one per round",
+        "rule_id": 174920
+      },
+      "D_A210332": {
+        "status": "R1",
+        "all_triggers": [
+          {
+            "match_id": "SERIEA-2026-27-GW15-Como 1907-Bologna FC 1909",
+            "home": "Como 1907",
+            "away": "Bologna FC 1909",
+            "Bproxy": 0.40390867229888133,
+            "hour_rome": 20.75,
+            "gap_clean": 0.5,
+            "p_score_odd": 0.44242502238671516,
+            "score_original": "EVEN",
+            "score_pick": "EVEN",
+            "score_flip": false,
+            "score_margin": 0.05757497761328484,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": true,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank_A": null
+          }
+        ],
+        "R1": {
+          "match_id": "SERIEA-2026-27-GW15-Como 1907-Bologna FC 1909",
+          "home": "Como 1907",
+          "away": "Bologna FC 1909",
+          "Bproxy": 0.40390867229888133,
+          "hour_rome": 20.75,
+          "gap_clean": 0.5,
+          "p_score_odd": 0.44242502238671516,
+          "score_original": "EVEN",
+          "score_pick": "EVEN",
+          "score_flip": false,
+          "score_margin": 0.05757497761328484,
+          "gates": {
+            "D01": false,
+            "D02": false,
+            "D_A210332": true,
+            "D_SCORE340069": false
+          },
+          "pick": "ODD",
+          "rank_A": null
+        },
+        "rank_rule": "match_id ascending; maximum one per round",
+        "rule_id": 210332
+      },
+      "D_SCORE340069": {
+        "status": "RESEARCH_PREMATCH",
+        "rule_id": 340069,
+        "all_matches": [
+          {
+            "match_id": "SERIEA-2026-27-GW15-SS Lazio-AS Roma",
+            "home": "SS Lazio",
+            "away": "AS Roma",
+            "Bproxy": 0.5616055709650026,
+            "hour_rome": 12.5,
+            "gap_clean": 0.2,
+            "p_score_odd": 0.6950535192480645,
+            "score_original": "ODD",
+            "score_pick": "ODD",
+            "score_flip": false,
+            "score_margin": 0.19505351924806447,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank": 1
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-Parma Calcio 1913-ACF Fiorentina",
+            "home": "Parma Calcio 1913",
+            "away": "ACF Fiorentina",
+            "Bproxy": 0.5510999364005517,
+            "hour_rome": 18.0,
+            "gap_clean": 0.39999999999999997,
+            "p_score_odd": 0.6790594913518404,
+            "score_original": "ODD",
+            "score_pick": "ODD",
+            "score_flip": false,
+            "score_margin": 0.1790594913518404,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank": 2
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-Udinese Calcio-Frosinone Calcio",
+            "home": "Udinese Calcio",
+            "away": "Frosinone Calcio",
+            "Bproxy": 0.6904165559888765,
+            "hour_rome": 20.75,
+            "gap_clean": 0.09999999999999998,
+            "p_score_odd": 0.662146102784643,
+            "score_original": "ODD",
+            "score_pick": "ODD",
+            "score_flip": false,
+            "score_margin": 0.16214610278464303,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank": 3
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-US Lecce-US Sassuolo Calcio",
+            "home": "US Lecce",
+            "away": "US Sassuolo Calcio",
+            "Bproxy": 0.576882343720112,
+            "hour_rome": 18.0,
+            "gap_clean": 0.09999999999999998,
+            "p_score_odd": 0.6291941175397404,
+            "score_original": "ODD",
+            "score_pick": "ODD",
+            "score_flip": false,
+            "score_margin": 0.12919411753974042,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank": null
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-Juventus FC-AC Monza",
+            "home": "Juventus FC",
+            "away": "AC Monza",
+            "Bproxy": 0.5358161963830033,
+            "hour_rome": 20.75,
+            "gap_clean": 0.30000000000000004,
+            "p_score_odd": 0.6215658952661608,
+            "score_original": "ODD",
+            "score_pick": "ODD",
+            "score_flip": false,
+            "score_margin": 0.1215658952661608,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank": null
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-Atalanta BC-Genoa CFC",
+            "home": "Atalanta BC",
+            "away": "Genoa CFC",
+            "Bproxy": 0.6154217771130337,
+            "hour_rome": 18.5,
+            "gap_clean": 0.2,
+            "p_score_odd": 0.6154895614692086,
+            "score_original": "ODD",
+            "score_pick": "ODD",
+            "score_flip": false,
+            "score_margin": 0.11548956146920863,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank": null
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-FC Internazionale Milano-Torino FC",
+            "home": "FC Internazionale Milano",
+            "away": "Torino FC",
+            "Bproxy": 0.5363748348630312,
+            "hour_rome": 15.0,
+            "gap_clean": 0.10000000000000003,
+            "p_score_odd": 0.4171728402285948,
+            "score_original": "EVEN",
+            "score_pick": "EVEN",
+            "score_flip": false,
+            "score_margin": 0.0828271597714052,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "EVEN",
+            "rank": null
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-Como 1907-Bologna FC 1909",
+            "home": "Como 1907",
+            "away": "Bologna FC 1909",
+            "Bproxy": 0.40390867229888133,
+            "hour_rome": 20.75,
+            "gap_clean": 0.5,
+            "p_score_odd": 0.44242502238671516,
+            "score_original": "EVEN",
+            "score_pick": "EVEN",
+            "score_flip": false,
+            "score_margin": 0.05757497761328484,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": true,
+              "D_SCORE340069": false
+            },
+            "pick": "EVEN",
+            "rank": null
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-Cagliari Calcio-Venezia FC",
+            "home": "Cagliari Calcio",
+            "away": "Venezia FC",
+            "Bproxy": 0.4573977790433768,
+            "hour_rome": 15.0,
+            "gap_clean": 0.09999999999999998,
+            "p_score_odd": 0.5479594472839449,
+            "score_original": "ODD",
+            "score_pick": "ODD",
+            "score_flip": false,
+            "score_margin": 0.047959447283944856,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank": null
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-SSC Napoli-AC Milan",
+            "home": "SSC Napoli",
+            "away": "AC Milan",
+            "Bproxy": 0.5169652473634264,
+            "hour_rome": 20.75,
+            "gap_clean": 0.19999999999999996,
+            "p_score_odd": 0.49094975526591156,
+            "score_original": "EVEN",
+            "score_pick": "EVEN",
+            "score_flip": false,
+            "score_margin": 0.009050244734088442,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "EVEN",
+            "rank": null
+          }
+        ],
+        "R1_R2_R3": [
+          {
+            "match_id": "SERIEA-2026-27-GW15-SS Lazio-AS Roma",
+            "home": "SS Lazio",
+            "away": "AS Roma",
+            "Bproxy": 0.5616055709650026,
+            "hour_rome": 12.5,
+            "gap_clean": 0.2,
+            "p_score_odd": 0.6950535192480645,
+            "score_original": "ODD",
+            "score_pick": "ODD",
+            "score_flip": false,
+            "score_margin": 0.19505351924806447,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank": 1
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-Parma Calcio 1913-ACF Fiorentina",
+            "home": "Parma Calcio 1913",
+            "away": "ACF Fiorentina",
+            "Bproxy": 0.5510999364005517,
+            "hour_rome": 18.0,
+            "gap_clean": 0.39999999999999997,
+            "p_score_odd": 0.6790594913518404,
+            "score_original": "ODD",
+            "score_pick": "ODD",
+            "score_flip": false,
+            "score_margin": 0.1790594913518404,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank": 2
+          },
+          {
+            "match_id": "SERIEA-2026-27-GW15-Udinese Calcio-Frosinone Calcio",
+            "home": "Udinese Calcio",
+            "away": "Frosinone Calcio",
+            "Bproxy": 0.6904165559888765,
+            "hour_rome": 20.75,
+            "gap_clean": 0.09999999999999998,
+            "p_score_odd": 0.662146102784643,
+            "score_original": "ODD",
+            "score_pick": "ODD",
+            "score_flip": false,
+            "score_margin": 0.16214610278464303,
+            "gates": {
+              "D01": false,
+              "D02": false,
+              "D_A210332": false,
+              "D_SCORE340069": false
+            },
+            "pick": "ODD",
+            "rank": 3
+          }
+        ],
+        "flip_count": 0,
+        "rank_rule": "original score margin descending then match_id"
+      }
+    },
+    "diagnostics": [
+      {
+        "match_id": "SERIEA-2026-27-GW15-Udinese Calcio-Frosinone Calcio",
+        "home": "Udinese Calcio",
+        "away": "Frosinone Calcio",
+        "Bproxy": 0.6904165559888765,
+        "hour_rome": 20.75,
+        "gap_clean": 0.09999999999999998,
+        "p_score_odd": 0.662146102784643,
+        "score_original": "ODD",
+        "score_pick": "ODD",
+        "score_flip": false,
+        "score_margin": 0.16214610278464303,
+        "gates": {
+          "D01": false,
+          "D02": false,
+          "D_A210332": false,
+          "D_SCORE340069": false
+        }
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW15-Cagliari Calcio-Venezia FC",
+        "home": "Cagliari Calcio",
+        "away": "Venezia FC",
+        "Bproxy": 0.4573977790433768,
+        "hour_rome": 15.0,
+        "gap_clean": 0.09999999999999998,
+        "p_score_odd": 0.5479594472839449,
+        "score_original": "ODD",
+        "score_pick": "ODD",
+        "score_flip": false,
+        "score_margin": 0.047959447283944856,
+        "gates": {
+          "D01": false,
+          "D02": false,
+          "D_A210332": false,
+          "D_SCORE340069": false
+        }
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW15-US Lecce-US Sassuolo Calcio",
+        "home": "US Lecce",
+        "away": "US Sassuolo Calcio",
+        "Bproxy": 0.576882343720112,
+        "hour_rome": 18.0,
+        "gap_clean": 0.09999999999999998,
+        "p_score_odd": 0.6291941175397404,
+        "score_original": "ODD",
+        "score_pick": "ODD",
+        "score_flip": false,
+        "score_margin": 0.12919411753974042,
+        "gates": {
+          "D01": false,
+          "D02": false,
+          "D_A210332": false,
+          "D_SCORE340069": false
+        }
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW15-Como 1907-Bologna FC 1909",
+        "home": "Como 1907",
+        "away": "Bologna FC 1909",
+        "Bproxy": 0.40390867229888133,
+        "hour_rome": 20.75,
+        "gap_clean": 0.5,
+        "p_score_odd": 0.44242502238671516,
+        "score_original": "EVEN",
+        "score_pick": "EVEN",
+        "score_flip": false,
+        "score_margin": 0.05757497761328484,
+        "gates": {
+          "D01": false,
+          "D02": false,
+          "D_A210332": true,
+          "D_SCORE340069": false
+        }
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW15-SS Lazio-AS Roma",
+        "home": "SS Lazio",
+        "away": "AS Roma",
+        "Bproxy": 0.5616055709650026,
+        "hour_rome": 12.5,
+        "gap_clean": 0.2,
+        "p_score_odd": 0.6950535192480645,
+        "score_original": "ODD",
+        "score_pick": "ODD",
+        "score_flip": false,
+        "score_margin": 0.19505351924806447,
+        "gates": {
+          "D01": false,
+          "D02": false,
+          "D_A210332": false,
+          "D_SCORE340069": false
+        }
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW15-FC Internazionale Milano-Torino FC",
+        "home": "FC Internazionale Milano",
+        "away": "Torino FC",
+        "Bproxy": 0.5363748348630312,
+        "hour_rome": 15.0,
+        "gap_clean": 0.10000000000000003,
+        "p_score_odd": 0.4171728402285948,
+        "score_original": "EVEN",
+        "score_pick": "EVEN",
+        "score_flip": false,
+        "score_margin": 0.0828271597714052,
+        "gates": {
+          "D01": false,
+          "D02": false,
+          "D_A210332": false,
+          "D_SCORE340069": false
+        }
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW15-Parma Calcio 1913-ACF Fiorentina",
+        "home": "Parma Calcio 1913",
+        "away": "ACF Fiorentina",
+        "Bproxy": 0.5510999364005517,
+        "hour_rome": 18.0,
+        "gap_clean": 0.39999999999999997,
+        "p_score_odd": 0.6790594913518404,
+        "score_original": "ODD",
+        "score_pick": "ODD",
+        "score_flip": false,
+        "score_margin": 0.1790594913518404,
+        "gates": {
+          "D01": false,
+          "D02": false,
+          "D_A210332": false,
+          "D_SCORE340069": false
+        }
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW15-SSC Napoli-AC Milan",
+        "home": "SSC Napoli",
+        "away": "AC Milan",
+        "Bproxy": 0.5169652473634264,
+        "hour_rome": 20.75,
+        "gap_clean": 0.19999999999999996,
+        "p_score_odd": 0.49094975526591156,
+        "score_original": "EVEN",
+        "score_pick": "EVEN",
+        "score_flip": false,
+        "score_margin": 0.009050244734088442,
+        "gates": {
+          "D01": false,
+          "D02": false,
+          "D_A210332": false,
+          "D_SCORE340069": false
+        }
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW15-Atalanta BC-Genoa CFC",
+        "home": "Atalanta BC",
+        "away": "Genoa CFC",
+        "Bproxy": 0.6154217771130337,
+        "hour_rome": 18.5,
+        "gap_clean": 0.2,
+        "p_score_odd": 0.6154895614692086,
+        "score_original": "ODD",
+        "score_pick": "ODD",
+        "score_flip": false,
+        "score_margin": 0.11548956146920863,
+        "gates": {
+          "D01": false,
+          "D02": false,
+          "D_A210332": false,
+          "D_SCORE340069": false
+        }
+      },
+      {
+        "match_id": "SERIEA-2026-27-GW15-Juventus FC-AC Monza",
+        "home": "Juventus FC",
+        "away": "AC Monza",
+        "Bproxy": 0.5358161963830033,
+        "hour_rome": 20.75,
+        "gap_clean": 0.30000000000000004,
+        "p_score_odd": 0.6215658952661608,
+        "score_original": "ODD",
+        "score_pick": "ODD",
+        "score_flip": false,
+        "score_margin": 0.1215658952661608,
+        "gates": {
+          "D01": false,
+          "D02": false,
+          "D_A210332": false,
+          "D_SCORE340069": false
+        }
+      }
+    ],
+    "limitations": [
+      "Bproxy refit once using fixed historical matrices through 2025-26, not live B; C frozen current scores instead of historical rolling C. Score logistic trained through 2025-26 from original feature loop.",
+      "Current historical features inherit date-only ordering in GW1-10. D01/D02 selected after audit, historical rates exploratory. No 75% or 85% validated.",
+      "All ranks and gates frozen before kickoff. No changes to A/B/C."
+    ],
+    "freeze_utc": "2026-12-10T12:01:24.438797+00:00"
+  },
+  "direction_counts": {
+    "A": {
+      "ODD": 5,
+      "EVEN": 5
+    },
+    "B": {
+      "ODD": 7,
+      "EVEN": 3
+    },
+    "C": {
+      "ODD": 10,
+      "EVEN": 0
+    }
+  },
+  "prior_cumulative_research_only": {
+    "A": {
+      "1X2": {
+        "hits": 17,
+        "n": 30,
+        "pct": 56.666666666666664
+      },
+      "1X2_R": {
+        "R1": {
+          "hits": 3,
+          "n": 3,
+          "pct": 100.0
+        },
+        "R2": {
+          "hits": 2,
+          "n": 3,
+          "pct": 66.66666666666667
+        },
+        "R3": {
+          "hits": 3,
+          "n": 3,
+          "pct": 100.0
+        }
+      },
+      "1X2_Top3": {
+        "hits": 8,
+        "n": 9,
+        "pct": 88.88888888888889
+      },
+      "OU25": {
+        "hits": 20,
+        "n": 30,
+        "pct": 66.66666666666667
+      },
+      "OU25_R": {
+        "R1": {
+          "hits": 3,
+          "n": 3,
+          "pct": 100.0
+        },
+        "R2": {
+          "hits": 2,
+          "n": 3,
+          "pct": 66.66666666666667
+        },
+        "R3": {
+          "hits": 1,
+          "n": 3,
+          "pct": 33.333333333333336
+        }
+      },
+      "OU25_Top3": {
+        "hits": 6,
+        "n": 9,
+        "pct": 66.66666666666667
+      },
+      "parity": {
+        "hits": 11,
+        "n": 30,
+        "pct": 36.666666666666664
+      },
+      "parity_R": {
+        "R1": {
+          "hits": 2,
+          "n": 3,
+          "pct": 66.66666666666667
+        },
+        "R2": {
+          "hits": 0,
+          "n": 3,
+          "pct": 0.0
+        },
+        "R3": {
+          "hits": 2,
+          "n": 3,
+          "pct": 66.66666666666667
+        }
+      },
+      "parity_Top3": {
+        "hits": 4,
+        "n": 9,
+        "pct": 44.44444444444444
+      }
+    },
+    "B": {
+      "parity": {
+        "hits": 12,
+        "n": 30,
+        "pct": 40.0
+      },
+      "parity_R": {
+        "R1": {
+          "hits": 1,
+          "n": 3,
+          "pct": 33.333333333333336
+        },
+        "R2": {
+          "hits": 2,
+          "n": 3,
+          "pct": 66.66666666666667
+        },
+        "R3": {
+          "hits": 2,
+          "n": 3,
+          "pct": 66.66666666666667
+        }
+      },
+      "parity_Top3": {
+        "hits": 5,
+        "n": 9,
+        "pct": 55.55555555555556
+      }
+    },
+    "C": {
+      "parity": {
+        "hits": 13,
+        "n": 30,
+        "pct": 43.333333333333336
+      },
+      "parity_R": {
+        "R1": {
+          "hits": 2,
+          "n": 3,
+          "pct": 66.66666666666667
+        },
+        "R2": {
+          "hits": 1,
+          "n": 3,
+          "pct": 33.333333333333336
+        },
+        "R3": {
+          "hits": 1,
+          "n": 3,
+          "pct": 33.333333333333336
+        }
+      },
+      "parity_Top3": {
+        "hits": 4,
+        "n": 9,
+        "pct": 44.44444444444444
+      }
+    }
+  }
+}
