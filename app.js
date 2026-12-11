@@ -261,24 +261,23 @@ function laligaParityTripleData(){
  if(rows.some(x=>Object.values(x.tracks).some(t=>!['單','雙'].includes(t.pick))))return null;
  const gw14=window.NEXT_ROUND_DATA?.find(x=>x.league==='LALIGA'&&x.gw===14&&x.record_id==='LALIGA-2026-27-GW14-20261125-RESEARCH-A-B-REBUILT')||null;
  const all=rows.map(x=>({score:x.score,actualParity:x.actualParity,tracks:x.tracks}));
- // Do not count future fixtures unless the round is independently completed and settled.
- if(gw14?.raw?.settlement?.status==='COMPLETE'){
-  const ps=D.predictions.filter(x=>x.record_id===gw14.record_id);
-  const pending=gw14.rows.map(f=>{
-   const p=ps.find(x=>x.match_id===f.match_id);
-   const sc=p?result(p)?.score:null;
-   const score=Array.isArray(sc)&&sc.length===2?sc:null;
+ // Count only complete append-only settled rounds, not immutable prematch status.
+ const settledRounds=[13];
+ for(const gw of [14,15]){
+  const round=window.NEXT_ROUND_DATA?.find(x=>x.league==='LALIGA'&&x.gw===gw);
+  const q=window.ROUND_SYNC_20261203?.settlement?.rounds?.find(x=>x.parent_record_id===round?.record_id&&x.status==='SETTLEMENT_COMPLETE');
+  if(!round||!q||round.rows.length!==10)continue;
+  const byId=new Map(q.fixtures.map(x=>[x.match_id,x.score]));
+  const pending=round.rows.map(f=>{
+   const sc=byId.get(f.match_id),score=Array.isArray(sc)&&sc.length===2&&sc.every(v=>Number.isInteger(v)&&v>=0)?sc:null;
    const actualParity=score?(score[0]+score[1])%2?'單':'雙':null;
    const keys={A:'A · 定性延續',B:'B · EXTENDED',C:'REBUILT V1'};
-   const tracks=Object.fromEntries(Object.entries(keys).map(([k,v])=>{
-    const t=f.tracks?.[v]||{};
-    return [k,{pick:t.pick||null,rank:t.rank||null,hit:actualParity===null?null:t.pick===actualParity}];
-   }));
+   const tracks=Object.fromEntries(Object.entries(keys).map(([k,v])=>{const t=f.tracks?.[v]||{};return [k,{pick:t.pick||null,rank:t.rank||null,hit:actualParity===null?null:t.pick===actualParity}]}));
    return {score,actualParity,tracks};
   });
-  if(pending.length===10&&pending.every(x=>x.score&&Object.values(x.tracks).every(t=>['單','雙'].includes(t.pick))))all.push(...pending);
+  if(pending.length===10&&pending.every(x=>x.score&&Object.values(x.tracks).every(t=>['單','雙'].includes(t.pick)))){all.push(...pending);settledRounds.push(gw);}
  }
- return {cfg,ids,rows,gw14,all,settled:rows.every(x=>!!x.score)};
+ return {cfg,ids,rows,gw14,all,settledRounds,settled:rows.every(x=>!!x.score)};
 }
 function laligaParityStat(d,k,rank=null){
  let h=0,n=0;
@@ -342,7 +341,7 @@ function laligaParityStatsTable(d){
   return laligaParityRate({h,n});
  })];
  return '<div class="panel"><h2>三模型單雙勝率與 R1／R2／R3 前推累計</h2>'
-  +'<p class="muted">同一場對各模型各計一次；只計已完整核實結算的前推輪次。目前 GW13 已結算，GW14 賽前預測不計。三線全部 Research，不納入 Official。</p>'
+  +'<p class="muted">同一場對各模型各計一次；只計已完整核實結算的前推輪次。目前完整結算 GW'+esc(d.settledRounds.join('、GW'))+'；尚未結算輪次不計。三線全部 Research，不納入 Official。</p>'
   +table(['指標','A · V2 延續','B · EXTENDED','C · REBUILT V1'],
    [metric('全輪單雙',null),metric('單雙 R1',1),metric('單雙 R2',2),metric('單雙 R3',3),combined('R1＋R2 累計',2),combined('R1＋R2＋R3 累計',3)])
   +'</div>';
@@ -399,11 +398,11 @@ function laligaParityOverview(){
  const d=laligaParityTripleData();if(!d)return '';
  const keys=['A','B','C'];
  const s=keys.map(k=>k+'：'+laligaParityStat(d,k).h+'/'+laligaParityStat(d,k).n).join('　｜　');
- return '<div class="panel"><div class="heading"><div><h2>西甲單雙 A／B／C 三模型同表｜GW13 已結算</h2>'
+ return '<div class="panel"><div class="heading"><div><h2>西甲單雙 A／B／C 三模型｜GW13–15 已結算</h2>'
   +'<p class="sub">原版 V2 定性延續 · EXTENDED 六季固定 · REBUILT V1；各線獨立 R1／R2／R3，不混入 Official。</p></div>'
-  +'<a class="button primary" href="#laligaparity">查看 GW14 賽前與三模型勝率 →</a></div>'
+  +'<a class="button primary" href="#laligaparity">查看 GW16 賽前、研究線與三模型勝率 →</a></div>'
   +table(['台灣時間','比賽','A · V2','B · EXTENDED','C · REBUILT','分歧','GW13 賽果'],laligaParityComparisonRows(d))
-  +'<p class="muted"><strong>GW13 單雙：</strong>'+esc(s)+'。GW14 已封存、尚未結算，詳細資料請進入三模型比較頁。</p></div>';
+  +'<p class="muted"><strong>GW13–15 累計單雙：</strong>'+esc(s)+'。GW16 已封存、尚未結算，詳細資料請進入三模型比較頁。</p></div>';
 }
 function laligaParityDualPage(){
  const d=laligaParityTripleData();
@@ -424,6 +423,7 @@ function laligaParityDualPage(){
  const top=recent&&window.latestRoundView?window.latestRoundView(recent.record_id):"";
  return heading('LALIGA / PARITY A+B+C','西甲單雙 · A／B／C 三模型對照','2026–27 · 全場單雙方向、R1／R2／R3、逐場比分、整輪與前推累計勝率分開核算。')
   +'<div class="notice"><strong>A：</strong>V2 定性延續，非原版 Exact 自動重播。<strong>B：</strong>六季固定 EXTENDED，使用代理盤口。<strong>C：</strong>V2 REBUILT V1，獨立凍結重建方法。三條都是 Research，正式高信心依封存規則 PASS／NOT_RUN。沒有擅自改模型或預測。</div>'
+  +laligaParityStatsTable(d)
   +top
   +laligaGw13PerformancePanel()
   +'<div class="panel"><h2>GW13｜三條模型逐場賽後對答案（各 10 場）</h2>'
@@ -434,7 +434,7 @@ function laligaParityDualPage(){
   +'<p class="muted">僅研究相對順位；B 在 GW13 只有皇馬 R1 通過嚴格信心門檻。研究排名不等於正式投注 R 位。</p></div>'
   +'<div class="panel"><h2>歷史對照（不能併入前推累計）</h2>'
   +table(['樣本期間','A · 既有研究','B · 回溯留出','C · REBUILT'],histRows)
-  +'<p class="muted">GW9–12 A 為當時研究方向，與 GW13 A 不屬完全相同的可自動重播程式；B GW1–12 為回溯留出，不是當時真正逐輪賽前發布。這些數字與上方 GW13 前推累計完全分開。</p></div>'
+  +'<p class="muted">GW9–12 A 為當時研究方向，與 GW13 A 不屬完全相同的可自動重播程式；B GW1–12 為回溯留出，不是當時真正逐輪賽前發布。這些數字與上方 GW13–15 前推累計完全分開。</p></div>'
   +'<div class="panel"><h2>賽前封存資料與模型身分</h2>'
   +'<a class="button" href="#round/'+esc(d.ids.A)+'">A 賽前封存及 1X2／大小 →</a> '
   +'<a class="button" href="#round/'+esc(d.ids.B)+'">B 固定 EXTENDED →</a> '
