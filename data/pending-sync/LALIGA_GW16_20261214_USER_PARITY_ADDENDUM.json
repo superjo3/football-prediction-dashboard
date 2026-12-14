@@ -1,0 +1,38 @@
+{
+  "schema": "USER_PARITY_RESULT_ADDENDUM_V1",
+  "round": "LALIGA-2026-27-GW16",
+  "created_date_taipei": "2026-12-14",
+  "parent_result": "data/pending-sync/LALIGA_GW16_20261214_SETTLEMENT_PARTIAL.json",
+  "source": "User's Dec 11 cross-league conversation (13:00 UTC); two explicitly stated LaLiga selections; final deletion of any pick from original five not verified",
+  "scope": "user selections only; separate from model performance",
+  "selections": [
+    {
+      "match_id": "LALIGA-GW16-04",
+      "fixture": "馬拉加 vs 巴塞隆拿",
+      "pick": "單",
+      "score": [
+        0,
+        6
+      ],
+      "actual": "雙",
+      "hit": false
+    },
+    {
+      "match_id": "LALIGA-GW16-03",
+      "fixture": "維拉利爾 vs 華歷簡奴",
+      "pick": "單",
+      "score": [
+        2,
+        0
+      ],
+      "actual": "雙",
+      "hit": false
+    }
+  ],
+  "summary": {
+    "hits": 0,
+    "n": 2
+  },
+  "final_bet_slip_verified": false,
+  "original_prematch_unchanged": true
+}
