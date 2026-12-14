@@ -1,0 +1,1144 @@
+{
+  "schema": "RESULT_ADDENDUM_PARTIAL_V1",
+  "round": "LALIGA-2026-27-GW16",
+  "created_taipei": "2026-12-14 14:31",
+  "status": "SETTLEMENT_INCOMPLETE",
+  "verified_completed": 9,
+  "total_fixtures": 10,
+  "pending": [
+    "愛斯賓奴 vs 切爾達"
+  ],
+  "sources": [
+    "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
+    "https://as.com/resultados/futbol/primera/jornada/?omnil=src-sab"
+  ],
+  "source_predictions": [
+    {
+      "path": "data/prematch/LALIGA_GW16_20261209_RESEARCH_A_B_REBUILT_FROZEN.json",
+      "record_id": "LALIGA-2026-27-GW16-20261209-RESEARCH-A-B-REBUILT",
+      "blob_sha": "418b6e153e4bef21500ad984b6ff31d9d2cef14e"
+    }
+  ],
+  "no_prematch_edits": true,
+  "scope": "RESEARCH_ONLY",
+  "official": "PASS/NOT_RUN",
+  "rows": [
+    {
+      "match_id": "LALIGA-GW16-01",
+      "fixture": "艾爾切 vs 西維爾",
+      "kickoff_taipei": "2026-12-12 04:00",
+      "score": [
+        0,
+        0
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "和",
+        "ou": "小2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "客勝",
+        "rank": null,
+        "hit": false
+      },
+      "draw": {
+        "pick": "和",
+        "rank": null,
+        "hit": true
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true,
+        "margin_gate": false
+      },
+      "draw_gate": true,
+      "opening_proxy": {
+        "one_x_two": [
+          3.72,
+          3.53,
+          2.03
+        ],
+        "over_under_2_5": [
+          2,
+          1.84
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW16-02",
+      "fixture": "利雲特 vs 艾拉維斯",
+      "kickoff_taipei": "2026-12-12 21:00",
+      "score": [
+        3,
+        3
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "和",
+        "ou": "大2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "客勝",
+        "rank": null,
+        "hit": false
+      },
+      "draw": {
+        "pick": "客勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true,
+        "margin_gate": false
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          2.67,
+          3.39,
+          2.65
+        ],
+        "over_under_2_5": [
+          1.9,
+          1.92
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW16-03",
+      "fixture": "維拉利爾 vs 華歷簡奴",
+      "kickoff_taipei": "2026-12-12 23:15",
+      "score": [
+        2,
+        0
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "主勝",
+        "ou": "小2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": true
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": false
+      },
+      "A": {
+        "pick": "單",
+        "rank": "R3",
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": "R3",
+        "hit": false,
+        "margin_gate": false
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.65,
+          4.24,
+          4.82
+        ],
+        "over_under_2_5": [
+          1.54,
+          2.43
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW16-04",
+      "fixture": "馬拉加 vs 巴塞隆拿",
+      "kickoff_taipei": "2026-12-13 01:30",
+      "score": [
+        0,
+        6
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "客勝",
+        "ou": "大2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "客勝",
+        "rank": "R1",
+        "hit": true
+      },
+      "draw": {
+        "pick": "客勝",
+        "rank": "R1",
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": "R1",
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": "R1",
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": "R1",
+        "hit": false,
+        "strict_gate": true
+      },
+      "C": {
+        "pick": "單",
+        "rank": "R1",
+        "hit": false,
+        "margin_gate": true
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          15.65,
+          8.8,
+          1.15
+        ],
+        "over_under_2_5": [
+          1.22,
+          4.06
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW16-05",
+      "fixture": "貝迪斯 vs 桑坦德",
+      "kickoff_taipei": "2026-12-13 04:00",
+      "score": [
+        1,
+        1
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "和",
+        "ou": "小2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": "R2",
+        "hit": false
+      },
+      "A": {
+        "pick": "單",
+        "rank": "R2",
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": "R2",
+        "hit": false,
+        "margin_gate": true
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.4,
+          5.35,
+          6.85
+        ],
+        "over_under_2_5": [
+          1.28,
+          3.55
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW16-06",
+      "fixture": "馬德里體育會 vs 華倫西亞",
+      "kickoff_taipei": "2026-12-13 21:00",
+      "score": [
+        2,
+        2
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "和",
+        "ou": "大2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": "R3",
+        "hit": false
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": "R3",
+        "hit": false
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": null,
+        "hit": false
+      },
+      "B": {
+        "pick": "單",
+        "rank": "R2",
+        "hit": false,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "margin_gate": false
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.32,
+          5.41,
+          9.73
+        ],
+        "over_under_2_5": [
+          1.68,
+          2.19
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW16-07",
+      "fixture": "拉科魯尼亞 vs 畢爾包",
+      "kickoff_taipei": "2026-12-13 23:15",
+      "score": [
+        1,
+        1
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "和",
+        "ou": "小2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "客勝",
+        "rank": null,
+        "hit": false
+      },
+      "draw": {
+        "pick": "客勝",
+        "rank": null,
+        "hit": false
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": null,
+        "hit": true
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "margin_gate": false
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          3.19,
+          3.43,
+          2.27
+        ],
+        "over_under_2_5": [
+          1.95,
+          1.87
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW16-08",
+      "fixture": "皇家蘇斯達 vs 加泰",
+      "kickoff_taipei": "2026-12-14 01:30",
+      "score": [
+        2,
+        0
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "主勝",
+        "ou": "小2.5",
+        "parity": "雙"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": true
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": null,
+        "hit": false
+      },
+      "A": {
+        "pick": "單",
+        "rank": null,
+        "hit": false
+      },
+      "B": {
+        "pick": "雙",
+        "rank": null,
+        "hit": true,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": false,
+        "margin_gate": false
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.57,
+          4.22,
+          5.71
+        ],
+        "over_under_2_5": [
+          1.79,
+          2.02
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW16-09",
+      "fixture": "皇家馬德里 vs 奧沙辛拿",
+      "kickoff_taipei": "2026-12-14 04:00",
+      "score": [
+        5,
+        0
+      ],
+      "status": "FINAL",
+      "actual": {
+        "one": "主勝",
+        "ou": "大2.5",
+        "parity": "單"
+      },
+      "one": {
+        "pick": "主勝",
+        "rank": "R2",
+        "hit": true
+      },
+      "draw": {
+        "pick": "主勝",
+        "rank": "R2",
+        "hit": true
+      },
+      "ou": {
+        "pick": "大2.5",
+        "rank": "R3",
+        "hit": true
+      },
+      "A": {
+        "pick": "單",
+        "rank": null,
+        "hit": true
+      },
+      "B": {
+        "pick": "單",
+        "rank": "R3",
+        "hit": true,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": true,
+        "margin_gate": false
+      },
+      "draw_gate": false,
+      "opening_proxy": {
+        "one_x_two": [
+          1.16,
+          8.53,
+          15.8
+        ],
+        "over_under_2_5": [
+          1.3,
+          3.36
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    },
+    {
+      "match_id": "LALIGA-GW16-10",
+      "fixture": "愛斯賓奴 vs 切爾達",
+      "kickoff_taipei": "2026-12-15 04:00",
+      "score": null,
+      "status": "PENDING",
+      "actual": null,
+      "one": {
+        "pick": "主勝",
+        "rank": null,
+        "hit": null
+      },
+      "draw": {
+        "pick": "和",
+        "rank": null,
+        "hit": null
+      },
+      "ou": {
+        "pick": "小2.5",
+        "rank": null,
+        "hit": null
+      },
+      "A": {
+        "pick": "雙",
+        "rank": null,
+        "hit": null
+      },
+      "B": {
+        "pick": "單",
+        "rank": null,
+        "hit": null,
+        "strict_gate": false
+      },
+      "C": {
+        "pick": "單",
+        "rank": null,
+        "hit": null,
+        "margin_gate": false
+      },
+      "draw_gate": true,
+      "opening_proxy": {
+        "one_x_two": [
+          2.6,
+          3.24,
+          2.82
+        ],
+        "over_under_2_5": [
+          2.09,
+          1.74
+        ]
+      },
+      "pre_kick_status": "NOT_VERIFIED"
+    }
+  ],
+  "stats": {
+    "one": {
+      "hits": 4,
+      "n": 9,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      }
+    },
+    "draw": {
+      "hits": 5,
+      "n": 9,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      }
+    },
+    "ou": {
+      "hits": 6,
+      "n": 9,
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    },
+    "A": {
+      "hits": 4,
+      "n": 9,
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      }
+    },
+    "B": {
+      "hits": 4,
+      "n": 9,
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    },
+    "C": {
+      "hits": 3,
+      "n": 9,
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      }
+    }
+  },
+  "gates": {
+    "B": {
+      "hits": 0,
+      "n": 1
+    },
+    "C": {
+      "hits": 0,
+      "n": 2
+    },
+    "GOLD": {
+      "status": "PASS",
+      "hits": 0,
+      "n": 0
+    },
+    "cumulative_B_GW13_16_partial": {
+      "hits": 3,
+      "n": 6
+    },
+    "cumulative_C_GW14_16_partial": {
+      "hits": 2,
+      "n": 6
+    }
+  },
+  "research_lines": [
+    {
+      "id": "S1",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-04",
+          "fixture": "馬拉加 vs 巴塞隆拿",
+          "pick": "單",
+          "actual": "雙",
+          "hit": false,
+          "score": [
+            0,
+            6
+          ]
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 3,
+        "n": 3
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 1
+      },
+      "descriptive_combined_not_independent": {
+        "hits": 3,
+        "n": 4
+      }
+    },
+    {
+      "id": "S2",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-04",
+          "fixture": "馬拉加 vs 巴塞隆拿",
+          "pick": "單",
+          "actual": "雙",
+          "hit": false,
+          "score": [
+            0,
+            6
+          ]
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 3,
+        "n": 3
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 1
+      },
+      "descriptive_combined_not_independent": {
+        "hits": 3,
+        "n": 4
+      }
+    },
+    {
+      "id": "S3",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-04",
+          "fixture": "馬拉加 vs 巴塞隆拿",
+          "pick": "單",
+          "actual": "雙",
+          "hit": false,
+          "score": [
+            0,
+            6
+          ]
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 2,
+        "n": 2
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 1
+      },
+      "descriptive_combined_not_independent": {
+        "hits": 2,
+        "n": 3
+      }
+    },
+    {
+      "id": "S4",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-03",
+          "fixture": "維拉利爾 vs 華歷簡奴",
+          "pick": "單",
+          "actual": "雙",
+          "hit": false,
+          "score": [
+            2,
+            0
+          ]
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 3,
+        "n": 3
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 1
+      },
+      "descriptive_combined_not_independent": {
+        "hits": 3,
+        "n": 4
+      }
+    },
+    {
+      "id": "C13",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-03",
+          "fixture": "維拉利爾 vs 華歷簡奴",
+          "pick": "單",
+          "actual": "雙",
+          "hit": false,
+          "score": [
+            2,
+            0
+          ]
+        },
+        {
+          "match_id": "LALIGA-GW16-04",
+          "fixture": "馬拉加 vs 巴塞隆拿",
+          "pick": "單",
+          "actual": "雙",
+          "hit": false,
+          "score": [
+            0,
+            6
+          ]
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 6,
+        "n": 6
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 2
+      },
+      "descriptive_combined_not_independent": {
+        "hits": 6,
+        "n": 8
+      }
+    },
+    {
+      "id": "X13",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW16-03",
+          "fixture": "維拉利爾 vs 華歷簡奴",
+          "pick": "單",
+          "actual": "雙",
+          "hit": false,
+          "score": [
+            2,
+            0
+          ]
+        },
+        {
+          "match_id": "LALIGA-GW16-04",
+          "fixture": "馬拉加 vs 巴塞隆拿",
+          "pick": "單",
+          "actual": "雙",
+          "hit": false,
+          "score": [
+            0,
+            6
+          ]
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 6,
+        "n": 6
+      },
+      "new_forward_since_GW16": {
+        "hits": 0,
+        "n": 2
+      },
+      "descriptive_combined_not_independent": {
+        "hits": 6,
+        "n": 8
+      }
+    }
+  ],
+  "unique_research_fixture_result": {
+    "hits": 0,
+    "n": 2
+  },
+  "actual_parity": {
+    "odd": 1,
+    "even": 8
+  },
+  "pairs": [
+    {
+      "pair": "AB",
+      "same": {
+        "hits": 3,
+        "n": 7
+      },
+      "ranked_both": {
+        "hits": 0,
+        "n": 1
+      }
+    },
+    {
+      "pair": "AC",
+      "same": {
+        "hits": 3,
+        "n": 8
+      },
+      "ranked_both": {
+        "hits": 0,
+        "n": 3
+      }
+    },
+    {
+      "pair": "BC",
+      "same": {
+        "hits": 3,
+        "n": 8
+      },
+      "ranked_both": {
+        "hits": 0,
+        "n": 1
+      }
+    },
+    {
+      "pair": "ABC",
+      "same": {
+        "hits": 3,
+        "n": 7
+      },
+      "ranked_both": {
+        "hits": 0,
+        "n": 1
+      }
+    }
+  ],
+  "draw_research": {
+    "triggered": {
+      "hits": 1,
+      "n": 1
+    },
+    "pending": 1,
+    "actual_draws": 5,
+    "baseline_hits_on_triggered": {
+      "hits": 0,
+      "n": 1
+    },
+    "provisional_cumulative": {
+      "hits": 9,
+      "n": 19
+    }
+  },
+  "provisional_cumulative": {
+    "scope": "GW13–15 completed plus GW16 9/10; not a final four-round total",
+    "models": {
+      "A": {
+        "hits": 22,
+        "n": 39,
+        "ranks": {
+          "R1": {
+            "hits": 2,
+            "n": 4
+          },
+          "R2": {
+            "hits": 2,
+            "n": 4
+          },
+          "R3": {
+            "hits": 3,
+            "n": 4
+          }
+        }
+      },
+      "B": {
+        "hits": 25,
+        "n": 39,
+        "ranks": {
+          "R1": {
+            "hits": 3,
+            "n": 4
+          },
+          "R2": {
+            "hits": 1,
+            "n": 4
+          },
+          "R3": {
+            "hits": 3,
+            "n": 4
+          }
+        }
+      },
+      "C": {
+        "hits": 22,
+        "n": 39,
+        "ranks": {
+          "R1": {
+            "hits": 3,
+            "n": 4
+          },
+          "R2": {
+            "hits": 1,
+            "n": 4
+          },
+          "R3": {
+            "hits": 3,
+            "n": 4
+          }
+        }
+      }
+    },
+    "markets": {
+      "one": {
+        "hits": 18,
+        "n": 39,
+        "ranks": {
+          "R1": {
+            "hits": 3,
+            "n": 4
+          },
+          "R2": {
+            "hits": 4,
+            "n": 4
+          },
+          "R3": {
+            "hits": 1,
+            "n": 4
+          }
+        }
+      },
+      "ou": {
+        "hits": 27,
+        "n": 39,
+        "ranks": {
+          "R1": {
+            "hits": 4,
+            "n": 4
+          },
+          "R2": {
+            "hits": 3,
+            "n": 4
+          },
+          "R3": {
+            "hits": 3,
+            "n": 4
+          }
+        }
+      }
+    }
+  },
+  "open_and_prekick": {
+    "opening": "market proxy from frozen source",
+    "prekick": "NOT_VERIFIED",
+    "movement": "NOT_EVALUABLE"
+  },
+  "user_parity": "Not independently reconciled with user picks ledger in this audit",
+  "review": {
+    "status": "PROVISIONAL",
+    "KEEP": [
+      "Original A/B/C fixed through GW17; research lines evaluated independently",
+      "GOLD PASS"
+    ],
+    "WATCH": [
+      "Single-direction exposure: all model R slots odd; actual 8 even in 9 matches",
+      "S1–S4 first forward misses; C13/X13 0/2 identical physical fixtures",
+      "C ranking confounds odd confidence and strong favorites; B/C strict gates fail",
+      "Five draws from nine, draw challenger caught one of five; one additional candidate pending"
+    ],
+    "TEST": [
+      "Audit rank-selection exposure by predicted parity and compare same-fixture naive all-even/all-odd baselines; no threshold fitting on GW16"
+    ],
+    "REJECT": [
+      "Promotion of research lines to gold",
+      "Posthoc flip of GW16 predictions",
+      "Treating duplicated selections as independent outcomes"
+    ],
+    "PROMOTE": []
+  },
+  "dashboard_sync": {
+    "status": "PENDING",
+    "note": "Partial result addendum saved; public dashboard not modified"
+  }
+}
