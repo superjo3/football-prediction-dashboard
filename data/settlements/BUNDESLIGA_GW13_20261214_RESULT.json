@@ -1,0 +1,2013 @@
+{
+  "package_type": "DASHBOARD_UPDATE_PACKAGE",
+  "record_id": "BUNDESLIGA-2026-27-GW13-20261214-RESULT-ADDENDUM",
+  "parent_record_id": "BUNDESLIGA-2026-27-GW13-20261210-PHASE55-PHASE58-MARKETPROXY",
+  "league": "BUNDESLIGA",
+  "season": "2026-27",
+  "gw": 13,
+  "as_of_taipei": "2026-12-14T14:30:00+08:00",
+  "status": "SETTLEMENT_COMPLETE_RESEARCH_ONLY",
+  "dashboard_sync": "PENDING",
+  "official_performance_eligible": false,
+  "original_prematch_unchanged": true,
+  "sources": [
+    "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
+    "https://www.bundesligaschedule.com/printable-schedule",
+    "https://datencenter.dfb.de/en/data-center/bundesliga/2026-2027/13/2419495",
+    "https://www.reuters.com/sports/soccer/bayern-crisis-deepens-with-3-1-loss-hoffenheim-2026-12-13/"
+  ],
+  "integrity": {
+    "prematch_json_sha256": "e20a0f57a26f3828dc828e5136c58506249d9a5ad32d0d7e516076a1283be655",
+    "previous_result_json_sha256": "699b76a19939e9b46491a2d2308646ce25c35f634d8c909f614323f5efa726c2"
+  },
+  "fixtures": [
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW13-01",
+      "fixture": "漢堡 vs 沙爾克04",
+      "score": [
+        1,
+        3
+      ],
+      "status": "FT",
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "settlement": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "price": 2.4,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "price": 1.82,
+          "hit": true
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": true
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": true
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        }
+      },
+      "research": {
+        "REV-SHIFT × P17": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術同雙": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術綜合單": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        }
+      },
+      "draw_focus": {
+        "status": "KEEP",
+        "rank": 2,
+        "pick": "和",
+        "gap": 0.1032941077228057,
+        "score": 0.2401861527873344,
+        "hit": false
+      },
+      "market": {
+        "1X2": {
+          "home": 2.4,
+          "draw": 3.72,
+          "away": 3.19
+        },
+        "OU25": {
+          "over": 1.82,
+          "under": 2.17
+        },
+        "AH": {
+          "line_home": -0.25,
+          "home": 2.08,
+          "away": 1.88
+        }
+      },
+      "market_snapshot": "CROSSBOOK_20261210_OPENPROXY_NOT_B365_FIRST_TICK",
+      "PRE_KICK": null
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW13-02",
+      "fixture": "柏德博恩 vs 艾禾斯堡",
+      "score": [
+        1,
+        4
+      ],
+      "status": "FT",
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "settlement": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "price": 2.4,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "price": 1.54,
+          "hit": true
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false
+        },
+        "P17 Proxy": {
+          "pick": "單",
+          "rank": null,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "單",
+          "rank": 3,
+          "hit": true
+        },
+        "雙術同向代理": {
+          "pick": "單",
+          "rank": null,
+          "hit": true
+        },
+        "三方 KEEP 代理": {
+          "pick": "PASS",
+          "rank": null,
+          "hit": null
+        }
+      },
+      "research": {
+        "REV-SHIFT × P17": {
+          "status": "NOT_RUN_INSUFFICIENT_HISTORY",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術同雙": {
+          "status": "NOT_RUN_INSUFFICIENT_HISTORY",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術綜合單": {
+          "status": "NOT_RUN_INSUFFICIENT_HISTORY",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        }
+      },
+      "draw_focus": {
+        "status": "PASS",
+        "rank": null,
+        "pick": null,
+        "gap": 0.0908537451549404,
+        "score": 0.2215676008072527,
+        "hit": null
+      },
+      "market": {
+        "1X2": {
+          "home": 2.4,
+          "draw": 4.07,
+          "away": 3.06
+        },
+        "OU25": {
+          "over": 1.54,
+          "under": 2.72
+        },
+        "AH": {
+          "line_home": -0.25,
+          "home": 2.07,
+          "away": 1.86
+        }
+      },
+      "market_snapshot": "CROSSBOOK_20261210_OPENPROXY_NOT_B365_FIRST_TICK",
+      "PRE_KICK": null
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW13-03",
+      "fixture": "科隆 vs RB萊比錫",
+      "score": [
+        4,
+        1
+      ],
+      "status": "FT",
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "settlement": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "price": 1.95,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "price": 1.42,
+          "hit": true
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": false
+        },
+        "P18 Proxy": {
+          "pick": "單",
+          "rank": null,
+          "hit": true
+        },
+        "雙術同向代理": {
+          "pick": "PASS",
+          "rank": null,
+          "hit": null
+        },
+        "三方 KEEP 代理": {
+          "pick": "PASS",
+          "rank": null,
+          "hit": null
+        }
+      },
+      "research": {
+        "REV-SHIFT × P17": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術同雙": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術綜合單": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        }
+      },
+      "draw_focus": {
+        "status": "PASS",
+        "rank": null,
+        "pick": null,
+        "gap": 0.2446262654278187,
+        "score": 0.1519301914210984,
+        "hit": null
+      },
+      "market": {
+        "1X2": {
+          "home": 3.75,
+          "draw": 4.41,
+          "away": 1.95
+        },
+        "OU25": {
+          "over": 1.42,
+          "under": 3.27
+        },
+        "AH": {
+          "line_home": 0.5,
+          "home": 2.01,
+          "away": 1.93
+        }
+      },
+      "market_snapshot": "CROSSBOOK_20261210_OPENPROXY_NOT_B365_FIRST_TICK",
+      "PRE_KICK": null
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW13-04",
+      "fixture": "史特加 vs 柏林聯",
+      "score": [
+        2,
+        1
+      ],
+      "status": "FT",
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "settlement": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 1,
+          "price": 1.44,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 3,
+          "price": 1.41,
+          "hit": true
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        }
+      },
+      "research": {
+        "REV-SHIFT × P17": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術同雙": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術綜合單": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        }
+      },
+      "draw_focus": {
+        "status": "PASS",
+        "rank": null,
+        "pick": null,
+        "gap": 0.5698924731182795,
+        "score": -0.0216279552726508,
+        "hit": null
+      },
+      "market": {
+        "1X2": {
+          "home": 1.44,
+          "draw": 5.85,
+          "away": 7.8
+        },
+        "OU25": {
+          "over": 1.41,
+          "under": 3.27
+        },
+        "AH": {
+          "line_home": -1.5,
+          "home": 2.05,
+          "away": 1.88
+        }
+      },
+      "market_snapshot": "CROSSBOOK_20261210_OPENPROXY_NOT_B365_FIRST_TICK",
+      "PRE_KICK": null
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW13-05",
+      "fixture": "多特蒙德 vs 奧格斯堡",
+      "score": [
+        4,
+        2
+      ],
+      "status": "FT",
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "settlement": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 2,
+          "price": 1.56,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "price": 1.43,
+          "hit": true
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": true
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": true
+        }
+      },
+      "research": {
+        "REV-SHIFT × P17": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術同雙": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術綜合單": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        }
+      },
+      "draw_focus": {
+        "status": "PASS",
+        "rank": null,
+        "pick": null,
+        "gap": 0.4743589743589744,
+        "score": 0.0376941461106941,
+        "hit": null
+      },
+      "market": {
+        "1X2": {
+          "home": 1.56,
+          "draw": 5.2,
+          "away": 6.0
+        },
+        "OU25": {
+          "over": 1.43,
+          "under": 3.3
+        },
+        "AH": {
+          "line_home": -1.25,
+          "home": 2.08,
+          "away": 1.87
+        }
+      },
+      "market_snapshot": "CROSSBOOK_20261210_OPENPROXY_NOT_B365_FIRST_TICK",
+      "PRE_KICK": null
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW13-06",
+      "fixture": "門興 vs 法蘭克福",
+      "score": [
+        2,
+        2
+      ],
+      "status": "FT",
+      "actual": {
+        "1X2": "和",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "settlement": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "price": 2.36,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "price": 1.42,
+          "hit": true
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": true
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true
+        }
+      },
+      "research": {
+        "REV-SHIFT × P17": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術同雙": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術綜合單": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        }
+      },
+      "draw_focus": {
+        "status": "PASS",
+        "rank": null,
+        "pick": null,
+        "gap": 0.0860171218915613,
+        "score": 0.2109216488406222,
+        "hit": null
+      },
+      "market": {
+        "1X2": {
+          "home": 2.96,
+          "draw": 4.22,
+          "away": 2.36
+        },
+        "OU25": {
+          "over": 1.42,
+          "under": 3.22
+        },
+        "AH": {
+          "line_home": 0.25,
+          "home": 1.92,
+          "away": 2.0
+        }
+      },
+      "market_snapshot": "CROSSBOOK_20261210_OPENPROXY_NOT_B365_FIRST_TICK",
+      "PRE_KICK": null
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW13-07",
+      "fixture": "美因茨 vs 弗賴堡",
+      "score": [
+        1,
+        4
+      ],
+      "status": "FT",
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "settlement": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "price": 2.55,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "price": 1.78,
+          "hit": true
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": false
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        }
+      },
+      "research": {
+        "REV-SHIFT × P17": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術同雙": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術綜合單": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        }
+      },
+      "draw_focus": {
+        "status": "KEEP",
+        "rank": 1,
+        "pick": "和",
+        "gap": 0.057106909446755,
+        "score": 0.248942295055968,
+        "hit": false
+      },
+      "market": {
+        "1X2": {
+          "home": 2.55,
+          "draw": 3.8,
+          "away": 2.98
+        },
+        "OU25": {
+          "over": 1.78,
+          "under": 2.23
+        },
+        "AH": {
+          "line_home": 0.0,
+          "home": 1.81,
+          "away": 2.12
+        }
+      },
+      "market_snapshot": "CROSSBOOK_20261210_OPENPROXY_NOT_B365_FIRST_TICK",
+      "PRE_KICK": null
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW13-08",
+      "fixture": "霍芬海姆 vs 拜仁",
+      "score": [
+        3,
+        1
+      ],
+      "status": "FT",
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "settlement": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": 3,
+          "price": 1.68,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 1,
+          "price": 1.29,
+          "hit": true
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        }
+      },
+      "research": {
+        "REV-SHIFT × P17": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術同雙": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術綜合單": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        }
+      },
+      "draw_focus": {
+        "status": "PASS",
+        "rank": null,
+        "pick": null,
+        "gap": 0.3758686039166139,
+        "score": 0.0753407273016253,
+        "hit": null
+      },
+      "market": {
+        "1X2": {
+          "home": 4.62,
+          "draw": 5.1,
+          "away": 1.68
+        },
+        "OU25": {
+          "over": 1.29,
+          "under": 4.12
+        },
+        "AH": {
+          "line_home": 1.0,
+          "home": 1.88,
+          "away": 2.06
+        }
+      },
+      "market_snapshot": "CROSSBOOK_20261210_OPENPROXY_NOT_B365_FIRST_TICK",
+      "PRE_KICK": null
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW13-09",
+      "fixture": "雲達不萊梅 vs 勒沃庫森",
+      "score": [
+        0,
+        3
+      ],
+      "status": "FT",
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "settlement": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "price": 1.94,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 2,
+          "price": 1.4,
+          "hit": true
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": false
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false
+        }
+      },
+      "research": {
+        "REV-SHIFT × P17": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術同雙": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        },
+        "REV-SHIFT × P17 × 三術綜合單": {
+          "status": "PASS",
+          "pick": null,
+          "rank": null,
+          "hit": null
+        }
+      },
+      "draw_focus": {
+        "status": "PASS",
+        "rank": null,
+        "pick": null,
+        "gap": 0.2563834864574633,
+        "score": 0.1454899997845114,
+        "hit": null
+      },
+      "market": {
+        "1X2": {
+          "home": 3.85,
+          "draw": 4.5,
+          "away": 1.94
+        },
+        "OU25": {
+          "over": 1.4,
+          "under": 3.32
+        },
+        "AH": {
+          "line_home": 0.5,
+          "home": 2.08,
+          "away": 1.86
+        }
+      },
+      "market_snapshot": "CROSSBOOK_20261210_OPENPROXY_NOT_B365_FIRST_TICK",
+      "PRE_KICK": null
+    }
+  ],
+  "metrics": {
+    "1X2": {
+      "round": {
+        "hits": 3,
+        "n": 9,
+        "rate": 0.3333333333333333
+      },
+      "ranks": {
+        "R1": {
+          "pick": "主勝",
+          "rank": 1,
+          "price": 1.44,
+          "hit": true,
+          "fixture": "史特加 vs 柏林聯",
+          "score": [
+            2,
+            1
+          ]
+        },
+        "R2": {
+          "pick": "主勝",
+          "rank": 2,
+          "price": 1.56,
+          "hit": true,
+          "fixture": "多特蒙德 vs 奧格斯堡",
+          "score": [
+            4,
+            2
+          ]
+        },
+        "R3": {
+          "pick": "客勝",
+          "rank": 3,
+          "price": 1.68,
+          "hit": false,
+          "fixture": "霍芬海姆 vs 拜仁",
+          "score": [
+            3,
+            1
+          ]
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3,
+        "rate": 0.6666666666666666
+      },
+      "pass_count": 0
+    },
+    "OU25": {
+      "round": {
+        "hits": 9,
+        "n": 9,
+        "rate": 1.0
+      },
+      "ranks": {
+        "R1": {
+          "pick": "大2.5",
+          "rank": 1,
+          "price": 1.29,
+          "hit": true,
+          "fixture": "霍芬海姆 vs 拜仁",
+          "score": [
+            3,
+            1
+          ]
+        },
+        "R2": {
+          "pick": "大2.5",
+          "rank": 2,
+          "price": 1.4,
+          "hit": true,
+          "fixture": "雲達不萊梅 vs 勒沃庫森",
+          "score": [
+            0,
+            3
+          ]
+        },
+        "R3": {
+          "pick": "大2.5",
+          "rank": 3,
+          "price": 1.41,
+          "hit": true,
+          "fixture": "史特加 vs 柏林聯",
+          "score": [
+            2,
+            1
+          ]
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3,
+        "rate": 1.0
+      },
+      "pass_count": 0
+    },
+    "Official 方向代理": {
+      "round": {
+        "hits": 4,
+        "n": 9,
+        "rate": 0.4444444444444444
+      },
+      "ranks": {
+        "R1": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true,
+          "fixture": "多特蒙德 vs 奧格斯堡",
+          "score": [
+            4,
+            2
+          ]
+        },
+        "R2": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false,
+          "fixture": "柏德博恩 vs 艾禾斯堡",
+          "score": [
+            1,
+            4
+          ]
+        },
+        "R3": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": true,
+          "fixture": "漢堡 vs 沙爾克04",
+          "score": [
+            1,
+            3
+          ]
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3,
+        "rate": 0.6666666666666666
+      },
+      "pass_count": 0
+    },
+    "Phase2": {
+      "round": {
+        "hits": 4,
+        "n": 9,
+        "rate": 0.4444444444444444
+      },
+      "ranks": {
+        "R1": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true,
+          "fixture": "多特蒙德 vs 奧格斯堡",
+          "score": [
+            4,
+            2
+          ]
+        },
+        "R2": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false,
+          "fixture": "柏德博恩 vs 艾禾斯堡",
+          "score": [
+            1,
+            4
+          ]
+        },
+        "R3": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": true,
+          "fixture": "漢堡 vs 沙爾克04",
+          "score": [
+            1,
+            3
+          ]
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3,
+        "rate": 0.6666666666666666
+      },
+      "pass_count": 0
+    },
+    "Phase12": {
+      "round": {
+        "hits": 4,
+        "n": 9,
+        "rate": 0.4444444444444444
+      },
+      "ranks": {
+        "R1": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true,
+          "fixture": "多特蒙德 vs 奧格斯堡",
+          "score": [
+            4,
+            2
+          ]
+        },
+        "R2": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false,
+          "fixture": "柏德博恩 vs 艾禾斯堡",
+          "score": [
+            1,
+            4
+          ]
+        },
+        "R3": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": false,
+          "fixture": "美因茨 vs 弗賴堡",
+          "score": [
+            1,
+            4
+          ]
+        }
+      },
+      "top3": {
+        "hits": 1,
+        "n": 3,
+        "rate": 0.3333333333333333
+      },
+      "pass_count": 0
+    },
+    "P17 Proxy": {
+      "round": {
+        "hits": 5,
+        "n": 9,
+        "rate": 0.5555555555555556
+      },
+      "ranks": {
+        "R1": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true,
+          "fixture": "門興 vs 法蘭克福",
+          "score": [
+            2,
+            2
+          ]
+        },
+        "R2": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false,
+          "fixture": "雲達不萊梅 vs 勒沃庫森",
+          "score": [
+            0,
+            3
+          ]
+        },
+        "R3": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": false,
+          "fixture": "科隆 vs RB萊比錫",
+          "score": [
+            4,
+            1
+          ]
+        }
+      },
+      "top3": {
+        "hits": 1,
+        "n": 3,
+        "rate": 0.3333333333333333
+      },
+      "pass_count": 0
+    },
+    "P18 Proxy": {
+      "round": {
+        "hits": 6,
+        "n": 9,
+        "rate": 0.6666666666666666
+      },
+      "ranks": {
+        "R1": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": false,
+          "fixture": "雲達不萊梅 vs 勒沃庫森",
+          "score": [
+            0,
+            3
+          ]
+        },
+        "R2": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": true,
+          "fixture": "門興 vs 法蘭克福",
+          "score": [
+            2,
+            2
+          ]
+        },
+        "R3": {
+          "pick": "單",
+          "rank": 3,
+          "hit": true,
+          "fixture": "柏德博恩 vs 艾禾斯堡",
+          "score": [
+            1,
+            4
+          ]
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3,
+        "rate": 0.6666666666666666
+      },
+      "pass_count": 0
+    },
+    "雙術同向代理": {
+      "round": {
+        "hits": 5,
+        "n": 8,
+        "rate": 0.625
+      },
+      "ranks": {
+        "R1": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true,
+          "fixture": "門興 vs 法蘭克福",
+          "score": [
+            2,
+            2
+          ]
+        },
+        "R2": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false,
+          "fixture": "雲達不萊梅 vs 勒沃庫森",
+          "score": [
+            0,
+            3
+          ]
+        },
+        "R3": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": true,
+          "fixture": "多特蒙德 vs 奧格斯堡",
+          "score": [
+            4,
+            2
+          ]
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3,
+        "rate": 0.6666666666666666
+      },
+      "pass_count": 1
+    },
+    "三方 KEEP 代理": {
+      "round": {
+        "hits": 4,
+        "n": 7,
+        "rate": 0.5714285714285714
+      },
+      "ranks": {
+        "R1": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true,
+          "fixture": "門興 vs 法蘭克福",
+          "score": [
+            2,
+            2
+          ]
+        },
+        "R2": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false,
+          "fixture": "雲達不萊梅 vs 勒沃庫森",
+          "score": [
+            0,
+            3
+          ]
+        },
+        "R3": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": true,
+          "fixture": "多特蒙德 vs 奧格斯堡",
+          "score": [
+            4,
+            2
+          ]
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3,
+        "rate": 0.6666666666666666
+      },
+      "pass_count": 2
+    }
+  },
+  "gold_proxy": {
+    "S1": {
+      "picks": [
+        {
+          "fixture": "多特蒙德 vs 奧格斯堡",
+          "rank": 1,
+          "pick": "雙",
+          "hit": true,
+          "score": [
+            4,
+            2
+          ]
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1,
+        "rate": 1.0
+      },
+      "history": "27/32",
+      "forward_GW12_13": {
+        "hits": 2,
+        "n": 3,
+        "rate": 0.6666666666666666
+      }
+    },
+    "S4": {
+      "picks": [
+        {
+          "fixture": "多特蒙德 vs 奧格斯堡",
+          "rank": 1,
+          "pick": "雙",
+          "hit": true,
+          "score": [
+            4,
+            2
+          ]
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1,
+        "rate": 1.0
+      },
+      "history": "24/26",
+      "forward_GW12_13": {
+        "hits": 2,
+        "n": 3,
+        "rate": 0.6666666666666666
+      }
+    },
+    "S6": {
+      "picks": [
+        {
+          "fixture": "多特蒙德 vs 奧格斯堡",
+          "rank": 1,
+          "pick": "雙",
+          "hit": true,
+          "score": [
+            4,
+            2
+          ]
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1,
+        "rate": 1.0
+      },
+      "history": "39/48",
+      "forward_GW12_13": {
+        "hits": 2,
+        "n": 3,
+        "rate": 0.6666666666666666
+      }
+    },
+    "PLUS": {
+      "picks": [
+        {
+          "fixture": "多特蒙德 vs 奧格斯堡",
+          "rank": 1,
+          "pick": "雙",
+          "hit": true,
+          "score": [
+            4,
+            2
+          ]
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1,
+        "rate": 1.0
+      },
+      "history": "35/40",
+      "forward_GW12_13": {
+        "hits": 2,
+        "n": 3,
+        "rate": 0.6666666666666666
+      }
+    }
+  },
+  "gold_exact_status": "NOT_RUN_B365_OPEN_MISSING",
+  "phase30_status": "NOT_RUN_ORIGINAL_GROUP_SPEC_NOT_RECOVERED",
+  "phase58": {
+    "summary": {
+      "REV-SHIFT × P17": {
+        "keep": 0,
+        "pass": 8,
+        "not_run": 1,
+        "gold_intersection": []
+      },
+      "REV-SHIFT × P17 × 三術同雙": {
+        "keep": 0,
+        "pass": 8,
+        "not_run": 1,
+        "gold_intersection": []
+      },
+      "REV-SHIFT × P17 × 三術綜合單": {
+        "keep": 0,
+        "pass": 8,
+        "not_run": 1,
+        "gold_intersection": []
+      }
+    },
+    "forward_valid_n": 0,
+    "posthoc_reverse_only": [
+      {
+        "fixture": "科隆 vs RB萊比錫",
+        "direction": "單",
+        "p17": "雙",
+        "actual": "單",
+        "hit": true
+      },
+      {
+        "fixture": "門興 vs 法蘭克福",
+        "direction": "單",
+        "p17": "雙",
+        "actual": "雙",
+        "hit": false
+      },
+      {
+        "fixture": "霍芬海姆 vs 拜仁",
+        "direction": "單",
+        "p17": "雙",
+        "actual": "雙",
+        "hit": false
+      }
+    ],
+    "note": "Diagnostic only; not a frozen pick or valid forward sample."
+  },
+  "draw_focus_market_diagnostic": {
+    "picks": [
+      {
+        "fixture": "漢堡 vs 沙爾克04",
+        "score": 0.2401861527873344,
+        "status": "KEEP",
+        "rank": 2,
+        "pick": "和",
+        "gap": 0.1032941077228057,
+        "hit": false
+      },
+      {
+        "fixture": "美因茨 vs 弗賴堡",
+        "score": 0.248942295055968,
+        "status": "KEEP",
+        "rank": 1,
+        "pick": "和",
+        "gap": 0.057106909446755,
+        "hit": false
+      }
+    ],
+    "round": {
+      "hits": 0,
+      "n": 2,
+      "rate": 0.0
+    },
+    "forward_GW12_13": {
+      "hits": 0,
+      "n": 4,
+      "rate": 0.0
+    },
+    "actual_draws": 1,
+    "full_multimodel": "NOT_RUN"
+  },
+  "selected_price_gt_1_8": {
+    "picks": [
+      {
+        "fixture": "漢堡 vs 沙爾克04",
+        "market": "1X2",
+        "score": [
+          1,
+          3
+        ],
+        "pick": "主勝",
+        "rank": null,
+        "price": 2.4,
+        "hit": false
+      },
+      {
+        "fixture": "漢堡 vs 沙爾克04",
+        "market": "OU25",
+        "score": [
+          1,
+          3
+        ],
+        "pick": "大2.5",
+        "rank": null,
+        "price": 1.82,
+        "hit": true
+      },
+      {
+        "fixture": "柏德博恩 vs 艾禾斯堡",
+        "market": "1X2",
+        "score": [
+          1,
+          4
+        ],
+        "pick": "主勝",
+        "rank": null,
+        "price": 2.4,
+        "hit": false
+      },
+      {
+        "fixture": "科隆 vs RB萊比錫",
+        "market": "1X2",
+        "score": [
+          4,
+          1
+        ],
+        "pick": "客勝",
+        "rank": null,
+        "price": 1.95,
+        "hit": false
+      },
+      {
+        "fixture": "門興 vs 法蘭克福",
+        "market": "1X2",
+        "score": [
+          2,
+          2
+        ],
+        "pick": "客勝",
+        "rank": null,
+        "price": 2.36,
+        "hit": false
+      },
+      {
+        "fixture": "美因茨 vs 弗賴堡",
+        "market": "1X2",
+        "score": [
+          1,
+          4
+        ],
+        "pick": "主勝",
+        "rank": null,
+        "price": 2.55,
+        "hit": false
+      },
+      {
+        "fixture": "雲達不萊梅 vs 勒沃庫森",
+        "market": "1X2",
+        "score": [
+          0,
+          3
+        ],
+        "pick": "客勝",
+        "rank": null,
+        "price": 1.94,
+        "hit": true
+      }
+    ],
+    "round": {
+      "hits": 2,
+      "n": 7,
+      "rate": 0.2857142857142857
+    }
+  },
+  "pre_kick": {
+    "status": "NOT_EVALUABLE_NO_VALIDATED_SNAPSHOT"
+  },
+  "native_official_through_GW10": {
+    "1X2": {
+      "hits": 46,
+      "n": 81,
+      "rate": 0.5679012345679012
+    },
+    "OU25": {
+      "hits": 56,
+      "n": 81,
+      "rate": 0.691358024691358
+    },
+    "parity": {
+      "hits": 38,
+      "n": 81,
+      "rate": 0.4691358024691358
+    }
+  },
+  "cross_version_comparison_only": {
+    "1X2": {
+      "hits": 60,
+      "n": 117,
+      "rate": 0.5128205128205128
+    },
+    "OU25": {
+      "hits": 83,
+      "n": 117,
+      "rate": 0.7094017094017094
+    },
+    "parity": {
+      "hits": 57,
+      "n": 117,
+      "rate": 0.48717948717948717
+    }
+  },
+  "phase55_marketproxy_GW12_13": {
+    "1X2": {
+      "round": {
+        "hits": 8,
+        "n": 18,
+        "rate": 0.4444444444444444
+      },
+      "top3": {
+        "hits": 4,
+        "n": 6,
+        "rate": 0.6666666666666666
+      },
+      "ranks": {
+        "R1": {
+          "hits": 2,
+          "n": 2,
+          "rate": 1.0
+        },
+        "R2": {
+          "hits": 2,
+          "n": 2,
+          "rate": 1.0
+        },
+        "R3": {
+          "hits": 0,
+          "n": 2,
+          "rate": 0.0
+        }
+      }
+    },
+    "OU25": {
+      "round": {
+        "hits": 14,
+        "n": 18,
+        "rate": 0.7777777777777778
+      },
+      "top3": {
+        "hits": 5,
+        "n": 6,
+        "rate": 0.8333333333333334
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        },
+        "R2": {
+          "hits": 2,
+          "n": 2,
+          "rate": 1.0
+        },
+        "R3": {
+          "hits": 2,
+          "n": 2,
+          "rate": 1.0
+        }
+      }
+    },
+    "Official 方向代理": {
+      "round": {
+        "hits": 8,
+        "n": 18,
+        "rate": 0.4444444444444444
+      },
+      "top3": {
+        "hits": 3,
+        "n": 6,
+        "rate": 0.5
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        },
+        "R2": {
+          "hits": 0,
+          "n": 2,
+          "rate": 0.0
+        },
+        "R3": {
+          "hits": 2,
+          "n": 2,
+          "rate": 1.0
+        }
+      }
+    },
+    "Phase2": {
+      "round": {
+        "hits": 8,
+        "n": 18,
+        "rate": 0.4444444444444444
+      },
+      "top3": {
+        "hits": 3,
+        "n": 6,
+        "rate": 0.5
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        },
+        "R2": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        },
+        "R3": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        }
+      }
+    },
+    "Phase12": {
+      "round": {
+        "hits": 8,
+        "n": 18,
+        "rate": 0.4444444444444444
+      },
+      "top3": {
+        "hits": 2,
+        "n": 6,
+        "rate": 0.3333333333333333
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        },
+        "R2": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        },
+        "R3": {
+          "hits": 0,
+          "n": 2,
+          "rate": 0.0
+        }
+      }
+    },
+    "P17 Proxy": {
+      "round": {
+        "hits": 11,
+        "n": 18,
+        "rate": 0.6111111111111112
+      },
+      "top3": {
+        "hits": 2,
+        "n": 6,
+        "rate": 0.3333333333333333
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        },
+        "R2": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        },
+        "R3": {
+          "hits": 0,
+          "n": 2,
+          "rate": 0.0
+        }
+      }
+    },
+    "P18 Proxy": {
+      "round": {
+        "hits": 9,
+        "n": 18,
+        "rate": 0.5
+      },
+      "top3": {
+        "hits": 4,
+        "n": 6,
+        "rate": 0.6666666666666666
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 2,
+          "rate": 0.0
+        },
+        "R2": {
+          "hits": 2,
+          "n": 2,
+          "rate": 1.0
+        },
+        "R3": {
+          "hits": 2,
+          "n": 2,
+          "rate": 1.0
+        }
+      }
+    },
+    "雙術同向代理": {
+      "round": {
+        "hits": 8,
+        "n": 14,
+        "rate": 0.5714285714285714
+      },
+      "top3": {
+        "hits": 3,
+        "n": 6,
+        "rate": 0.5
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        },
+        "R2": {
+          "hits": 0,
+          "n": 2,
+          "rate": 0.0
+        },
+        "R3": {
+          "hits": 2,
+          "n": 2,
+          "rate": 1.0
+        }
+      }
+    },
+    "三方 KEEP 代理": {
+      "round": {
+        "hits": 5,
+        "n": 11,
+        "rate": 0.45454545454545453
+      },
+      "top3": {
+        "hits": 3,
+        "n": 6,
+        "rate": 0.5
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 2,
+          "rate": 0.5
+        },
+        "R2": {
+          "hits": 0,
+          "n": 2,
+          "rate": 0.0
+        },
+        "R3": {
+          "hits": 2,
+          "n": 2,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "review": {
+    "KEEP": [
+      "Frozen original model and gold definitions",
+      "Phase58 PASS vs NOT_RUN distinction"
+    ],
+    "WATCH": [
+      "P18 direction and selective odd signals",
+      "P17 ranking",
+      "All-over market bias and 1X2 away favorites",
+      "DRAW FOCUS 0/4"
+    ],
+    "TEST": [
+      "Review odd vs even detection on pre-existing fixed rules; no posthoc selection"
+    ],
+    "PROMOTE": "NONE"
+  }
+}

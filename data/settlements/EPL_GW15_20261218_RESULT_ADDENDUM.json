@@ -1,0 +1,788 @@
+{
+  "league": "EPL",
+  "gw": 15,
+  "record_id": "EPL-2026-27-GW15-20261208-FIXED-V1-PROVISIONAL",
+  "source": "data/settlements/EPL_GW15_20261218_RESULT_ADDENDUM.json",
+  "sources": [
+    "https://twelfthpub.com/premier-league/results/",
+    "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/?page=1"
+  ],
+  "rows": [
+    {
+      "match_id": "EPL-2026-27-GW15-01",
+      "fixture": "Liverpool vs Leeds United",
+      "home": "Liverpool",
+      "away": "Leeds United",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "kickoff_taipei": null,
+      "date": "2026-12-12",
+      "score": [
+        0,
+        0
+      ],
+      "actual": {
+        "1X2": "和局",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "小2.5",
+          "rank": null,
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": null,
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        }
+      }
+    },
+    {
+      "match_id": "EPL-2026-27-GW15-02",
+      "fixture": "Ipswich Town vs Newcastle United",
+      "home": "Ipswich Town",
+      "away": "Newcastle United",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "kickoff_taipei": null,
+      "date": "2026-12-12",
+      "score": [
+        0,
+        3
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": null,
+          "hit": true
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": 2,
+          "hit": false
+        }
+      }
+    },
+    {
+      "match_id": "EPL-2026-27-GW15-03",
+      "fixture": "Fulham vs Brentford",
+      "home": "Fulham",
+      "away": "Brentford",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "kickoff_taipei": null,
+      "date": "2026-12-12",
+      "score": [
+        0,
+        2
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "hit": false
+        },
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true
+        },
+        "B · Recovery Shadow": {
+          "pick": "單",
+          "rank": null,
+          "hit": false
+        }
+      }
+    },
+    {
+      "match_id": "EPL-2026-27-GW15-04",
+      "fixture": "Manchester City vs Chelsea",
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "kickoff_utc": "2026-12-12T17:30:00Z",
+      "kickoff_taipei": null,
+      "date": "2026-12-12",
+      "score": [
+        3,
+        3
+      ],
+      "actual": {
+        "1X2": "和局",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 1,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 1,
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": 2,
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "match_id": "EPL-2026-27-GW15-05",
+      "fixture": "Sunderland vs Nottingham Forest",
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
+      "kickoff_taipei": null,
+      "date": "2026-12-13",
+      "score": [
+        2,
+        2
+      ],
+      "actual": {
+        "1X2": "和局",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "小2.5",
+          "rank": null,
+          "hit": false
+        },
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": null,
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "單",
+          "rank": null,
+          "hit": false
+        }
+      }
+    },
+    {
+      "match_id": "EPL-2026-27-GW15-06",
+      "fixture": "Arsenal vs Bournemouth",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
+      "kickoff_taipei": null,
+      "date": "2026-12-13",
+      "score": [
+        4,
+        1
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 2,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "小2.5",
+          "rank": null,
+          "hit": false
+        },
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": null,
+          "hit": true
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        }
+      }
+    },
+    {
+      "match_id": "EPL-2026-27-GW15-07",
+      "fixture": "Brighton vs Everton",
+      "home": "Brighton",
+      "away": "Everton",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
+      "kickoff_taipei": null,
+      "date": "2026-12-13",
+      "score": [
+        2,
+        1
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 3,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "單",
+          "rank": null,
+          "hit": true
+        }
+      }
+    },
+    {
+      "match_id": "EPL-2026-27-GW15-08",
+      "fixture": "Coventry City vs Aston Villa",
+      "home": "Coventry City",
+      "away": "Aston Villa",
+      "kickoff_utc": "2026-12-13T16:30:00Z",
+      "kickoff_taipei": null,
+      "date": "2026-12-13",
+      "score": [
+        0,
+        6
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 3,
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": true
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        }
+      }
+    },
+    {
+      "match_id": "EPL-2026-27-GW15-09",
+      "fixture": "Crystal Palace vs Manchester United",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "kickoff_utc": "2026-12-13T19:00:00Z",
+      "kickoff_taipei": null,
+      "date": "2026-12-13",
+      "score": [
+        2,
+        1
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 2,
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": 3,
+          "hit": false
+        }
+      }
+    },
+    {
+      "match_id": "EPL-2026-27-GW15-10",
+      "fixture": "Hull City vs Tottenham",
+      "home": "Hull City",
+      "away": "Tottenham",
+      "kickoff_utc": "2026-12-14T20:00:00Z",
+      "kickoff_taipei": null,
+      "date": "2026-12-14",
+      "score": [
+        2,
+        0
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "小2.5",
+          "rank": null,
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null,
+          "hit": true
+        },
+        "B · Recovery Shadow": {
+          "pick": "單",
+          "rank": null,
+          "hit": false
+        }
+      }
+    }
+  ],
+  "keys": [
+    "1X2",
+    "OU25",
+    "A · 現行模型代理",
+    "B · Recovery Shadow"
+  ],
+  "metrics": {
+    "1X2": {
+      "all": {
+        "hits": 5,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      }
+    },
+    "OU25": {
+      "all": {
+        "hits": 7,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      }
+    },
+    "A · 現行模型代理": {
+      "all": {
+        "hits": 5,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      }
+    },
+    "B · Recovery Shadow": {
+      "all": {
+        "hits": 4,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 1,
+        "n": 3
+      }
+    }
+  },
+  "cumulative": {
+    "1X2": {
+      "all": {
+        "hits": 21,
+        "n": 50
+      },
+      "ranks": {
+        "R1": {
+          "hits": 2,
+          "n": 5
+        },
+        "R2": {
+          "hits": 3,
+          "n": 5
+        },
+        "R3": {
+          "hits": 4,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 9,
+        "n": 15
+      }
+    },
+    "OU25": {
+      "all": {
+        "hits": 30,
+        "n": 50
+      },
+      "ranks": {
+        "R1": {
+          "hits": 4,
+          "n": 5
+        },
+        "R2": {
+          "hits": 4,
+          "n": 5
+        },
+        "R3": {
+          "hits": 4,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 12,
+        "n": 15
+      }
+    },
+    "A · 現行模型代理": {
+      "all": {
+        "hits": 27,
+        "n": 50
+      },
+      "ranks": {
+        "R1": {
+          "hits": 5,
+          "n": 5
+        },
+        "R2": {
+          "hits": 2,
+          "n": 5
+        },
+        "R3": {
+          "hits": 2,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 9,
+        "n": 15
+      }
+    },
+    "B · Recovery Shadow": {
+      "all": {
+        "hits": 25,
+        "n": 50
+      },
+      "ranks": {
+        "R1": {
+          "hits": 3,
+          "n": 5
+        },
+        "R2": {
+          "hits": 1,
+          "n": 5
+        },
+        "R3": {
+          "hits": 3,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 7,
+        "n": 15
+      }
+    }
+  },
+  "scope": "GW11–15 同系封存前推（代理及 Shadow 獨立）",
+  "research": [
+    {
+      "label": "REV-BASE",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "label": "REV55",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "label": "REV-HIST",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "label": "REV-INTERSECTION",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "label": "REV-INTERSECTION-XUAN",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "label": "A_R1_and_B_agree",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "PASS"
+    },
+    {
+      "label": "B_R1_and_A_agree",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "PASS"
+    },
+    {
+      "label": "SPARSE_R1_85",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "PASS"
+    },
+    {
+      "label": "A/B 同向",
+      "picks": [
+        {
+          "fixture": "Sunderland vs Nottingham Forest",
+          "pick": "單",
+          "score": [
+            2,
+            2
+          ],
+          "hit": false
+        },
+        {
+          "fixture": "Coventry City vs Aston Villa",
+          "pick": "雙",
+          "score": [
+            0,
+            6
+          ],
+          "hit": true
+        },
+        {
+          "fixture": "Crystal Palace vs Manchester United",
+          "pick": "雙",
+          "score": [
+            2,
+            1
+          ],
+          "hit": false
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 3
+      },
+      "cumulative": null,
+      "status": "SETTLED"
+    },
+    {
+      "label": "A/B 同向且至少一線入R位",
+      "picks": [
+        {
+          "fixture": "Coventry City vs Aston Villa",
+          "pick": "雙",
+          "score": [
+            0,
+            6
+          ],
+          "hit": true
+        },
+        {
+          "fixture": "Crystal Palace vs Manchester United",
+          "pick": "雙",
+          "score": [
+            2,
+            1
+          ],
+          "hit": false
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 2
+      },
+      "cumulative": null,
+      "status": "SETTLED"
+    }
+  ],
+  "review": {
+    "KEEP": "原 A/B 與五條 REV PASS 不變；不以賽後資料修改方向。",
+    "WATCH": "核對同向、各 R 位與方向分布；研究／代理不併入原 Exact。",
+    "PROMOTE": "NONE",
+    "PRE-KICK": "未驗證，不以終盤補造。"
+  },
+  "provenance": "EPL_GW16_FIXED_V1_20261216.zip :: GW15_COMPLETED_RESULTS_FOR_GW16.json; compare embedded original GW15 package and repository fixture IDs; source URLs archived 12/16, not newly browsed.",
+  "status": "SETTLEMENT_COMPLETE_RESEARCH_ONLY",
+  "original_prematch_unchanged": true
+}
