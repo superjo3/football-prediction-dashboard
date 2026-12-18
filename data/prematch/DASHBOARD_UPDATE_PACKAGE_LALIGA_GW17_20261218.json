@@ -1,0 +1,1746 @@
+{
+  "package_type": "DASHBOARD_UPDATE_PACKAGE",
+  "schema_version": "1.0",
+  "league": "LaLiga",
+  "league_zh": "西甲",
+  "season": "2026-27",
+  "gw": 17,
+  "record_id": "LALIGA-2026-27-GW17-20261218-RESEARCH-A-B-REBUILT",
+  "generated_date_taipei": "2026-12-18",
+  "status": {
+    "prematch": "FROZEN_RESEARCH",
+    "official_exact": "NOT_RUN",
+    "result": "PENDING",
+    "pre_kick": "PENDING",
+    "review": "PENDING",
+    "dashboard_sync": "PENDING"
+  },
+  "frozen_record_sha256": "7efec3f25cb1ffafb1f957e90237363f2e81cb8348d001b62b68ceeb9370f3b6",
+  "scope": "RESEARCH_ONLY",
+  "counts_as_official_forward": false,
+  "original_model_overwrite": false,
+  "fixtures": [
+    {
+      "match_id": "LALIGA-GW17-01",
+      "kickoff_taipei": "2026-12-19 21:00",
+      "home": "西維爾",
+      "away": "桑坦德",
+      "home_en": "Sevilla",
+      "away_en": "Santander",
+      "odds_1x2": [
+        1.54,
+        4.63,
+        5.44
+      ],
+      "odds_ou25": [
+        1.46,
+        2.68
+      ],
+      "lens90_percent": [
+        41,
+        33,
+        26
+      ],
+      "ah_proxy": {
+        "home_line": -1.5,
+        "home_odds": 2.44,
+        "away_line": 1.5,
+        "away_odds": 1.67
+      },
+      "provider_game_id": 72478802,
+      "p_market": [
+        0.6189261580046689,
+        0.2058631281484212,
+        0.17521071384690992
+      ],
+      "p_under": 0.35265700483091783,
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": "R3",
+        "ou_2_5": "大2.5",
+        "ou_rank": "R3"
+      },
+      "A": {
+        "parity": "單",
+        "rank": null,
+        "reason": "XOR59.2%與大球64.7%支持單；近期總單42.9%反向，僅弱研究方向。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.535946836090868,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.2058631281484212,
+          "p_over": 0.6473429951690821,
+          "p_fav": 0.6189261580046689,
+          "xor5": 0.5918367346938775,
+          "xor10": 0.5,
+          "venue_xor5": 0.48979591836734687,
+          "has5": 1.0,
+          "market_draw_gap": -0.0441368718515788,
+          "totalodd5": 0.42857142857142855,
+          "draw5": 0.3333333333333333,
+          "under5": 0.42857142857142855,
+          "totalodd10": 0.4166666666666667,
+          "draw10": 0.2857142857142857,
+          "under10": 0.33333333333333337,
+          "total_xor_gap": 0.163265306122449
+        },
+        "history_n5": [
+          5,
+          5
+        ],
+        "global_rank": 8,
+        "side_rank": 7,
+        "side_rank_label": "ODD-R7"
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5384371159690089,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7313432835820896,
+        "xor5": 0.5918367346938775,
+        "recent_odd5": 0.42857142857142855,
+        "global_rank": 5,
+        "side_rank": 4,
+        "side_rank_label": "ODD-R4"
+      },
+      "C_LONG": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5252208317625096,
+        "prior_non_draw": 0.6897374701670644,
+        "global_rank": 5,
+        "side_rank": 4,
+        "side_rank_label": "ODD-R4"
+      },
+      "C_SHRUNK60": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5347338125878933,
+        "prior_non_draw": 0.719685018135728,
+        "global_rank": 5,
+        "side_rank": 4,
+        "side_rank_label": "ODD-R4"
+      },
+      "score": null,
+      "bet365_open": null,
+      "pre_kick": null,
+      "parity_odds": null,
+      "pre_kick_target_taipei": "2026-12-19 20:00",
+      "V4_ND_SCORE": 0.5459524283140034
+    },
+    {
+      "match_id": "LALIGA-GW17-02",
+      "kickoff_taipei": "2026-12-19 23:15",
+      "home": "華倫西亞",
+      "away": "愛斯賓奴",
+      "home_en": "Valencia",
+      "away_en": "Espanol",
+      "odds_1x2": [
+        2.18,
+        3.36,
+        3.47
+      ],
+      "odds_ou25": [
+        2.09,
+        1.76
+      ],
+      "lens90_percent": [
+        35,
+        40,
+        25
+      ],
+      "ah_proxy": {
+        "home_line": -0.5,
+        "home_odds": 2.2,
+        "away_line": 0.5,
+        "away_odds": 1.81
+      },
+      "provider_game_id": 72478804,
+      "p_market": [
+        0.4391644003826944,
+        0.284934045486391,
+        0.27590155413091466
+      ],
+      "p_under": 0.5428571428571429,
+      "baseline": "主勝",
+      "draw_gate": true,
+      "challenger": "和",
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "和",
+        "one_rank": null,
+        "ou_2_5": "小2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "雙",
+        "rank": null,
+        "reason": "近期總單42.9%、和局28.5%、小球54.3%；XOR51.0%中性。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.552932090519469,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.284934045486391,
+          "p_over": 0.4571428571428572,
+          "p_fav": 0.4391644003826944,
+          "xor5": 0.5102040816326531,
+          "xor10": 0.5,
+          "venue_xor5": 0.5306122448979592,
+          "has5": 1.0,
+          "market_draw_gap": 0.03493404548639101,
+          "totalodd5": 0.42857142857142855,
+          "draw5": 0.4444444444444444,
+          "under5": 0.5714285714285714,
+          "totalodd10": 0.5,
+          "draw10": 0.39285714285714285,
+          "under10": 0.5416666666666666,
+          "total_xor_gap": 0.08163265306122452
+        },
+        "history_n5": [
+          5,
+          5
+        ],
+        "global_rank": 4,
+        "side_rank": 4,
+        "side_rank_label": "ODD-R4"
+      },
+      "REBUILT": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.49081612632192206,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7313432835820896,
+        "xor5": 0.5102040816326531,
+        "recent_odd5": 0.42857142857142855,
+        "global_rank": 8,
+        "side_rank": 2,
+        "side_rank_label": "EVEN-R2"
+      },
+      "C_LONG": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.47891576604875,
+        "prior_non_draw": 0.6897374701670644,
+        "global_rank": 6,
+        "side_rank": 2,
+        "side_rank_label": "EVEN-R2"
+      },
+      "C_SHRUNK60": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.4874815548381718,
+        "prior_non_draw": 0.719685018135728,
+        "global_rank": 8,
+        "side_rank": 2,
+        "side_rank_label": "EVEN-R2"
+      },
+      "score": null,
+      "bet365_open": null,
+      "pre_kick": null,
+      "parity_odds": null,
+      "pre_kick_target_taipei": "2026-12-19 22:15",
+      "V4_ND_SCORE": 0.5120971353748562
+    },
+    {
+      "match_id": "LALIGA-GW17-03",
+      "kickoff_taipei": "2026-12-20 01:30",
+      "home": "奧沙辛拿",
+      "away": "維拉利爾",
+      "home_en": "Osasuna",
+      "away_en": "Villarreal",
+      "odds_1x2": [
+        3.13,
+        3.57,
+        2.26
+      ],
+      "odds_ou25": [
+        1.75,
+        2.11
+      ],
+      "lens90_percent": [
+        21,
+        37,
+        42
+      ],
+      "ah_proxy": {
+        "home_line": 1.5,
+        "home_odds": 1.25,
+        "away_line": -1.5,
+        "away_odds": 4.65
+      },
+      "provider_game_id": 72478798,
+      "p_market": [
+        0.3065879822618093,
+        0.2688012281455079,
+        0.4246107895926828
+      ],
+      "p_under": 0.4533678756476684,
+      "baseline": "客勝",
+      "draw_gate": false,
+      "challenger": "客勝",
+      "market": {
+        "one_x_two": "客勝",
+        "draw_research": "客勝",
+        "one_rank": null,
+        "ou_2_5": "大2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "雙",
+        "rank": null,
+        "reason": "近期總單42.9%和市場和局26.9%偏雙，XOR53.1%及大球55%反向，低信心。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.4494964895829,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.2688012281455079,
+          "p_over": 0.5466321243523315,
+          "p_fav": 0.4246107895926828,
+          "xor5": 0.5306122448979592,
+          "xor10": 0.5,
+          "venue_xor5": 0.5306122448979592,
+          "has5": 1.0,
+          "market_draw_gap": 0.018801228145507887,
+          "totalodd5": 0.42857142857142855,
+          "draw5": 0.2222222222222222,
+          "under5": 0.5714285714285714,
+          "totalodd10": 0.45833333333333337,
+          "draw10": 0.21428571428571427,
+          "under10": 0.5833333333333333,
+          "total_xor_gap": 0.10204081632653067
+        },
+        "history_n5": [
+          5,
+          5
+        ],
+        "global_rank": 6,
+        "side_rank": 1,
+        "side_rank_label": "EVEN-R1"
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5016580263445185,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7313432835820896,
+        "xor5": 0.5306122448979592,
+        "recent_odd5": 0.42857142857142855,
+        "global_rank": 10,
+        "side_rank": 8,
+        "side_rank_label": "ODD-R8"
+      },
+      "C_LONG": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.4894891784760891,
+        "prior_non_draw": 0.6897374701670644,
+        "global_rank": 8,
+        "side_rank": 3,
+        "side_rank_label": "EVEN-R3"
+      },
+      "C_SHRUNK60": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.4982482225939852,
+        "prior_non_draw": 0.719685018135728,
+        "global_rank": 10,
+        "side_rank": 3,
+        "side_rank_label": "EVEN-R3"
+      },
+      "score": null,
+      "bet365_open": null,
+      "pre_kick": null,
+      "parity_odds": null,
+      "pre_kick_target_taipei": "2026-12-20 00:30",
+      "V4_ND_SCORE": 0.5331058088268359
+    },
+    {
+      "match_id": "LALIGA-GW17-04",
+      "kickoff_taipei": "2026-12-20 04:00",
+      "home": "巴塞隆拿",
+      "away": "皇家蘇斯達",
+      "home_en": "Barcelona",
+      "away_en": "Sociedad",
+      "odds_1x2": [
+        1.13,
+        10.59,
+        17.27
+      ],
+      "odds_ou25": [
+        1.13,
+        5.41
+      ],
+      "lens90_percent": [
+        73,
+        18,
+        9
+      ],
+      "ah_proxy": {
+        "home_line": -2.5,
+        "home_odds": 1.88,
+        "away_line": 2.5,
+        "away_odds": 2.17
+      },
+      "provider_game_id": 72478794,
+      "p_market": [
+        0.853143450772982,
+        0.09103419257539846,
+        0.055822356651619554
+      ],
+      "p_under": 0.17278287461773698,
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": "R1",
+        "ou_2_5": "大2.5",
+        "ou_rank": "R1"
+      },
+      "A": {
+        "parity": "單",
+        "rank": "R3",
+        "reason": "大球82.7%與極低和局9.1%、10場近期總單66.7%；近5中性、XOR49.0%略反向，研究R3。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5375969934287512,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.09103419257539846,
+          "p_over": 0.8272171253822629,
+          "p_fav": 0.853143450772982,
+          "xor5": 0.48979591836734687,
+          "xor10": 0.4861111111111111,
+          "venue_xor5": 0.4693877551020408,
+          "has5": 1.0,
+          "market_draw_gap": -0.15896580742460154,
+          "totalodd5": 0.5,
+          "draw5": 0.1111111111111111,
+          "under5": 0.2857142857142857,
+          "totalodd10": 0.6666666666666666,
+          "draw10": 0.07142857142857142,
+          "under10": 0.16666666666666666,
+          "total_xor_gap": 0.010204081632653128
+        },
+        "history_n5": [
+          5,
+          5
+        ],
+        "global_rank": 7,
+        "side_rank": 6,
+        "side_rank_label": "ODD-R6"
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": "R2",
+        "p_odd": 0.5628451908165054,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7313432835820896,
+        "xor5": 0.48979591836734687,
+        "recent_odd5": 0.5,
+        "global_rank": 2,
+        "side_rank": 2,
+        "side_rank_label": "ODD-R2"
+      },
+      "C_LONG": {
+        "parity": "單",
+        "rank": "R3",
+        "p_odd": 0.5477178861027672,
+        "prior_non_draw": 0.6897374701670644,
+        "global_rank": 3,
+        "side_rank": 2,
+        "side_rank_label": "ODD-R2"
+      },
+      "C_SHRUNK60": {
+        "parity": "單",
+        "rank": "R3",
+        "p_odd": 0.5586064049506565,
+        "prior_non_draw": 0.719685018135728,
+        "global_rank": 3,
+        "side_rank": 2,
+        "side_rank_label": "ODD-R2"
+      },
+      "score": null,
+      "bet365_open": null,
+      "pre_kick": null,
+      "parity_odds": null,
+      "pre_kick_target_taipei": "2026-12-20 03:00",
+      "V4_ND_SCORE": 0.5120864175878598
+    },
+    {
+      "match_id": "LALIGA-GW17-05",
+      "kickoff_taipei": "2026-12-20 21:00",
+      "home": "華歷簡奴",
+      "away": "馬拉加",
+      "home_en": "Vallecano",
+      "away_en": "Malaga",
+      "odds_1x2": [
+        1.6,
+        4.26,
+        5.44
+      ],
+      "odds_ou25": [
+        1.68,
+        2.2
+      ],
+      "lens90_percent": [
+        49,
+        33,
+        18
+      ],
+      "ah_proxy": {
+        "home_line": -1.5,
+        "home_odds": 2.74,
+        "away_line": 1.5,
+        "away_odds": 1.56
+      },
+      "provider_game_id": 72478800,
+      "p_market": [
+        0.5989083691696989,
+        0.2249421104862719,
+        0.1761495203440291
+      ],
+      "p_under": 0.4329896907216495,
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": null,
+        "ou_2_5": "大2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "單",
+        "rank": "R1",
+        "reason": "近期總單71.4%、XOR53.1%、大球56.7%同向，人工R1。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": "R2",
+        "p_odd": 0.5767075791374111,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.2249421104862719,
+          "p_over": 0.5670103092783505,
+          "p_fav": 0.5989083691696989,
+          "xor5": 0.5306122448979592,
+          "xor10": 0.5138888888888888,
+          "venue_xor5": 0.5306122448979592,
+          "has5": 1.0,
+          "market_draw_gap": -0.025057889513728088,
+          "totalodd5": 0.7142857142857143,
+          "draw5": 0.1111111111111111,
+          "under5": 0.42857142857142855,
+          "totalodd10": 0.6666666666666666,
+          "draw10": 0.21428571428571427,
+          "under10": 0.5,
+          "total_xor_gap": 0.18367346938775508
+        },
+        "history_n5": [
+          5,
+          5
+        ],
+        "global_rank": 2,
+        "side_rank": 2,
+        "side_rank_label": "ODD-R2"
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": "R1",
+        "p_odd": 0.6002027405083717,
+        "formal_parity_margin_gate": true,
+        "prior_non_draw": 0.7313432835820896,
+        "xor5": 0.5306122448979592,
+        "recent_odd5": 0.7142857142857143,
+        "global_rank": 1,
+        "side_rank": 1,
+        "side_rank_label": "ODD-R1"
+      },
+      "C_LONG": {
+        "parity": "單",
+        "rank": "R1",
+        "p_odd": 0.5873039749335912,
+        "prior_non_draw": 0.6897374701670644,
+        "global_rank": 1,
+        "side_rank": 1,
+        "side_rank_label": "ODD-R1"
+      },
+      "C_SHRUNK60": {
+        "parity": "單",
+        "rank": "R1",
+        "p_odd": 0.5965884082634727,
+        "prior_non_draw": 0.719685018135728,
+        "global_rank": 1,
+        "side_rank": 1,
+        "side_rank_label": "ODD-R1"
+      },
+      "score": null,
+      "bet365_open": null,
+      "pre_kick": null,
+      "parity_odds": null,
+      "pre_kick_target_taipei": "2026-12-20 20:00",
+      "V4_ND_SCORE": 0.5191152337471746
+    },
+    {
+      "match_id": "LALIGA-GW17-06",
+      "kickoff_taipei": "2026-12-20 23:15",
+      "home": "切爾達",
+      "away": "馬德里體育會",
+      "home_en": "Celta",
+      "away_en": "Ath Madrid",
+      "odds_1x2": [
+        4.12,
+        3.6,
+        1.9
+      ],
+      "odds_ou25": [
+        1.96,
+        1.87
+      ],
+      "lens90_percent": [
+        20,
+        30,
+        50
+      ],
+      "ah_proxy": {
+        "home_line": 1.5,
+        "home_odds": 1.35,
+        "away_line": -1.5,
+        "away_odds": 3.75
+      },
+      "provider_game_id": 72478790,
+      "p_market": [
+        0.231864406779661,
+        0.2653559322033898,
+        0.502779661016949
+      ],
+      "p_under": 0.5117493472584856,
+      "baseline": "客勝",
+      "draw_gate": false,
+      "challenger": "客勝",
+      "market": {
+        "one_x_two": "客勝",
+        "draw_research": "客勝",
+        "one_rank": null,
+        "ou_2_5": "小2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "雙",
+        "rank": null,
+        "reason": "XOR40.8%、和局26.5%和小球51.2%偏雙，但近期總單64.3%反向，不列精選。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": "R3",
+        "p_odd": 0.5668980511435706,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.2653559322033898,
+          "p_over": 0.48825065274151447,
+          "p_fav": 0.502779661016949,
+          "xor5": 0.40816326530612246,
+          "xor10": 0.5,
+          "venue_xor5": 0.5102040816326531,
+          "has5": 1.0,
+          "market_draw_gap": 0.015355932203389822,
+          "totalodd5": 0.6428571428571428,
+          "draw5": 0.2777777777777778,
+          "under5": 0.2857142857142857,
+          "totalodd10": 0.6666666666666667,
+          "draw10": 0.25,
+          "under10": 0.375,
+          "total_xor_gap": 0.23469387755102034
+        },
+        "history_n5": [
+          5,
+          5
+        ],
+        "global_rank": 3,
+        "side_rank": 3,
+        "side_rank_label": "ODD-R3"
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.53021692437157,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7313432835820896,
+        "xor5": 0.40816326530612246,
+        "recent_odd5": 0.6428571428571428,
+        "global_rank": 6,
+        "side_rank": 5,
+        "side_rank_label": "ODD-R5"
+      },
+      "C_LONG": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5179907387670897,
+        "prior_non_draw": 0.6897374701670644,
+        "global_rank": 7,
+        "side_rank": 5,
+        "side_rank_label": "ODD-R5"
+      },
+      "C_SHRUNK60": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.526791054151183,
+        "prior_non_draw": 0.719685018135728,
+        "global_rank": 6,
+        "side_rank": 5,
+        "side_rank_label": "ODD-R5"
+      },
+      "score": null,
+      "bet365_open": null,
+      "pre_kick": null,
+      "parity_odds": null,
+      "pre_kick_target_taipei": "2026-12-20 22:15",
+      "V4_ND_SCORE": 0.5188815219888869
+    },
+    {
+      "match_id": "LALIGA-GW17-07",
+      "kickoff_taipei": "2026-12-21 01:30",
+      "home": "艾拉維斯",
+      "away": "艾爾切",
+      "home_en": "Alaves",
+      "away_en": "Elche",
+      "odds_1x2": [
+        1.81,
+        3.73,
+        4.55
+      ],
+      "odds_ou25": [
+        1.88,
+        1.95
+      ],
+      "lens90_percent": [
+        35,
+        38,
+        27
+      ],
+      "ah_proxy": {
+        "home_line": -1.5,
+        "home_odds": 3.41,
+        "away_line": 1.5,
+        "away_odds": 1.41
+      },
+      "provider_game_id": 72478786,
+      "p_market": [
+        0.5310514013573938,
+        0.2576951840366978,
+        0.21125341460590827
+      ],
+      "p_under": 0.4908616187989557,
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": null,
+        "ou_2_5": "大2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "雙",
+        "rank": "R2",
+        "reason": "近期總單28.6%與XOR46.9%同向，市場和局25.8%，大小球近五五，人工R2。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5514364020551451,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.2576951840366978,
+          "p_over": 0.5091383812010444,
+          "p_fav": 0.5310514013573938,
+          "xor5": 0.4693877551020408,
+          "xor10": 0.5277777777777778,
+          "venue_xor5": 0.4897959183673469,
+          "has5": 1.0,
+          "market_draw_gap": 0.0076951840366977775,
+          "totalodd5": 0.2857142857142857,
+          "draw5": 0.38888888888888884,
+          "under5": 0.5,
+          "totalodd10": 0.375,
+          "draw10": 0.39285714285714285,
+          "under10": 0.5,
+          "total_xor_gap": 0.18367346938775508
+        },
+        "history_n5": [
+          5,
+          5
+        ],
+        "global_rank": 5,
+        "side_rank": 5,
+        "side_rank_label": "ODD-R5"
+      },
+      "REBUILT": {
+        "parity": "雙",
+        "rank": "R3",
+        "p_odd": 0.44368246885505797,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7313432835820896,
+        "xor5": 0.4693877551020408,
+        "recent_odd5": 0.2857142857142857,
+        "global_rank": 3,
+        "side_rank": 1,
+        "side_rank_label": "EVEN-R1"
+      },
+      "C_LONG": {
+        "parity": "雙",
+        "rank": "R2",
+        "p_odd": 0.4313287905870405,
+        "prior_non_draw": 0.6897374701670644,
+        "global_rank": 2,
+        "side_rank": 1,
+        "side_rank_label": "EVEN-R1"
+      },
+      "C_SHRUNK60": {
+        "parity": "雙",
+        "rank": "R2",
+        "p_odd": 0.4402208742204129,
+        "prior_non_draw": 0.719685018135728,
+        "global_rank": 2,
+        "side_rank": 1,
+        "side_rank_label": "EVEN-R1"
+      },
+      "score": null,
+      "bet365_open": null,
+      "pre_kick": null,
+      "parity_odds": null,
+      "pre_kick_target_taipei": "2026-12-21 00:30",
+      "V4_ND_SCORE": 0.5357776087514078
+    },
+    {
+      "match_id": "LALIGA-GW17-08",
+      "kickoff_taipei": "2026-12-21 01:30",
+      "home": "加泰",
+      "away": "利雲特",
+      "home_en": "Getafe",
+      "away_en": "Levante",
+      "odds_1x2": [
+        2.43,
+        3.2,
+        3.14
+      ],
+      "odds_ou25": [
+        2.21,
+        1.67
+      ],
+      "lens90_percent": [
+        38,
+        34,
+        28
+      ],
+      "ah_proxy": {
+        "home_line": -0.25,
+        "home_odds": 2.13,
+        "away_line": 0.25,
+        "away_odds": 1.88
+      },
+      "provider_game_id": 72478796,
+      "p_market": [
+        0.39474821444005315,
+        0.2997619253404154,
+        0.30548986021953156
+      ],
+      "p_under": 0.5695876288659795,
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": null,
+        "ou_2_5": "小2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "雙",
+        "rank": null,
+        "reason": "雖XOR65.3%偏單，近期總單35.7%、和局30.0%、小球57.0%偏雙，衝突大。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.47997556026154253,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.2997619253404154,
+          "p_over": 0.43041237113402064,
+          "p_fav": 0.39474821444005315,
+          "xor5": 0.653061224489796,
+          "xor10": 0.5833333333333334,
+          "venue_xor5": 0.4693877551020408,
+          "has5": 1.0,
+          "market_draw_gap": 0.0497619253404154,
+          "totalodd5": 0.3571428571428571,
+          "draw5": 0.3333333333333333,
+          "under5": 0.5,
+          "totalodd10": 0.33333333333333337,
+          "draw10": 0.3214285714285714,
+          "under10": 0.45833333333333337,
+          "total_xor_gap": 0.2959183673469389
+        },
+        "history_n5": [
+          5,
+          5
+        ],
+        "global_rank": 10,
+        "side_rank": 2,
+        "side_rank_label": "EVEN-R2"
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5079069896140923,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7313432835820896,
+        "xor5": 0.653061224489796,
+        "recent_odd5": 0.3571428571428571,
+        "global_rank": 9,
+        "side_rank": 7,
+        "side_rank_label": "ODD-R7"
+      },
+      "C_LONG": {
+        "parity": "雙",
+        "rank": null,
+        "p_odd": 0.49625339974193905,
+        "prior_non_draw": 0.6897374701670644,
+        "global_rank": 10,
+        "side_rank": 4,
+        "side_rank_label": "EVEN-R4"
+      },
+      "C_SHRUNK60": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5046415650740801,
+        "prior_non_draw": 0.719685018135728,
+        "global_rank": 9,
+        "side_rank": 7,
+        "side_rank_label": "ODD-R7"
+      },
+      "score": null,
+      "bet365_open": null,
+      "pre_kick": null,
+      "parity_odds": null,
+      "pre_kick_target_taipei": "2026-12-21 00:30",
+      "V4_ND_SCORE": 0.5152822285980123
+    },
+    {
+      "match_id": "LALIGA-GW17-09",
+      "kickoff_taipei": "2026-12-21 04:00",
+      "home": "拉科魯尼亞",
+      "away": "皇家馬德里",
+      "home_en": "La Coruna",
+      "away_en": "Real Madrid",
+      "odds_1x2": [
+        11.48,
+        6.74,
+        1.23
+      ],
+      "odds_ou25": [
+        1.33,
+        3.19
+      ],
+      "lens90_percent": [
+        10,
+        22,
+        68
+      ],
+      "ah_proxy": {
+        "home_line": 1.5,
+        "home_odds": 2.39,
+        "away_line": -1.5,
+        "away_odds": 1.74
+      },
+      "provider_game_id": 72478792,
+      "p_market": [
+        0.08307995726846906,
+        0.1415071082258197,
+        0.7754129345057112
+      ],
+      "p_under": 0.2942477876106195,
+      "baseline": "客勝",
+      "draw_gate": false,
+      "challenger": "客勝",
+      "market": {
+        "one_x_two": "客勝",
+        "draw_research": "客勝",
+        "one_rank": "R2",
+        "ou_2_5": "大2.5",
+        "ou_rank": "R2"
+      },
+      "A": {
+        "parity": "單",
+        "rank": null,
+        "reason": "低和局14.2%、大球70.6%、近10總單62.5%偏單，近5中性、XOR46.9%反向，不入精選。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": "R1",
+        "p_odd": 0.5871660416202703,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.1415071082258197,
+          "p_over": 0.7057522123893805,
+          "p_fav": 0.7754129345057112,
+          "xor5": 0.4693877551020408,
+          "xor10": 0.5,
+          "venue_xor5": 0.40816326530612246,
+          "has5": 1.0,
+          "market_draw_gap": -0.10849289177418031,
+          "totalodd5": 0.5,
+          "draw5": 0.2777777777777778,
+          "under5": 0.3571428571428571,
+          "totalodd10": 0.625,
+          "draw10": 0.25,
+          "under10": 0.375,
+          "total_xor_gap": 0.030612244897959218
+        },
+        "history_n5": [
+          5,
+          5
+        ],
+        "global_rank": 1,
+        "side_rank": 1,
+        "side_rank_label": "ODD-R1"
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5419575306914173,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7313432835820896,
+        "xor5": 0.4693877551020408,
+        "recent_odd5": 0.5,
+        "global_rank": 4,
+        "side_rank": 3,
+        "side_rank_label": "ODD-R3"
+      },
+      "C_LONG": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5276702126621045,
+        "prior_non_draw": 0.6897374701670644,
+        "global_rank": 4,
+        "side_rank": 3,
+        "side_rank_label": "ODD-R3"
+      },
+      "C_SHRUNK60": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5379541154849701,
+        "prior_non_draw": 0.719685018135728,
+        "global_rank": 4,
+        "side_rank": 3,
+        "side_rank_label": "ODD-R3"
+      },
+      "score": null,
+      "bet365_open": null,
+      "pre_kick": null,
+      "parity_odds": null,
+      "pre_kick_target_taipei": "2026-12-21 03:00",
+      "V4_ND_SCORE": 0.4688232692433568
+    },
+    {
+      "match_id": "LALIGA-GW17-10",
+      "kickoff_taipei": "2026-12-22 04:00",
+      "home": "畢爾包",
+      "away": "貝迪斯",
+      "home_en": "Ath Bilbao",
+      "away_en": "Betis",
+      "odds_1x2": [
+        1.98,
+        3.79,
+        3.68
+      ],
+      "odds_ou25": [
+        1.7,
+        2.15
+      ],
+      "lens90_percent": [
+        36,
+        31,
+        34
+      ],
+      "ah_proxy": {
+        "home_line": -1.5,
+        "home_odds": 4.0,
+        "away_line": 1.5,
+        "away_odds": 1.32
+      },
+      "provider_game_id": 72478788,
+      "p_market": [
+        0.4853259470105576,
+        0.25354759236963165,
+        0.2611264606198108
+      ],
+      "p_under": 0.44155844155844154,
+      "baseline": "主勝",
+      "draw_gate": false,
+      "challenger": "主勝",
+      "market": {
+        "one_x_two": "主勝",
+        "draw_research": "主勝",
+        "one_rank": null,
+        "ou_2_5": "大2.5",
+        "ou_rank": null
+      },
+      "A": {
+        "parity": "單",
+        "rank": null,
+        "reason": "XOR51.0%及大球55.8%略單，近期總單50%、和局25.4%，弱方向。",
+        "exact_auto_replay": false
+      },
+      "B": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5244252688013077,
+        "strict_gate": false,
+        "features": {
+          "p_draw": 0.25354759236963165,
+          "p_over": 0.5584415584415584,
+          "p_fav": 0.4853259470105576,
+          "xor5": 0.5102040816326531,
+          "xor10": 0.5,
+          "venue_xor5": 0.4693877551020408,
+          "has5": 1.0,
+          "market_draw_gap": 0.003547592369631647,
+          "totalodd5": 0.5,
+          "draw5": 0.3333333333333333,
+          "under5": 0.6428571428571428,
+          "totalodd10": 0.45833333333333337,
+          "draw10": 0.35714285714285715,
+          "under10": 0.5416666666666667,
+          "total_xor_gap": 0.010204081632653073
+        },
+        "history_n5": [
+          5,
+          5
+        ],
+        "global_rank": 9,
+        "side_rank": 8,
+        "side_rank_label": "ODD-R8"
+      },
+      "REBUILT": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.521426406423456,
+        "formal_parity_margin_gate": false,
+        "prior_non_draw": 0.7313432835820896,
+        "xor5": 0.5102040816326531,
+        "recent_odd5": 0.5,
+        "global_rank": 7,
+        "side_rank": 6,
+        "side_rank_label": "ODD-R6"
+      },
+      "C_LONG": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5090037025854298,
+        "prior_non_draw": 0.6897374701670644,
+        "global_rank": 9,
+        "side_rank": 6,
+        "side_rank_label": "ODD-R6"
+      },
+      "C_SHRUNK60": {
+        "parity": "單",
+        "rank": null,
+        "p_odd": 0.5179454702989638,
+        "prior_non_draw": 0.719685018135728,
+        "global_rank": 7,
+        "side_rank": 6,
+        "side_rank_label": "ODD-R6"
+      },
+      "score": null,
+      "bet365_open": null,
+      "pre_kick": null,
+      "parity_odds": null,
+      "pre_kick_target_taipei": "2026-12-22 03:00",
+      "V4_ND_SCORE": 0.5328610414237674
+    }
+  ],
+  "research_lines": [
+    {
+      "id": "S1",
+      "rule": "B global R1",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-09",
+          "fixture": "拉科魯尼亞 vs 皇家馬德里",
+          "pick": "單",
+          "rank": "R1",
+          "p_odd": 0.5871660416202703,
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 3,
+        "n": 3
+      },
+      "forward_through_GW16": {
+        "hits": 0,
+        "n": 1
+      }
+    },
+    {
+      "id": "S2",
+      "rule": "C global R1",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R1",
+          "p_odd": 0.6002027405083717,
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 3,
+        "n": 3
+      },
+      "forward_through_GW16": {
+        "hits": 0,
+        "n": 1
+      }
+    },
+    {
+      "id": "S3",
+      "rule": "B/C global R1 same fixture/direction",
+      "status": "PASS",
+      "picks": [],
+      "exploratory_GW13_15": {
+        "hits": 2,
+        "n": 2
+      },
+      "forward_through_GW16": {
+        "hits": 0,
+        "n": 1
+      }
+    },
+    {
+      "id": "S4",
+      "rule": "A/C global R3 same fixture/direction",
+      "status": "PASS",
+      "picks": [],
+      "exploratory_GW13_15": {
+        "hits": 3,
+        "n": 3
+      },
+      "forward_through_GW16": {
+        "hits": 0,
+        "n": 1
+      }
+    },
+    {
+      "id": "C13",
+      "rule": "C R1 and R3",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R1",
+          "p_odd": 0.6002027405083717,
+          "actual": null,
+          "hit": null
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "雙",
+          "rank": "R3",
+          "p_odd": 0.44368246885505797,
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 6,
+        "n": 6
+      },
+      "forward_through_GW16": {
+        "hits": 0,
+        "n": 2
+      }
+    },
+    {
+      "id": "X13",
+      "rule": "C R1 and R3 use B direction",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R2",
+          "p_odd": 0.5767075791374111,
+          "actual": null,
+          "hit": null
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "單",
+          "rank": null,
+          "p_odd": 0.5514364020551451,
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "exploratory_GW13_15": {
+        "hits": 6,
+        "n": 6
+      },
+      "forward_through_GW16": {
+        "hits": 0,
+        "n": 2
+      }
+    },
+    {
+      "id": "B_ODD1",
+      "rule": "B highest p_odd among B odd candidates",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-09",
+          "fixture": "拉科魯尼亞 vs 皇家馬德里",
+          "pick": "單",
+          "rank": "ODD-R1",
+          "p_odd": 0.5871660416202703,
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "forward_since_GW17": {
+        "hits": 0,
+        "n": 0,
+        "pending": 1
+      },
+      "historical_context": {
+        "historical_4season_replay": [
+          72,
+          139
+        ],
+        "current_GW1_16_mixed_replay": [
+          15,
+          16
+        ],
+        "not_new_forward": true
+      }
+    },
+    {
+      "id": "BC_ODD1_SAME",
+      "rule": "B and C independent ODD-R1 same fixture",
+      "status": "PASS",
+      "picks": [],
+      "forward_since_GW17": {
+        "hits": 0,
+        "n": 0,
+        "pending": 0
+      },
+      "historical_context": {
+        "historical_4season_replay": [
+          26,
+          37
+        ],
+        "historical_later_2seasons": [
+          15,
+          22
+        ],
+        "current_GW1_16_mixed_replay": [
+          4,
+          5
+        ],
+        "not_new_forward": true
+      }
+    },
+    {
+      "id": "B_EVEN1",
+      "rule": "B highest even margin",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-03",
+          "fixture": "奧沙辛拿 vs 維拉利爾",
+          "pick": "雙",
+          "rank": "EVEN-R1",
+          "p_odd": 0.4494964895829,
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "forward_since_GW17": {
+        "hits": 0,
+        "n": 0,
+        "pending": 1
+      },
+      "historical_context": {
+        "historical_4season_replay": [
+          62,
+          140
+        ],
+        "current_GW1_16_mixed_replay": [
+          12,
+          16
+        ]
+      }
+    },
+    {
+      "id": "B_ODD1_C_ODD_TOP2",
+      "rule": "B ODD-R1 and C ODD side rank<=2",
+      "status": "PASS",
+      "picks": [],
+      "forward_since_GW17": {
+        "hits": 0,
+        "n": 0,
+        "pending": 0
+      },
+      "historical_context": {
+        "historical_later_2seasons": [
+          23,
+          36
+        ]
+      }
+    },
+    {
+      "id": "BENCH_MAXFAV",
+      "rule": "market highest normalized favorite probability -> odd",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-04",
+          "fixture": "巴塞隆拿 vs 皇家蘇斯達",
+          "pick": "單",
+          "rank": null,
+          "p_odd": null,
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "forward_since_GW17": {
+        "hits": 0,
+        "n": 0,
+        "pending": 1
+      }
+    },
+    {
+      "id": "BENCH_MINDRAW",
+      "rule": "market lowest normalized draw probability -> odd",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-04",
+          "fixture": "巴塞隆拿 vs 皇家蘇斯達",
+          "pick": "單",
+          "rank": null,
+          "p_odd": null,
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "forward_since_GW17": {
+        "hits": 0,
+        "n": 0,
+        "pending": 1
+      }
+    },
+    {
+      "id": "C_LONG",
+      "rule": "C fixed alternative prior; global R1-R3",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R1",
+          "p_odd": 0.5873039749335912,
+          "actual": null,
+          "hit": null
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "雙",
+          "rank": "R2",
+          "p_odd": 0.4313287905870405,
+          "actual": null,
+          "hit": null
+        },
+        {
+          "match_id": "LALIGA-GW17-04",
+          "fixture": "巴塞隆拿 vs 皇家蘇斯達",
+          "pick": "單",
+          "rank": "R3",
+          "p_odd": 0.5477178861027672,
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "forward_since_GW17": {
+        "hits": 0,
+        "n": 0,
+        "pending": 3
+      }
+    },
+    {
+      "id": "C_SHRUNK60",
+      "rule": "C fixed alternative prior; global R1-R3",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R1",
+          "p_odd": 0.5965884082634727,
+          "actual": null,
+          "hit": null
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "雙",
+          "rank": "R2",
+          "p_odd": 0.4402208742204129,
+          "actual": null,
+          "hit": null
+        },
+        {
+          "match_id": "LALIGA-GW17-04",
+          "fixture": "巴塞隆拿 vs 皇家蘇斯達",
+          "pick": "單",
+          "rank": "R3",
+          "p_odd": 0.5586064049506565,
+          "actual": null,
+          "hit": null
+        }
+      ],
+      "forward_since_GW17": {
+        "hits": 0,
+        "n": 0,
+        "pending": 3
+      }
+    },
+    {
+      "id": "R1POOL_RATE",
+      "rule": "V2 fixed rate selection of B/C single-side R1 candidates",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R1",
+          "p_odd": 0.6002027405083717,
+          "actual": null,
+          "hit": null,
+          "model": "REBUILT",
+          "score_rate": 0.5875
+        },
+        {
+          "match_id": "LALIGA-GW17-09",
+          "fixture": "拉科魯尼亞 vs 皇家馬德里",
+          "pick": "單",
+          "rank": "R2",
+          "p_odd": 0.5871660416202703,
+          "actual": null,
+          "hit": null,
+          "model": "B",
+          "score_rate": 0.5157232704402516
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "雙",
+          "rank": "R3",
+          "p_odd": 0.44368246885505797,
+          "actual": null,
+          "hit": null,
+          "model": "REBUILT",
+          "score_rate": 0.4658385093167702
+        }
+      ],
+      "forward_since_GW17": {
+        "hits": 0,
+        "n": 0,
+        "pending": 3
+      }
+    },
+    {
+      "id": "V4_M_DRAW_BC_ND",
+      "rule": "TEST only: reorder B odd candidates by V4 residual probability",
+      "status": "TRIGGERED",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-01",
+          "fixture": "西維爾 vs 桑坦德",
+          "pick": "單",
+          "rank": "ODD-R1",
+          "p_odd": 0.5459524283140034,
+          "actual": null,
+          "hit": null,
+          "test_only": true
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "單",
+          "rank": "ODD-R2",
+          "p_odd": 0.5357776087514078,
+          "actual": null,
+          "hit": null,
+          "test_only": true
+        },
+        {
+          "match_id": "LALIGA-GW17-10",
+          "fixture": "畢爾包 vs 貝迪斯",
+          "pick": "單",
+          "rank": "ODD-R3",
+          "p_odd": 0.5328610414237674,
+          "actual": null,
+          "hit": null,
+          "test_only": true
+        }
+      ],
+      "forward_since_GW17": {
+        "hits": 0,
+        "n": 0,
+        "pending": 3
+      },
+      "historical_context": {
+        "historical_later_R1": [
+          46,
+          70
+        ],
+        "current_mixed_R1": [
+          9,
+          16
+        ]
+      }
+    }
+  ],
+  "gold": {
+    "R1": "PASS",
+    "reason": "No independent validated 85% R1"
+  },
+  "skew": {
+    "A": {
+      "odd": 5,
+      "even": 5,
+      "R123": [
+        "單",
+        "雙",
+        "單"
+      ]
+    },
+    "B": {
+      "odd": 8,
+      "even": 2,
+      "R123": [
+        "單",
+        "單",
+        "單"
+      ]
+    },
+    "REBUILT": {
+      "odd": 8,
+      "even": 2,
+      "R123": [
+        "單",
+        "單",
+        "雙"
+      ]
+    },
+    "C_LONG": {
+      "odd": 6,
+      "even": 4,
+      "R123": [
+        "單",
+        "雙",
+        "單"
+      ]
+    },
+    "C_SHRUNK60": {
+      "odd": 7,
+      "even": 3,
+      "R123": [
+        "單",
+        "雙",
+        "單"
+      ]
+    }
+  },
+  "sources": {
+    "schedule": "https://www.laliga.com/en-ES/where-to-watch-laliga-easports",
+    "market": "https://betmonitor.com/mobile/odds-comparison/football/spain-la-liga/10000184",
+    "market_scope": "displayed multi-book aggregate proxy snapshot, captured 2026-12-18, not verified Bet365 first tick or T-60",
+    "external_model": "https://lens90.com/en/la-liga-matchday-17",
+    "AH": "https://bettingview.com/en/int/odds/soccer/spain/laliga-8/handicap",
+    "AH_scope": "displayed main AH lines from separate provider, crawled 2026-12-17, not model features or Bet365",
+    "gw8_makeup": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8",
+    "bet365_open": "MISSING",
+    "prekick": "PENDING",
+    "parity_odds": "MISSING"
+  },
+  "model_metadata": {
+    "A": "V2 qualitative continuity, analyst judgment frozen before B/C computed; NOT automatic exact replay",
+    "B": "same frozen EXTENDED coefficients, scaler, strict margin and agreement",
+    "REBUILT": "same formula and expanding original 52-match C history lineage, including completed GW8 makeup",
+    "q_C": 0.7313432835820896,
+    "q_C_nondraw_n": 67,
+    "q_C_odd_n": 49,
+    "history_B_n": 160,
+    "history_C_n": 93,
+    "q_C_long": 0.6897374701670644,
+    "q_C_shrunk60": 0.719685018135728,
+    "replay_GW16": {
+      "n": 10,
+      "B_max_error": 4.971311140522516e-09,
+      "C_max_error": 4.811180787100966e-09,
+      "feature_max_error": 4.952770416011276e-10,
+      "history_B": 149,
+      "history_C": 82,
+      "q_C": 0.7580645161290323
+    }
+  },
+  "settlement": null
+}

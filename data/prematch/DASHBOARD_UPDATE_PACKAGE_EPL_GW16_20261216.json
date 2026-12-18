@@ -1,0 +1,987 @@
+{
+  "schema": "DASHBOARD_UPDATE_PACKAGE_V1",
+  "package_type": "DASHBOARD_UPDATE_PACKAGE",
+  "record_id": "EPL-2026-27-GW16-20261216-FIXED-V1-PROVISIONAL",
+  "league": "EPL",
+  "season": "2026-27",
+  "gw": 16,
+  "status": "PREMATCH_PROVISIONAL_NOT_AUTOMATICALLY_OFFICIAL",
+  "source_and_cutoff": {
+    "prediction_cutoff_utc": "2026-12-16T13:09:15Z",
+    "first_kickoff_utc": "2026-12-19T12:30:00Z",
+    "fixture_source_url": "https://fplchallenge.premierleague.com/en/fixtures/16",
+    "market_snapshot": {
+      "type": "MARKETPROXY_MULTIBOOK_SEARCH_OBSERVATION_NOT_BET365_NOT_OPEN_TICK",
+      "source_url": "https://www.en.betmonitor.com/mobile/odds-comparison/football/england-premier-league/10000070",
+      "captured_at_utc": "2026-12-16T13:09:15Z",
+      "capture_time_verified": true,
+      "provider_timestamp_verified": false,
+      "note": "Search result observed 2026-12-16, crawled yesterday; individual quote timestamps unverified; direct open inaccessible. Same source/type as GW15. Not Bet365 OPEN or T60."
+    },
+    "team_snapshot": {
+      "source_url": "https://theanalyst.com/competition/premier-league/table",
+      "additional_result_source": "https://twelfthpub.com/premier-league/results/",
+      "additional_result_source_2": "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/?page=1",
+      "standings_crosscheck_url": "https://www.premierleagueschedule.org/premier-league-table",
+      "captured_at_utc": "2026-12-16T13:09:15Z",
+      "capture_time_verified": true,
+      "through_gw": 15,
+      "coverage": "All 20 teams 15 played; archived GW15 input + all ten verified GW15 results, exact match to both independent GF/GA tables.",
+      "teams": {
+        "Arsenal": {
+          "played": 15,
+          "goals_for": 25,
+          "goals_against": 12,
+          "last_completed_match_total_odd": 1
+        },
+        "Manchester City": {
+          "played": 15,
+          "goals_for": 30,
+          "goals_against": 20,
+          "last_completed_match_total_odd": 0
+        },
+        "Brighton": {
+          "played": 15,
+          "goals_for": 28,
+          "goals_against": 11,
+          "last_completed_match_total_odd": 1
+        },
+        "Liverpool": {
+          "played": 15,
+          "goals_for": 21,
+          "goals_against": 15,
+          "last_completed_match_total_odd": 0
+        },
+        "Bournemouth": {
+          "played": 15,
+          "goals_for": 21,
+          "goals_against": 21,
+          "last_completed_match_total_odd": 1
+        },
+        "Brentford": {
+          "played": 15,
+          "goals_for": 28,
+          "goals_against": 13,
+          "last_completed_match_total_odd": 0
+        },
+        "Leeds United": {
+          "played": 15,
+          "goals_for": 19,
+          "goals_against": 12,
+          "last_completed_match_total_odd": 0
+        },
+        "Tottenham": {
+          "played": 15,
+          "goals_for": 16,
+          "goals_against": 15,
+          "last_completed_match_total_odd": 0
+        },
+        "Hull City": {
+          "played": 15,
+          "goals_for": 21,
+          "goals_against": 14,
+          "last_completed_match_total_odd": 0
+        },
+        "Everton": {
+          "played": 15,
+          "goals_for": 17,
+          "goals_against": 21,
+          "last_completed_match_total_odd": 1
+        },
+        "Chelsea": {
+          "played": 15,
+          "goals_for": 30,
+          "goals_against": 27,
+          "last_completed_match_total_odd": 0
+        },
+        "Newcastle United": {
+          "played": 15,
+          "goals_for": 21,
+          "goals_against": 20,
+          "last_completed_match_total_odd": 1
+        },
+        "Aston Villa": {
+          "played": 15,
+          "goals_for": 27,
+          "goals_against": 23,
+          "last_completed_match_total_odd": 0
+        },
+        "Nottingham Forest": {
+          "played": 15,
+          "goals_for": 15,
+          "goals_against": 20,
+          "last_completed_match_total_odd": 0
+        },
+        "Ipswich Town": {
+          "played": 15,
+          "goals_for": 18,
+          "goals_against": 31,
+          "last_completed_match_total_odd": 1
+        },
+        "Coventry City": {
+          "played": 15,
+          "goals_for": 16,
+          "goals_against": 33,
+          "last_completed_match_total_odd": 0
+        },
+        "Fulham": {
+          "played": 15,
+          "goals_for": 15,
+          "goals_against": 20,
+          "last_completed_match_total_odd": 0
+        },
+        "Sunderland": {
+          "played": 15,
+          "goals_for": 12,
+          "goals_against": 23,
+          "last_completed_match_total_odd": 0
+        },
+        "Manchester United": {
+          "played": 15,
+          "goals_for": 19,
+          "goals_against": 32,
+          "last_completed_match_total_odd": 1
+        },
+        "Crystal Palace": {
+          "played": 15,
+          "goals_for": 20,
+          "goals_against": 36,
+          "last_completed_match_total_odd": 1
+        }
+      }
+    }
+  },
+  "model_identity": {
+    "official": "EPL-R90-STYLE-MARKETPROXY-V0-FROZEN (not original Exact)",
+    "shadow": "R90-MATH5-Q-RECONSTRUCTION-V0-FROZEN (not original Exact)"
+  },
+  "integrity": {
+    "input_sha256": "11777b71c59bc6d00e8babbcdffa457774f746a2381f5985750084210645ae14",
+    "model_sha256": "c9142f32d71088fe2cdddd9c8b183962347a7b5aab041921c63eca5667909917",
+    "prior_sha256": "d2957668036bb51f21e11851d83a8c2de99fc88883fc8acedb7a89a970602e2c",
+    "runner_sha256": "d1a36f5da1594fbdcf39e953bdc4642a229be821351a8376963979e386841b13"
+  },
+  "reproducibility": "Two identical runs (forecast JSON, CSV, hashes); Python 3.12.16 instead of archived 3.13.x, exact pinned numerical packages; no retraining.",
+  "fixtures": [
+    {
+      "match_id": "EPL-2026-27-GW16-01",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "pick_1x2": "主勝",
+      "rank_1x2": null,
+      "pick_ou25": "大",
+      "rank_ou25": null,
+      "official_direction": "單",
+      "official_rank": null,
+      "shadow_direction": "雙",
+      "shadow_rank": null,
+      "official_p_odd_proxy": 0.5052425739870418,
+      "shadow_p_odd": 0.4995119207703437,
+      "shadow_Q": 0.4956857028677209,
+      "odds": {
+        "1X2": {
+          "home": 1.93,
+          "draw": 3.85,
+          "away": 3.71
+        },
+        "OU25": {
+          "over": 1.59,
+          "under": 2.33
+        },
+        "AH": null
+      },
+      "bet365_1x2_first_observation": {
+        "home": 1.909091,
+        "draw": 3.6,
+        "away": 3.7
+      },
+      "agreement": false,
+      "parity_odds": null,
+      "market_open": null,
+      "market_prekick": null
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-02",
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "pick_1x2": "主勝",
+      "rank_1x2": null,
+      "pick_ou25": "大",
+      "rank_ou25": null,
+      "official_direction": "單",
+      "official_rank": null,
+      "shadow_direction": "雙",
+      "shadow_rank": 2.0,
+      "official_p_odd_proxy": 0.5079517470461283,
+      "shadow_p_odd": 0.49403512336245287,
+      "shadow_Q": 0.5242785107695568,
+      "odds": {
+        "1X2": {
+          "home": 1.39,
+          "draw": 4.98,
+          "away": 7.98
+        },
+        "OU25": {
+          "over": 1.54,
+          "under": 2.45
+        },
+        "AH": null
+      },
+      "bet365_1x2_first_observation": {
+        "home": 1.38,
+        "draw": 4.5,
+        "away": 7.5
+      },
+      "agreement": false,
+      "parity_odds": null,
+      "market_open": null,
+      "market_prekick": null
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-03",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "pick_1x2": "主勝",
+      "rank_1x2": null,
+      "pick_ou25": "小",
+      "rank_ou25": null,
+      "official_direction": "雙",
+      "official_rank": null,
+      "shadow_direction": "雙",
+      "shadow_rank": null,
+      "official_p_odd_proxy": 0.46579821367893287,
+      "shadow_p_odd": 0.499182984606983,
+      "shadow_Q": 0.48899053823703104,
+      "odds": {
+        "1X2": {
+          "home": 1.82,
+          "draw": 3.68,
+          "away": 4.42
+        },
+        "OU25": {
+          "over": 1.97,
+          "under": 1.84
+        },
+        "AH": null
+      },
+      "bet365_1x2_first_observation": {
+        "home": 1.8,
+        "draw": 3.5,
+        "away": 4.0
+      },
+      "agreement": true,
+      "parity_odds": null,
+      "market_open": null,
+      "market_prekick": null
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-04",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "pick_1x2": "主勝",
+      "rank_1x2": 1,
+      "pick_ou25": "大",
+      "rank_ou25": 2,
+      "official_direction": "雙",
+      "official_rank": null,
+      "shadow_direction": "雙",
+      "shadow_rank": null,
+      "official_p_odd_proxy": 0.4759883798118735,
+      "shadow_p_odd": 0.49664165283885914,
+      "shadow_Q": 0.4672755898016924,
+      "odds": {
+        "1X2": {
+          "home": 1.24,
+          "draw": 6.74,
+          "away": 10.92
+        },
+        "OU25": {
+          "over": 1.4,
+          "under": 2.86
+        },
+        "AH": null
+      },
+      "bet365_1x2_first_observation": {
+        "home": 1.25,
+        "draw": 5.75,
+        "away": 10.0
+      },
+      "agreement": true,
+      "parity_odds": null,
+      "market_open": null,
+      "market_prekick": null
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-05",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "pick_1x2": "主勝",
+      "rank_1x2": null,
+      "pick_ou25": "小",
+      "rank_ou25": null,
+      "official_direction": "雙",
+      "official_rank": null,
+      "shadow_direction": "雙",
+      "shadow_rank": null,
+      "official_p_odd_proxy": 0.46827991445236206,
+      "shadow_p_odd": 0.49948630882691336,
+      "shadow_Q": 0.4854800864699658,
+      "odds": {
+        "1X2": {
+          "home": 1.93,
+          "draw": 3.84,
+          "away": 3.77
+        },
+        "OU25": {
+          "over": 1.64,
+          "under": 2.25
+        },
+        "AH": null
+      },
+      "bet365_1x2_first_observation": {
+        "home": 1.85,
+        "draw": 3.7,
+        "away": 3.8
+      },
+      "agreement": true,
+      "parity_odds": null,
+      "market_open": null,
+      "market_prekick": null
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-06",
+      "home": "Brighton",
+      "away": "Ipswich Town",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "pick_1x2": "主勝",
+      "rank_1x2": 2,
+      "pick_ou25": "大",
+      "rank_ou25": null,
+      "official_direction": "單",
+      "official_rank": 2.0,
+      "shadow_direction": "單",
+      "shadow_rank": 3.0,
+      "official_p_odd_proxy": 0.5841557954584518,
+      "shadow_p_odd": 0.5006149610677394,
+      "shadow_Q": 0.5058846816585826,
+      "odds": {
+        "1X2": {
+          "home": 1.34,
+          "draw": 5.44,
+          "away": 8.67
+        },
+        "OU25": {
+          "over": 1.52,
+          "under": 2.47
+        },
+        "AH": null
+      },
+      "bet365_1x2_first_observation": {
+        "home": 1.3,
+        "draw": 5.0,
+        "away": 8.5
+      },
+      "agreement": true,
+      "parity_odds": null,
+      "market_open": null,
+      "market_prekick": null
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-07",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "pick_1x2": "主勝",
+      "rank_1x2": null,
+      "pick_ou25": "小",
+      "rank_ou25": null,
+      "official_direction": "雙",
+      "official_rank": 3.0,
+      "shadow_direction": "雙",
+      "shadow_rank": null,
+      "official_p_odd_proxy": 0.4788337652401412,
+      "shadow_p_odd": 0.4949610952430473,
+      "shadow_Q": 0.4751953761865755,
+      "odds": {
+        "1X2": {
+          "home": 2.1,
+          "draw": 3.39,
+          "away": 3.6
+        },
+        "OU25": {
+          "over": 2.08,
+          "under": 1.76
+        },
+        "AH": null
+      },
+      "bet365_1x2_first_observation": {
+        "home": 2.1,
+        "draw": 3.3,
+        "away": 3.4
+      },
+      "agreement": true,
+      "parity_odds": null,
+      "market_open": null,
+      "market_prekick": null
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-08",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "pick_1x2": "主勝",
+      "rank_1x2": null,
+      "pick_ou25": "大",
+      "rank_ou25": null,
+      "official_direction": "單",
+      "official_rank": null,
+      "shadow_direction": "雙",
+      "shadow_rank": null,
+      "official_p_odd_proxy": 0.515779914452362,
+      "shadow_p_odd": 0.4998968414761701,
+      "shadow_Q": 0.505003055376927,
+      "odds": {
+        "1X2": {
+          "home": 2.31,
+          "draw": 3.39,
+          "away": 3.12
+        },
+        "OU25": {
+          "over": 2.0,
+          "under": 1.83
+        },
+        "AH": null
+      },
+      "bet365_1x2_first_observation": {
+        "home": 2.25,
+        "draw": 3.4,
+        "away": 3.0
+      },
+      "agreement": false,
+      "parity_odds": null,
+      "market_open": null,
+      "market_prekick": null
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-09",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "kickoff_utc": "2026-12-20T16:30:00Z",
+      "pick_1x2": "主勝",
+      "rank_1x2": 3,
+      "pick_ou25": "大",
+      "rank_ou25": 3,
+      "official_direction": "單",
+      "official_rank": 1.0,
+      "shadow_direction": "單",
+      "shadow_rank": 1.0,
+      "official_p_odd_proxy": 0.6219886805597107,
+      "shadow_p_odd": 0.5004096342686319,
+      "shadow_Q": 0.5268924014337625,
+      "odds": {
+        "1X2": {
+          "home": 1.38,
+          "draw": 5.33,
+          "away": 8.05
+        },
+        "OU25": {
+          "over": 1.46,
+          "under": 2.66
+        },
+        "AH": null
+      },
+      "bet365_1x2_first_observation": {
+        "home": 1.363636,
+        "draw": 5.5,
+        "away": 7.0
+      },
+      "agreement": true,
+      "parity_odds": null,
+      "market_open": null,
+      "market_prekick": null
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-10",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "kickoff_utc": "2026-12-21T20:00:00Z",
+      "pick_1x2": "主勝",
+      "rank_1x2": null,
+      "pick_ou25": "大",
+      "rank_ou25": 1,
+      "official_direction": "雙",
+      "official_rank": null,
+      "shadow_direction": "雙",
+      "shadow_rank": null,
+      "official_p_odd_proxy": 0.4913337652401412,
+      "shadow_p_odd": 0.4973873737221718,
+      "shadow_Q": 0.500641386434007,
+      "odds": {
+        "1X2": {
+          "home": 1.96,
+          "draw": 3.87,
+          "away": 3.57
+        },
+        "OU25": {
+          "over": 1.53,
+          "under": 2.43
+        },
+        "AH": null
+      },
+      "bet365_1x2_first_observation": {
+        "home": 1.909091,
+        "draw": 3.8,
+        "away": 3.4
+      },
+      "agreement": true,
+      "parity_odds": null,
+      "market_open": null,
+      "market_prekick": null
+    }
+  ],
+  "ranks": {
+    "rank_1x2": [
+      {
+        "rank": 1,
+        "match_id": "EPL-2026-27-GW16-04",
+        "fixture": "Manchester City vs Hull City",
+        "pick": "主勝"
+      },
+      {
+        "rank": 2,
+        "match_id": "EPL-2026-27-GW16-06",
+        "fixture": "Brighton vs Ipswich Town",
+        "pick": "主勝"
+      },
+      {
+        "rank": 3,
+        "match_id": "EPL-2026-27-GW16-09",
+        "fixture": "Arsenal vs Manchester United",
+        "pick": "主勝"
+      }
+    ],
+    "rank_ou25": [
+      {
+        "rank": 1,
+        "match_id": "EPL-2026-27-GW16-10",
+        "fixture": "Chelsea vs Aston Villa",
+        "pick": "大"
+      },
+      {
+        "rank": 2,
+        "match_id": "EPL-2026-27-GW16-04",
+        "fixture": "Manchester City vs Hull City",
+        "pick": "大"
+      },
+      {
+        "rank": 3,
+        "match_id": "EPL-2026-27-GW16-09",
+        "fixture": "Arsenal vs Manchester United",
+        "pick": "大"
+      }
+    ],
+    "official_rank": [
+      {
+        "rank": 1,
+        "match_id": "EPL-2026-27-GW16-09",
+        "fixture": "Arsenal vs Manchester United",
+        "pick": "單"
+      },
+      {
+        "rank": 2,
+        "match_id": "EPL-2026-27-GW16-06",
+        "fixture": "Brighton vs Ipswich Town",
+        "pick": "單"
+      },
+      {
+        "rank": 3,
+        "match_id": "EPL-2026-27-GW16-07",
+        "fixture": "Nottingham Forest vs Everton",
+        "pick": "雙"
+      }
+    ],
+    "shadow_rank": [
+      {
+        "rank": 1,
+        "match_id": "EPL-2026-27-GW16-09",
+        "fixture": "Arsenal vs Manchester United",
+        "pick": "單"
+      },
+      {
+        "rank": 2,
+        "match_id": "EPL-2026-27-GW16-02",
+        "fixture": "Bournemouth vs Coventry City",
+        "pick": "雙"
+      },
+      {
+        "rank": 3,
+        "match_id": "EPL-2026-27-GW16-06",
+        "fixture": "Brighton vs Ipswich Town",
+        "pick": "單"
+      }
+    ]
+  },
+  "research": {
+    "agreement_all": [
+      "EPL-2026-27-GW16-03",
+      "EPL-2026-27-GW16-04",
+      "EPL-2026-27-GW16-05",
+      "EPL-2026-27-GW16-06",
+      "EPL-2026-27-GW16-07",
+      "EPL-2026-27-GW16-09",
+      "EPL-2026-27-GW16-10"
+    ],
+    "agreement_ranked": [
+      "EPL-2026-27-GW16-06",
+      "EPL-2026-27-GW16-07",
+      "EPL-2026-27-GW16-09"
+    ],
+    "agreement_both_ranked": [
+      "EPL-2026-27-GW16-06",
+      "EPL-2026-27-GW16-09"
+    ],
+    "A_R1_and_B_agree": {
+      "status": "SELECT",
+      "picks": [
+        "EPL-2026-27-GW16-09"
+      ]
+    },
+    "B_R1_and_A_agree": {
+      "status": "SELECT",
+      "picks": [
+        "EPL-2026-27-GW16-09"
+      ]
+    },
+    "SPARSE_R1_85": "NOT_VALIDATED; PASS",
+    "rev": {
+      "policy": "EPL_REV_RESEARCH_POLICY_V3_20261208",
+      "original_r1": "EPL-2026-27-GW16-09",
+      "fixture": "Arsenal vs Manchester United",
+      "original_pick": "單",
+      "historical_signal": "單",
+      "recent_signal": "單",
+      "historical_rates": {
+        "Arsenal": 0.9,
+        "Manchester United": 0.7
+      },
+      "last_completed_odd_flags": {
+        "Arsenal": 1,
+        "Manchester United": 1
+      },
+      "both_signal_flag": 1,
+      "p_over25": 0.6456310679611651,
+      "cutoff": "2026-12-16T13:09:15Z",
+      "votes": {
+        "Bazi": null,
+        "Meihua": null,
+        "Ziwei": null
+      },
+      "lines": [
+        {
+          "method": "REV-BASE",
+          "status": "PASS",
+          "pick": null,
+          "reason": "H/R same odd; opposite gate fails",
+          "history_early": "18/29",
+          "history_late": "18/23",
+          "history_total": "36/52",
+          "forward": "0/0"
+        },
+        {
+          "method": "REV55",
+          "status": "PASS",
+          "pick": null,
+          "reason": "H/R same odd; opposite gate fails",
+          "history_early": "9/12",
+          "history_late": "10/12",
+          "history_total": "19/24",
+          "forward": "0/0"
+        },
+        {
+          "method": "REV-HIST",
+          "status": "PASS",
+          "pick": null,
+          "reason": "H/R same odd; opposite gate fails",
+          "history_early": "8/11",
+          "history_late": "11/13",
+          "history_total": "19/24",
+          "forward": "0/0"
+        },
+        {
+          "method": "REV-INTERSECTION",
+          "status": "PASS",
+          "pick": null,
+          "reason": "H/R same odd; opposite gate fails",
+          "history_early": "4/4",
+          "history_late": "4/4",
+          "history_total": "8/8",
+          "forward": "0/0"
+        },
+        {
+          "method": "REV-INTERSECTION-XUAN",
+          "status": "PASS",
+          "pick": null,
+          "reason": "Upstream intersection gate fails; astrology not evaluated",
+          "history_early": null,
+          "history_late": null,
+          "history_total": null,
+          "forward": "0/0"
+        }
+      ],
+      "promotion": "NONE"
+    },
+    "A-R1-ODD-ALIGN-DRAW-V5": {
+      "original_r1": "EPL-2026-27-GW16-09",
+      "fixture": "Arsenal vs Manchester United",
+      "original_pick": "單",
+      "H": 1,
+      "R": 1,
+      "a_p_odd": 0.6219886805597107,
+      "margin": 0.12198868055971068,
+      "p_draw": 0.1810141288460817,
+      "thresholds": {
+        "original_rank": 1,
+        "original_pick": "單",
+        "H_R_same_nonzero": true,
+        "min_margin": 0.06,
+        "min_p_draw": 0.25
+      },
+      "conditions": {
+        "rank1": true,
+        "odd": true,
+        "H_R_same_nonzero": true,
+        "margin_ge_006": true,
+        "p_draw_ge_025": false
+      },
+      "history_total": "12/13",
+      "history_early": "8/9",
+      "history_late": "4/4",
+      "history_wilson_95": [
+        0.6669,
+        0.9863
+      ],
+      "forward": "0/0",
+      "promotion": "NONE",
+      "status": "PASS",
+      "pick": null,
+      "reason": "De-vig draw probability below 0.25"
+    },
+    "B_v5": "WATCH control frozen B; no submodel promoted"
+  },
+  "market": {
+    "Bet365_OPEN": "MISSING",
+    "Bet365_1X2_FIRST_OBSERVATION_NOT_OPEN": {
+      "snapshot_type": "BET365_1X2_FIRST_OBSERVATION_NOT_TRUE_OPEN",
+      "source_url": "https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league?affiliate=365_01104747",
+      "captured_at_utc": "2026-12-16T13:09:15Z",
+      "provider_timestamp_verified": false,
+      "quotes": [
+        {
+          "match_id": "EPL-2026-27-GW16-01",
+          "home": "Brentford",
+          "away": "Newcastle United",
+          "1X2": {
+            "home": 1.909091,
+            "draw": 3.6,
+            "away": 3.7
+          },
+          "fractional": {
+            "home": "10/11",
+            "draw": "13/5",
+            "away": "27/10"
+          },
+          "OU25": null,
+          "AH": null,
+          "parity": null
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-02",
+          "home": "Bournemouth",
+          "away": "Coventry City",
+          "1X2": {
+            "home": 1.38,
+            "draw": 4.5,
+            "away": 7.5
+          },
+          "fractional": {
+            "home": "19/50",
+            "draw": "7/2",
+            "away": "13/2"
+          },
+          "OU25": null,
+          "AH": null,
+          "parity": null
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-03",
+          "home": "Leeds United",
+          "away": "Fulham",
+          "1X2": {
+            "home": 1.8,
+            "draw": 3.5,
+            "away": 4.0
+          },
+          "fractional": {
+            "home": "4/5",
+            "draw": "5/2",
+            "away": "3/1"
+          },
+          "OU25": null,
+          "AH": null,
+          "parity": null
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-04",
+          "home": "Manchester City",
+          "away": "Hull City",
+          "1X2": {
+            "home": 1.25,
+            "draw": 5.75,
+            "away": 10.0
+          },
+          "fractional": {
+            "home": "1/4",
+            "draw": "19/4",
+            "away": "9/1"
+          },
+          "OU25": null,
+          "AH": null,
+          "parity": null
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-05",
+          "home": "Liverpool",
+          "away": "Tottenham",
+          "1X2": {
+            "home": 1.85,
+            "draw": 3.7,
+            "away": 3.8
+          },
+          "fractional": {
+            "home": "17/20",
+            "draw": "27/10",
+            "away": "14/5"
+          },
+          "OU25": null,
+          "AH": null,
+          "parity": null
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-06",
+          "home": "Brighton",
+          "away": "Ipswich Town",
+          "1X2": {
+            "home": 1.3,
+            "draw": 5.0,
+            "away": 8.5
+          },
+          "fractional": {
+            "home": "3/10",
+            "draw": "4/1",
+            "away": "15/2"
+          },
+          "OU25": null,
+          "AH": null,
+          "parity": null
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-07",
+          "home": "Nottingham Forest",
+          "away": "Everton",
+          "1X2": {
+            "home": 2.1,
+            "draw": 3.3,
+            "away": 3.4
+          },
+          "fractional": {
+            "home": "11/10",
+            "draw": "23/10",
+            "away": "12/5"
+          },
+          "OU25": null,
+          "AH": null,
+          "parity": null
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-08",
+          "home": "Sunderland",
+          "away": "Crystal Palace",
+          "1X2": {
+            "home": 2.25,
+            "draw": 3.4,
+            "away": 3.0
+          },
+          "fractional": {
+            "home": "5/4",
+            "draw": "12/5",
+            "away": "2/1"
+          },
+          "OU25": null,
+          "AH": null,
+          "parity": null
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-09",
+          "home": "Arsenal",
+          "away": "Manchester United",
+          "1X2": {
+            "home": 1.363636,
+            "draw": 5.5,
+            "away": 7.0
+          },
+          "fractional": {
+            "home": "4/11",
+            "draw": "9/2",
+            "away": "6/1"
+          },
+          "OU25": null,
+          "AH": null,
+          "parity": null
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-10",
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "1X2": {
+            "home": 1.909091,
+            "draw": 3.8,
+            "away": 3.4
+          },
+          "fractional": {
+            "home": "10/11",
+            "draw": "14/5",
+            "away": "12/5"
+          },
+          "OU25": null,
+          "AH": null,
+          "parity": null
+        }
+      ]
+    },
+    "PRE_KICK": "PENDING_T60_NOT_CAPTURED",
+    "AH": "MISSING",
+    "parity_odds": "MISSING",
+    "1X2_OU25": "CROSSBOOK_MARKETPROXY"
+  },
+  "skew": {
+    "A_odd": 5,
+    "B_odd": 2,
+    "OU_over": 7,
+    "1X2_home": 10
+  },
+  "settlement": null,
+  "promotion": "NONE",
+  "notes": [
+    "All GW15 results included only as prior-round inputs; all clubs GF/GA independently corroborated.",
+    "Predictions frozen pre-GW16; no GW16 results used.",
+    "Market search observation from multi-book comparison, quotes have no individual provider timestamp. Not Bet365 true opening, and not executable prices.",
+    "Bet365 1X2 observed separately; OU/AH/parity/T60 missing.",
+    "Relative raw scores not calibrated win probabilities. No model weights changed; common 1X2 and OU engine.",
+    "No historic archives edited; no website sync performed."
+  ]
+}
