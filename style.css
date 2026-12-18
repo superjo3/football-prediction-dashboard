@@ -60,3 +60,6 @@ footer{font-size:12px}
 
 /* Side-by-side EPL parity Official / Recovery Shadow comparison */
 .epl-parity-diff{display:inline-block;background:#fff1c5;color:#79531d;border-left:3px solid #cd9830;border-radius:3px;font-size:12px;font-weight:750;padding:2px 6px;margin-top:5px}
+
+/* Keep the extended research navigation accessible on short desktop screens. */
+@media(min-width:701px){aside nav{min-height:0;overflow-y:auto;overscroll-behavior:contain}aside .sidefoot{flex-shrink:0}}
