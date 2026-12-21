@@ -1,0 +1,1702 @@
+{
+  "league": "BUNDESLIGA",
+  "gw": 14,
+  "record_id": "BUNDESLIGA-2026-27-GW14-20261215-PHASE55-PHASE65-MARKETPROXY",
+  "source": "data/settlements/BUNDESLIGA_GW14_20261221_RESULT_ADDENDUM.json",
+  "sources": [
+    "https://datencenter.dfb.de/datencenter/bundesliga/2026-2027/14"
+  ],
+  "source_asof_utc": "2026-12-21T06:24:33+00:00",
+  "score_source": "soccer_schedule_summary_source (closed only; cross-checked available official/secondary sources)",
+  "status": "SETTLEMENT_COMPLETE_RESEARCH_ONLY",
+  "original_prematch_unchanged": true,
+  "settled": 9,
+  "total": 9,
+  "rows": [
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW14-01",
+      "fixture": "拜仁 vs 雲達不萊梅",
+      "home": "拜仁",
+      "away": "雲達不萊梅",
+      "date": "2026-12-18",
+      "kickoff_utc": "2026-12-18T19:30:00+00:00",
+      "kickoff_taipei": "2026-12-19T03:30:00+08:00",
+      "source_game_id": "sr:sport_event:72513382",
+      "source_home": "Bayern Munich",
+      "source_away": "Werder Bremen",
+      "score": [
+        2,
+        0
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 2,
+          "status": null,
+          "hit": false
+        },
+        "1X2 和局研究": {
+          "pick": null,
+          "rank": null,
+          "status": "PASS",
+          "hit": null
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW14-02",
+      "fixture": "艾禾斯堡 vs 漢堡",
+      "home": "艾禾斯堡",
+      "away": "漢堡",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T14:30:00+00:00",
+      "kickoff_taipei": "2026-12-19T22:30:00+08:00",
+      "source_game_id": "sr:sport_event:72513398",
+      "source_home": "SV 07 Elversberg",
+      "source_away": "Hamburger SV",
+      "score": [
+        1,
+        1
+      ],
+      "actual": {
+        "1X2": "和局",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "1X2 和局研究": {
+          "pick": null,
+          "rank": null,
+          "status": "PASS",
+          "hit": null
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "雙術同向代理": {
+          "pick": "PASS",
+          "rank": null,
+          "status": null,
+          "hit": null
+        },
+        "三方 KEEP 代理": {
+          "pick": "PASS",
+          "rank": null,
+          "status": null,
+          "hit": null
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW14-03",
+      "fixture": "美因茨 vs 科隆",
+      "home": "美因茨",
+      "away": "科隆",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T14:30:00+00:00",
+      "kickoff_taipei": "2026-12-19T22:30:00+08:00",
+      "source_game_id": "sr:sport_event:72513392",
+      "source_home": "FSV Mainz",
+      "source_away": "1. FC Cologne",
+      "score": [
+        2,
+        2
+      ],
+      "actual": {
+        "1X2": "和局",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": null,
+          "rank": null,
+          "status": "PASS",
+          "hit": null
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "雙術同向代理": {
+          "pick": "PASS",
+          "rank": null,
+          "status": null,
+          "hit": null
+        },
+        "三方 KEEP 代理": {
+          "pick": "PASS",
+          "rank": null,
+          "status": null,
+          "hit": null
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW14-04",
+      "fixture": "奧格斯堡 vs 柏德博恩",
+      "home": "奧格斯堡",
+      "away": "柏德博恩",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T14:30:00+00:00",
+      "kickoff_taipei": "2026-12-19T22:30:00+08:00",
+      "source_game_id": "sr:sport_event:72513390",
+      "source_home": "FC Augsburg",
+      "source_away": "SC Paderborn 07",
+      "score": [
+        3,
+        2
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 3,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": null,
+          "rank": null,
+          "status": "PASS",
+          "hit": null
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "P17 Proxy": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "hit": true
+        },
+        "雙術同向代理": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "三方 KEEP 代理": {
+          "pick": "PASS",
+          "rank": null,
+          "status": null,
+          "hit": null
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW14-05",
+      "fixture": "勒沃庫森 vs 法蘭克福",
+      "home": "勒沃庫森",
+      "away": "法蘭克福",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T14:30:00+00:00",
+      "kickoff_taipei": "2026-12-19T22:30:00+08:00",
+      "source_game_id": "sr:sport_event:72513386",
+      "source_home": "Bayer Leverkusen",
+      "source_away": "Eintracht Frankfurt",
+      "score": [
+        4,
+        1
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": null,
+          "rank": null,
+          "status": "PASS",
+          "hit": null
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "P18 Proxy": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "雙術同向代理": {
+          "pick": "PASS",
+          "rank": null,
+          "status": null,
+          "hit": null
+        },
+        "三方 KEEP 代理": {
+          "pick": "PASS",
+          "rank": null,
+          "status": null,
+          "hit": null
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW14-06",
+      "fixture": "RB萊比錫 vs 多特蒙德",
+      "home": "RB萊比錫",
+      "away": "多特蒙德",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T17:30:00+00:00",
+      "kickoff_taipei": "2026-12-20T01:30:00+08:00",
+      "source_game_id": "sr:sport_event:72513384",
+      "source_home": "RB Leipzig",
+      "source_away": "Borussia Dortmund",
+      "score": [
+        2,
+        0
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        },
+        "1X2 和局研究": {
+          "pick": null,
+          "rank": null,
+          "status": "PASS",
+          "hit": null
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "雙術同向代理": {
+          "pick": "PASS",
+          "rank": null,
+          "status": null,
+          "hit": null
+        },
+        "三方 KEEP 代理": {
+          "pick": "PASS",
+          "rank": null,
+          "status": null,
+          "hit": null
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW14-07",
+      "fixture": "弗賴堡 vs 史特加",
+      "home": "弗賴堡",
+      "away": "史特加",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T14:30:00+00:00",
+      "kickoff_taipei": "2026-12-20T22:30:00+08:00",
+      "source_game_id": "sr:sport_event:72513388",
+      "source_home": "SC Freiburg",
+      "source_away": "VfB Stuttgart",
+      "score": [
+        2,
+        1
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": null,
+          "rank": null,
+          "status": "PASS",
+          "hit": null
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "hit": false
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW14-08",
+      "fixture": "柏林聯 vs 霍芬海姆",
+      "home": "柏林聯",
+      "away": "霍芬海姆",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T16:30:00+00:00",
+      "kickoff_taipei": "2026-12-21T00:30:00+08:00",
+      "source_game_id": "sr:sport_event:72513394",
+      "source_home": "Union Berlin",
+      "source_away": "TSG Hoffenheim",
+      "score": [
+        1,
+        5
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": null,
+          "rank": null,
+          "status": "PASS",
+          "hit": null
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": 3,
+          "status": null,
+          "hit": true
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "BUNDESLIGA-2026-27-GW14-09",
+      "fixture": "沙爾克04 vs 門興",
+      "home": "沙爾克04",
+      "away": "門興",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T18:30:00+00:00",
+      "kickoff_taipei": "2026-12-21T02:30:00+08:00",
+      "source_game_id": "sr:sport_event:72513396",
+      "source_home": "Schalke 04",
+      "source_away": "Borussia Monchengladbach",
+      "score": [
+        2,
+        1
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": "和",
+          "rank": 1,
+          "status": "KEEP",
+          "hit": false
+        },
+        "Official 方向代理": {
+          "pick": "雙",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        },
+        "Phase2": {
+          "pick": "雙",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        },
+        "Phase12": {
+          "pick": "雙",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        },
+        "P17 Proxy": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "hit": false
+        },
+        "P18 Proxy": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "hit": false
+        },
+        "雙術同向代理": {
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "hit": false
+        },
+        "三方 KEEP 代理": {
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "hit": false
+        }
+      },
+      "status": "FT"
+    }
+  ],
+  "keys": [
+    "1X2",
+    "OU25",
+    "1X2 和局研究",
+    "Official 方向代理",
+    "Phase2",
+    "Phase12",
+    "P17 Proxy",
+    "P18 Proxy",
+    "雙術同向代理",
+    "三方 KEEP 代理"
+  ],
+  "metrics": {
+    "1X2": {
+      "all": {
+        "hits": 7,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      },
+      "directions": {}
+    },
+    "OU25": {
+      "all": {
+        "hits": 6,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 1,
+        "n": 3
+      },
+      "directions": {}
+    },
+    "1X2 和局研究": {
+      "all": {
+        "hits": 0,
+        "n": 1
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 0
+        },
+        "R3": {
+          "hits": 0,
+          "n": 0
+        }
+      },
+      "top3": {
+        "hits": 0,
+        "n": 1
+      },
+      "directions": {}
+    },
+    "Official 方向代理": {
+      "all": {
+        "hits": 5,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 0,
+          "n": 0
+        },
+        "雙": {
+          "hits": 5,
+          "n": 9
+        }
+      }
+    },
+    "Phase2": {
+      "all": {
+        "hits": 5,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 0,
+          "n": 0
+        },
+        "雙": {
+          "hits": 5,
+          "n": 9
+        }
+      }
+    },
+    "Phase12": {
+      "all": {
+        "hits": 5,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 0,
+          "n": 0
+        },
+        "雙": {
+          "hits": 5,
+          "n": 9
+        }
+      }
+    },
+    "P17 Proxy": {
+      "all": {
+        "hits": 6,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 1,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 1,
+          "n": 1
+        },
+        "雙": {
+          "hits": 5,
+          "n": 8
+        }
+      }
+    },
+    "P18 Proxy": {
+      "all": {
+        "hits": 4,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 2,
+          "n": 5
+        },
+        "雙": {
+          "hits": 2,
+          "n": 4
+        }
+      }
+    },
+    "雙術同向代理": {
+      "all": {
+        "hits": 3,
+        "n": 5
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 1,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 1,
+          "n": 1
+        },
+        "雙": {
+          "hits": 2,
+          "n": 4
+        }
+      }
+    },
+    "三方 KEEP 代理": {
+      "all": {
+        "hits": 2,
+        "n": 4
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 1,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 0,
+          "n": 0
+        },
+        "雙": {
+          "hits": 2,
+          "n": 4
+        }
+      }
+    }
+  },
+  "scope": "Phase55 Marktproxy GW12–13 + GW14 已完賽；同類研究／代理連續紀錄，不是 Official Exact",
+  "cumulative": {
+    "1X2": {
+      "all": {
+        "hits": 15,
+        "n": 27
+      },
+      "ranks": {
+        "R1": {
+          "hits": 3,
+          "n": 3
+        },
+        "R2": {
+          "hits": 3,
+          "n": 3
+        },
+        "R3": {
+          "hits": 1,
+          "n": 3
+        }
+      },
+      "top3": {
+        "hits": 7,
+        "n": 9
+      }
+    },
+    "OU25": {
+      "all": {
+        "hits": 20,
+        "n": 27
+      },
+      "ranks": {
+        "R1": {
+          "hits": 2,
+          "n": 3
+        },
+        "R2": {
+          "hits": 2,
+          "n": 3
+        },
+        "R3": {
+          "hits": 2,
+          "n": 3
+        }
+      },
+      "top3": {
+        "hits": 6,
+        "n": 9
+      }
+    },
+    "Official 方向代理": {
+      "all": {
+        "hits": 13,
+        "n": 27
+      },
+      "ranks": {
+        "R1": {
+          "hits": 2,
+          "n": 3
+        },
+        "R2": {
+          "hits": 1,
+          "n": 3
+        },
+        "R3": {
+          "hits": 2,
+          "n": 3
+        }
+      },
+      "top3": {
+        "hits": 5,
+        "n": 9
+      }
+    },
+    "Phase2": {
+      "all": {
+        "hits": 13,
+        "n": 27
+      },
+      "ranks": {
+        "R1": {
+          "hits": 2,
+          "n": 3
+        },
+        "R2": {
+          "hits": 2,
+          "n": 3
+        },
+        "R3": {
+          "hits": 1,
+          "n": 3
+        }
+      },
+      "top3": {
+        "hits": 5,
+        "n": 9
+      }
+    },
+    "Phase12": {
+      "all": {
+        "hits": 13,
+        "n": 27
+      },
+      "ranks": {
+        "R1": {
+          "hits": 2,
+          "n": 3
+        },
+        "R2": {
+          "hits": 2,
+          "n": 3
+        },
+        "R3": {
+          "hits": 0,
+          "n": 3
+        }
+      },
+      "top3": {
+        "hits": 4,
+        "n": 9
+      }
+    },
+    "P17 Proxy": {
+      "all": {
+        "hits": 17,
+        "n": 27
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 3
+        },
+        "R2": {
+          "hits": 1,
+          "n": 3
+        },
+        "R3": {
+          "hits": 1,
+          "n": 3
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 9
+      }
+    },
+    "P18 Proxy": {
+      "all": {
+        "hits": 13,
+        "n": 27
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 3
+        },
+        "R2": {
+          "hits": 2,
+          "n": 3
+        },
+        "R3": {
+          "hits": 3,
+          "n": 3
+        }
+      },
+      "top3": {
+        "hits": 6,
+        "n": 9
+      }
+    },
+    "雙術同向代理": {
+      "all": {
+        "hits": 11,
+        "n": 19
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 3
+        },
+        "R2": {
+          "hits": 1,
+          "n": 3
+        },
+        "R3": {
+          "hits": 2,
+          "n": 3
+        }
+      },
+      "top3": {
+        "hits": 4,
+        "n": 9
+      }
+    },
+    "三方 KEEP 代理": {
+      "all": {
+        "hits": 7,
+        "n": 15
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 3
+        },
+        "R2": {
+          "hits": 1,
+          "n": 3
+        },
+        "R3": {
+          "hits": 2,
+          "n": 3
+        }
+      },
+      "top3": {
+        "hits": 4,
+        "n": 9
+      }
+    }
+  },
+  "research": [
+    {
+      "label": "代理金選 S1",
+      "picks": [
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-02",
+          "fixture": "艾禾斯堡 vs 漢堡",
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "score": [
+            1,
+            1
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-06",
+          "fixture": "RB萊比錫 vs 多特蒙德",
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "score": [
+            2,
+            0
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 2,
+        "n": 2
+      },
+      "cumulative": {
+        "hits": 4,
+        "n": 5
+      },
+      "status": "SETTLED",
+      "history": "27/32",
+      "rule": ""
+    },
+    {
+      "label": "代理金選 S4",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 2,
+        "n": 3
+      },
+      "status": "PASS",
+      "history": "24/26",
+      "rule": ""
+    },
+    {
+      "label": "代理金選 S6",
+      "picks": [
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-02",
+          "fixture": "艾禾斯堡 vs 漢堡",
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "score": [
+            1,
+            1
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-06",
+          "fixture": "RB萊比錫 vs 多特蒙德",
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "score": [
+            2,
+            0
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 2,
+        "n": 2
+      },
+      "cumulative": {
+        "hits": 4,
+        "n": 5
+      },
+      "status": "SETTLED",
+      "history": "39/48",
+      "rule": ""
+    },
+    {
+      "label": "代理金選 PLUS",
+      "picks": [
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-02",
+          "fixture": "艾禾斯堡 vs 漢堡",
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "score": [
+            1,
+            1
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-06",
+          "fixture": "RB萊比錫 vs 多特蒙德",
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "score": [
+            2,
+            0
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 2,
+        "n": 2
+      },
+      "cumulative": {
+        "hits": 4,
+        "n": 5
+      },
+      "status": "SETTLED",
+      "history": "35/40",
+      "rule": ""
+    },
+    {
+      "label": "REV-SHIFT × P17",
+      "picks": [
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-03",
+          "fixture": "美因茨 vs 科隆",
+          "pick": "雙",
+          "rank": 1,
+          "status": "KEEP",
+          "score": [
+            2,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": null,
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "REV-SHIFT × P17 × 三術同雙",
+      "picks": [
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-03",
+          "fixture": "美因茨 vs 科隆",
+          "pick": "雙",
+          "rank": 1,
+          "status": "KEEP",
+          "score": [
+            2,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": null,
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "REV-SHIFT × P17 × 三術綜合單",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "KEEP 0 / PASS 7 / NOT_RUN 2",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "P62 S4 × Phase58",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "KEEP 0 / PASS 9 / NOT_RUN 0",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "P62 PLUS × Phase58",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "KEEP 0 / PASS 8 / NOT_RUN 1",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "P17/P18 同單",
+      "picks": [
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-04",
+          "fixture": "奧格斯堡 vs 柏德博恩",
+          "pick": "單",
+          "rank": 1,
+          "status": "KEEP",
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": null,
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "P59 近期下降15pp × 同單",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "KEEP 0 / PASS 8 / NOT_RUN 1",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "P60_P17_direction_P18_order",
+      "picks": [
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-08",
+          "fixture": "柏林聯 vs 霍芬海姆",
+          "pick": "雙",
+          "rank": 1,
+          "status": null,
+          "score": [
+            1,
+            5
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-09",
+          "fixture": "沙爾克04 vs 門興",
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "score": [
+            2,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-04",
+          "fixture": "奧格斯堡 vs 柏德博恩",
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 2,
+        "n": 3
+      },
+      "cumulative": null,
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "P63_P18_R2_R3",
+      "picks": [
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-09",
+          "fixture": "沙爾克04 vs 門興",
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "score": [
+            2,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "BUNDESLIGA-2026-27-GW14-04",
+          "fixture": "奧格斯堡 vs 柏德博恩",
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 2
+      },
+      "cumulative": null,
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "原金選 Exact",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "NOT_RUN_B365_OPEN_MISSING",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "原 Phase30",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "NOT_RUN_ORIGINAL_GROUP_SPEC_NOT_RECOVERED",
+      "history": "未提供",
+      "rule": ""
+    }
+  ],
+  "extras": {
+    "actual_parity": {
+      "單": 4,
+      "雙": 5
+    },
+    "pairs": {}
+  },
+  "review": {
+    "KEEP": "S1/S6/PLUS代理均2/2（同兩場，不能相加為6個獨立樣本）；REV-SHIFT×P17×三術同雙美因茨2:2命中；P17/P18同單奧格斯堡3:2命中。",
+    "WATCH": "主線、Phase2、Phase12全雙5/9，漏4場單；P17全場6/9但Top3 1/3。P18 R3 累計3/3僅小樣本；P60本輪2/3。",
+    "TEST": "優先研究單向識別與排序，不基於此次結果翻盤。原金選Exact及Phase30 NOT_RUN。",
+    "PRE-KICK": "無可核實T-60，保留缺失，不回填。"
+  }
+}

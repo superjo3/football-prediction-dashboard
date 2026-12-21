@@ -1,0 +1,1841 @@
+{
+  "league": "LALIGA",
+  "gw": 17,
+  "record_id": "LALIGA-2026-27-GW17-20261218-RESEARCH-A-B-REBUILT",
+  "source": "data/settlements/LALIGA_GW17_20261221_RESULT_ADDENDUM.json",
+  "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-close-out-2026-with-win-over-deportivo-2026-12-20/"
+  ],
+  "source_asof_utc": "2026-12-21T06:24:33+00:00",
+  "score_source": "soccer_schedule_summary_source (closed only; cross-checked available official/secondary sources)",
+  "status": "SETTLEMENT_PARTIAL_RESEARCH_ONLY",
+  "original_prematch_unchanged": true,
+  "settled": 9,
+  "total": 10,
+  "rows": [
+    {
+      "match_id": "LALIGA-GW17-01",
+      "fixture": "西維爾 vs 桑坦德",
+      "home": "西維爾",
+      "away": "桑坦德",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T13:00:00+00:00",
+      "kickoff_taipei": "2026-12-19 21:00",
+      "source_game_id": "sr:sport_event:72478802",
+      "source_home": "Sevilla FC",
+      "source_away": "Racing Santander",
+      "score": [
+        4,
+        0
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 3,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 3,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · V2": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": null,
+          "strict_gate": null,
+          "hit": false
+        },
+        "B · EXTENDED": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R7",
+          "strict_gate": false,
+          "hit": false
+        },
+        "C · REBUILT": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R4",
+          "strict_gate": false,
+          "hit": false
+        },
+        "C_LONG": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R4",
+          "strict_gate": null,
+          "hit": false
+        },
+        "C_SHRUNK60": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R4",
+          "strict_gate": null,
+          "hit": false
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "LALIGA-GW17-02",
+      "fixture": "華倫西亞 vs 愛斯賓奴",
+      "home": "華倫西亞",
+      "away": "愛斯賓奴",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T15:15:00+00:00",
+      "kickoff_taipei": "2026-12-19 23:15",
+      "source_game_id": "sr:sport_event:72478804",
+      "source_home": "Valencia CF",
+      "source_away": "Espanyol Barcelona",
+      "score": [
+        0,
+        2
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "小2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": "和",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "A · V2": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": null,
+          "strict_gate": null,
+          "hit": true
+        },
+        "B · EXTENDED": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R4",
+          "strict_gate": false,
+          "hit": false
+        },
+        "C · REBUILT": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": "EVEN-R2",
+          "strict_gate": false,
+          "hit": true
+        },
+        "C_LONG": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": "EVEN-R2",
+          "strict_gate": null,
+          "hit": true
+        },
+        "C_SHRUNK60": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": "EVEN-R2",
+          "strict_gate": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "LALIGA-GW17-03",
+      "fixture": "奧沙辛拿 vs 維拉利爾",
+      "home": "奧沙辛拿",
+      "away": "維拉利爾",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T17:30:00+00:00",
+      "kickoff_taipei": "2026-12-20 01:30",
+      "source_game_id": "sr:sport_event:72478798",
+      "source_home": "CA Osasuna",
+      "source_away": "Villarreal CF",
+      "score": [
+        1,
+        3
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": "客勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · V2": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": null,
+          "strict_gate": null,
+          "hit": true
+        },
+        "B · EXTENDED": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": "EVEN-R1",
+          "strict_gate": false,
+          "hit": true
+        },
+        "C · REBUILT": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R8",
+          "strict_gate": false,
+          "hit": false
+        },
+        "C_LONG": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": "EVEN-R3",
+          "strict_gate": null,
+          "hit": true
+        },
+        "C_SHRUNK60": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": "EVEN-R3",
+          "strict_gate": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "LALIGA-GW17-04",
+      "fixture": "巴塞隆拿 vs 皇家蘇斯達",
+      "home": "巴塞隆拿",
+      "away": "皇家蘇斯達",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T20:00:00+00:00",
+      "kickoff_taipei": "2026-12-20 04:00",
+      "source_game_id": "sr:sport_event:72478794",
+      "source_home": "FC Barcelona",
+      "source_away": "Real Sociedad San Sebastian",
+      "score": [
+        3,
+        0
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · V2": {
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "side_rank": null,
+          "strict_gate": null,
+          "hit": true
+        },
+        "B · EXTENDED": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R6",
+          "strict_gate": false,
+          "hit": true
+        },
+        "C · REBUILT": {
+          "pick": "單",
+          "rank": 2,
+          "status": null,
+          "side_rank": "ODD-R2",
+          "strict_gate": false,
+          "hit": true
+        },
+        "C_LONG": {
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "side_rank": "ODD-R2",
+          "strict_gate": null,
+          "hit": true
+        },
+        "C_SHRUNK60": {
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "side_rank": "ODD-R2",
+          "strict_gate": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "LALIGA-GW17-05",
+      "fixture": "華歷簡奴 vs 馬拉加",
+      "home": "華歷簡奴",
+      "away": "馬拉加",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T13:00:00+00:00",
+      "kickoff_taipei": "2026-12-20 21:00",
+      "source_game_id": "sr:sport_event:72478800",
+      "source_home": "Rayo Vallecano",
+      "source_away": "Malaga CF",
+      "score": [
+        3,
+        2
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · V2": {
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "side_rank": null,
+          "strict_gate": null,
+          "hit": true
+        },
+        "B · EXTENDED": {
+          "pick": "單",
+          "rank": 2,
+          "status": null,
+          "side_rank": "ODD-R2",
+          "strict_gate": false,
+          "hit": true
+        },
+        "C · REBUILT": {
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "side_rank": "ODD-R1",
+          "strict_gate": true,
+          "hit": true
+        },
+        "C_LONG": {
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "side_rank": "ODD-R1",
+          "strict_gate": null,
+          "hit": true
+        },
+        "C_SHRUNK60": {
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "side_rank": "ODD-R1",
+          "strict_gate": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "LALIGA-GW17-06",
+      "fixture": "切爾達 vs 馬德里體育會",
+      "home": "切爾達",
+      "away": "馬德里體育會",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T15:15:00+00:00",
+      "kickoff_taipei": "2026-12-20 23:15",
+      "source_game_id": "sr:sport_event:72478790",
+      "source_home": "RC Celta de Vigo",
+      "source_away": "Atletico Madrid",
+      "score": [
+        0,
+        2
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "小2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": "客勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · V2": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": null,
+          "strict_gate": null,
+          "hit": true
+        },
+        "B · EXTENDED": {
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "side_rank": "ODD-R3",
+          "strict_gate": false,
+          "hit": false
+        },
+        "C · REBUILT": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R5",
+          "strict_gate": false,
+          "hit": false
+        },
+        "C_LONG": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R5",
+          "strict_gate": null,
+          "hit": false
+        },
+        "C_SHRUNK60": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R5",
+          "strict_gate": null,
+          "hit": false
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "LALIGA-GW17-07",
+      "fixture": "艾拉維斯 vs 艾爾切",
+      "home": "艾拉維斯",
+      "away": "艾爾切",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T17:30:00+00:00",
+      "kickoff_taipei": "2026-12-21 01:30",
+      "source_game_id": "sr:sport_event:72478786",
+      "source_home": "Deportivo Alaves",
+      "source_away": "Elche CF",
+      "score": [
+        2,
+        0
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "1X2 和局研究": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · V2": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "side_rank": null,
+          "strict_gate": null,
+          "hit": true
+        },
+        "B · EXTENDED": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R5",
+          "strict_gate": false,
+          "hit": false
+        },
+        "C · REBUILT": {
+          "pick": "雙",
+          "rank": 3,
+          "status": null,
+          "side_rank": "EVEN-R1",
+          "strict_gate": false,
+          "hit": true
+        },
+        "C_LONG": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "side_rank": "EVEN-R1",
+          "strict_gate": null,
+          "hit": true
+        },
+        "C_SHRUNK60": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "side_rank": "EVEN-R1",
+          "strict_gate": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "LALIGA-GW17-08",
+      "fixture": "加泰 vs 利雲特",
+      "home": "加泰",
+      "away": "利雲特",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T17:30:00+00:00",
+      "kickoff_taipei": "2026-12-21 01:30",
+      "source_game_id": "sr:sport_event:72478796",
+      "source_home": "Getafe CF",
+      "source_away": "Levante UD",
+      "score": [
+        1,
+        0
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "小2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "小2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · V2": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": null,
+          "strict_gate": null,
+          "hit": false
+        },
+        "B · EXTENDED": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": "EVEN-R2",
+          "strict_gate": false,
+          "hit": false
+        },
+        "C · REBUILT": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R7",
+          "strict_gate": false,
+          "hit": true
+        },
+        "C_LONG": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "side_rank": "EVEN-R4",
+          "strict_gate": null,
+          "hit": false
+        },
+        "C_SHRUNK60": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R7",
+          "strict_gate": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "LALIGA-GW17-09",
+      "fixture": "拉科魯尼亞 vs 皇家馬德里",
+      "home": "拉科魯尼亞",
+      "away": "皇家馬德里",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T20:00:00+00:00",
+      "kickoff_taipei": "2026-12-21 04:00",
+      "source_game_id": "sr:sport_event:72478792",
+      "source_home": "RC Deportivo de A Coruna",
+      "source_away": "Real Madrid",
+      "score": [
+        0,
+        3
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "1X2 和局研究": {
+          "pick": "客勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · V2": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": null,
+          "strict_gate": null,
+          "hit": true
+        },
+        "B · EXTENDED": {
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "side_rank": "ODD-R1",
+          "strict_gate": false,
+          "hit": true
+        },
+        "C · REBUILT": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R3",
+          "strict_gate": false,
+          "hit": true
+        },
+        "C_LONG": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R3",
+          "strict_gate": null,
+          "hit": true
+        },
+        "C_SHRUNK60": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R3",
+          "strict_gate": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "LALIGA-GW17-10",
+      "fixture": "畢爾包 vs 貝迪斯",
+      "home": "畢爾包",
+      "away": "貝迪斯",
+      "date": "2026-12-21",
+      "kickoff_utc": "2026-12-21T20:00:00+00:00",
+      "kickoff_taipei": "2026-12-22 04:00",
+      "source_game_id": "sr:sport_event:72478788",
+      "source_home": "Athletic Bilbao",
+      "source_away": "Real Betis Seville",
+      "score": null,
+      "actual": {},
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": null
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": null
+        },
+        "1X2 和局研究": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": null
+        },
+        "A · V2": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": null,
+          "strict_gate": null,
+          "hit": null
+        },
+        "B · EXTENDED": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R8",
+          "strict_gate": false,
+          "hit": null
+        },
+        "C · REBUILT": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R6",
+          "strict_gate": false,
+          "hit": null
+        },
+        "C_LONG": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R6",
+          "strict_gate": null,
+          "hit": null
+        },
+        "C_SHRUNK60": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "side_rank": "ODD-R6",
+          "strict_gate": null,
+          "hit": null
+        }
+      },
+      "status": "PENDING"
+    }
+  ],
+  "keys": [
+    "1X2",
+    "OU25",
+    "1X2 和局研究",
+    "A · V2",
+    "B · EXTENDED",
+    "C · REBUILT",
+    "C_LONG",
+    "C_SHRUNK60"
+  ],
+  "metrics": {
+    "1X2": {
+      "all": {
+        "hits": 8,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      },
+      "directions": {}
+    },
+    "OU25": {
+      "all": {
+        "hits": 8,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      },
+      "directions": {}
+    },
+    "1X2 和局研究": {
+      "all": {
+        "hits": 8,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 0
+        },
+        "R2": {
+          "hits": 0,
+          "n": 0
+        },
+        "R3": {
+          "hits": 0,
+          "n": 0
+        }
+      },
+      "top3": {
+        "hits": 0,
+        "n": 0
+      },
+      "directions": {}
+    },
+    "A · V2": {
+      "all": {
+        "hits": 7,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 3,
+          "n": 4
+        },
+        "雙": {
+          "hits": 4,
+          "n": 5
+        }
+      }
+    },
+    "B · EXTENDED": {
+      "all": {
+        "hits": 4,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 3,
+          "n": 7
+        },
+        "雙": {
+          "hits": 1,
+          "n": 2
+        }
+      }
+    },
+    "C · REBUILT": {
+      "all": {
+        "hits": 6,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 4,
+          "n": 7
+        },
+        "雙": {
+          "hits": 2,
+          "n": 2
+        }
+      }
+    },
+    "C_LONG": {
+      "all": {
+        "hits": 6,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 3,
+          "n": 5
+        },
+        "雙": {
+          "hits": 3,
+          "n": 4
+        }
+      }
+    },
+    "C_SHRUNK60": {
+      "all": {
+        "hits": 7,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 4,
+          "n": 6
+        },
+        "雙": {
+          "hits": 3,
+          "n": 3
+        }
+      }
+    }
+  },
+  "scope": "GW13–16 complete archived research predictions + GW17 已完賽；同類研究／代理連續紀錄，不是 Official Exact",
+  "cumulative": {
+    "1X2": {
+      "all": {
+        "hits": 26,
+        "n": 49
+      },
+      "ranks": {
+        "R1": {
+          "hits": 4,
+          "n": 5
+        },
+        "R2": {
+          "hits": 5,
+          "n": 5
+        },
+        "R3": {
+          "hits": 2,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 11,
+        "n": 15
+      }
+    },
+    "OU25": {
+      "all": {
+        "hits": 36,
+        "n": 49
+      },
+      "ranks": {
+        "R1": {
+          "hits": 5,
+          "n": 5
+        },
+        "R2": {
+          "hits": 4,
+          "n": 5
+        },
+        "R3": {
+          "hits": 4,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 13,
+        "n": 15
+      }
+    },
+    "A · V2": {
+      "all": {
+        "hits": 30,
+        "n": 49
+      },
+      "ranks": {
+        "R1": {
+          "hits": 3,
+          "n": 5
+        },
+        "R2": {
+          "hits": 3,
+          "n": 5
+        },
+        "R3": {
+          "hits": 4,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 10,
+        "n": 15
+      }
+    },
+    "B · EXTENDED": {
+      "all": {
+        "hits": 29,
+        "n": 49
+      },
+      "ranks": {
+        "R1": {
+          "hits": 4,
+          "n": 5
+        },
+        "R2": {
+          "hits": 2,
+          "n": 5
+        },
+        "R3": {
+          "hits": 3,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 9,
+        "n": 15
+      }
+    },
+    "C · REBUILT": {
+      "all": {
+        "hits": 28,
+        "n": 49
+      },
+      "ranks": {
+        "R1": {
+          "hits": 4,
+          "n": 5
+        },
+        "R2": {
+          "hits": 2,
+          "n": 5
+        },
+        "R3": {
+          "hits": 4,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 10,
+        "n": 15
+      }
+    }
+  },
+  "research": [
+    {
+      "label": "S1",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-09",
+          "fixture": "拉科魯尼亞 vs 皇家馬德里",
+          "pick": "單",
+          "rank": "R1",
+          "status": null,
+          "score": [
+            0,
+            3
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 1,
+        "n": 2
+      },
+      "status": "SETTLED",
+      "history": "3/3",
+      "rule": "B global R1"
+    },
+    {
+      "label": "S2",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R1",
+          "status": null,
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 1,
+        "n": 2
+      },
+      "status": "SETTLED",
+      "history": "3/3",
+      "rule": "C global R1"
+    },
+    {
+      "label": "S3",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 1
+      },
+      "status": "PASS",
+      "history": "2/2",
+      "rule": "B/C global R1 same fixture/direction"
+    },
+    {
+      "label": "S4",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 1
+      },
+      "status": "PASS",
+      "history": "3/3",
+      "rule": "A/C global R3 same fixture/direction"
+    },
+    {
+      "label": "C13",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R1",
+          "status": null,
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "雙",
+          "rank": "R3",
+          "status": null,
+          "score": [
+            2,
+            0
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 2,
+        "n": 2
+      },
+      "cumulative": {
+        "hits": 2,
+        "n": 4
+      },
+      "status": "SETTLED",
+      "history": "6/6",
+      "rule": "C R1 and R3"
+    },
+    {
+      "label": "X13",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R2",
+          "status": null,
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "score": [
+            2,
+            0
+          ],
+          "hit": false
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 2
+      },
+      "cumulative": {
+        "hits": 1,
+        "n": 4
+      },
+      "status": "SETTLED",
+      "history": "6/6",
+      "rule": "C R1 and R3 use B direction"
+    },
+    {
+      "label": "B_ODD1",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-09",
+          "fixture": "拉科魯尼亞 vs 皇家馬德里",
+          "pick": "單",
+          "rank": "ODD-R1",
+          "status": null,
+          "score": [
+            0,
+            3
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 1,
+        "n": 1
+      },
+      "status": "SETTLED",
+      "history": "{\"historical_4season_replay\": [72, 139], \"current_GW1_16_mixed_replay\": [15, 16], \"not_new_forward\": true}",
+      "rule": "B highest p_odd among B odd candidates",
+      "historical_reference": {
+        "historical_replay": "72/139",
+        "current_mixed_replay_through_GW16": "15/16",
+        "new_strict_forward_since_GW17": "1/1"
+      }
+    },
+    {
+      "label": "BC_ODD1_SAME",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS",
+      "history": "{\"historical_4season_replay\": [26, 37], \"historical_later_2seasons\": [15, 22], \"current_GW1_16_mixed_replay\": [4, 5], \"not_new_forward\": true}",
+      "rule": "B and C independent ODD-R1 same fixture",
+      "historical_reference": {
+        "historical_replay": "26/37",
+        "later_two_seasons": "15/22",
+        "current_mixed_replay_through_GW16": "4/5",
+        "new_strict_forward_since_GW17": "0/0"
+      }
+    },
+    {
+      "label": "B_EVEN1",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-03",
+          "fixture": "奧沙辛拿 vs 維拉利爾",
+          "pick": "雙",
+          "rank": "EVEN-R1",
+          "status": null,
+          "score": [
+            1,
+            3
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 1,
+        "n": 1
+      },
+      "status": "SETTLED",
+      "history": "{\"historical_4season_replay\": [62, 140], \"current_GW1_16_mixed_replay\": [12, 16]}",
+      "rule": "B highest even margin"
+    },
+    {
+      "label": "B_ODD1_C_ODD_TOP2",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS",
+      "history": "{\"historical_later_2seasons\": [23, 36]}",
+      "rule": "B ODD-R1 and C ODD side rank<=2"
+    },
+    {
+      "label": "BENCH_MAXFAV",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-04",
+          "fixture": "巴塞隆拿 vs 皇家蘇斯達",
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "score": [
+            3,
+            0
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 1,
+        "n": 1
+      },
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": "market highest normalized favorite probability -> odd"
+    },
+    {
+      "label": "BENCH_MINDRAW",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-04",
+          "fixture": "巴塞隆拿 vs 皇家蘇斯達",
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "score": [
+            3,
+            0
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 1,
+        "n": 1
+      },
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": "market lowest normalized draw probability -> odd"
+    },
+    {
+      "label": "C_LONG",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R1",
+          "status": null,
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "雙",
+          "rank": "R2",
+          "status": null,
+          "score": [
+            2,
+            0
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "LALIGA-GW17-04",
+          "fixture": "巴塞隆拿 vs 皇家蘇斯達",
+          "pick": "單",
+          "rank": "R3",
+          "status": null,
+          "score": [
+            3,
+            0
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 3,
+        "n": 3
+      },
+      "cumulative": {
+        "hits": 3,
+        "n": 3
+      },
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": "C fixed alternative prior; global R1-R3"
+    },
+    {
+      "label": "C_SHRUNK60",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R1",
+          "status": null,
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "雙",
+          "rank": "R2",
+          "status": null,
+          "score": [
+            2,
+            0
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "LALIGA-GW17-04",
+          "fixture": "巴塞隆拿 vs 皇家蘇斯達",
+          "pick": "單",
+          "rank": "R3",
+          "status": null,
+          "score": [
+            3,
+            0
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 3,
+        "n": 3
+      },
+      "cumulative": {
+        "hits": 3,
+        "n": 3
+      },
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": "C fixed alternative prior; global R1-R3"
+    },
+    {
+      "label": "R1POOL_RATE",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-05",
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "rank": "R1",
+          "status": null,
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "LALIGA-GW17-09",
+          "fixture": "拉科魯尼亞 vs 皇家馬德里",
+          "pick": "單",
+          "rank": "R2",
+          "status": null,
+          "score": [
+            0,
+            3
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "雙",
+          "rank": "R3",
+          "status": null,
+          "score": [
+            2,
+            0
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 3,
+        "n": 3
+      },
+      "cumulative": {
+        "hits": 3,
+        "n": 3
+      },
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": "V2 fixed rate selection of B/C single-side R1 candidates"
+    },
+    {
+      "label": "V4_M_DRAW_BC_ND",
+      "picks": [
+        {
+          "match_id": "LALIGA-GW17-01",
+          "fixture": "西維爾 vs 桑坦德",
+          "pick": "單",
+          "rank": "ODD-R1",
+          "status": null,
+          "score": [
+            4,
+            0
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "LALIGA-GW17-07",
+          "fixture": "艾拉維斯 vs 艾爾切",
+          "pick": "單",
+          "rank": "ODD-R2",
+          "status": null,
+          "score": [
+            2,
+            0
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "LALIGA-GW17-10",
+          "fixture": "畢爾包 vs 貝迪斯",
+          "pick": "單",
+          "rank": "ODD-R3",
+          "status": null,
+          "score": null,
+          "hit": null
+        }
+      ],
+      "round": {
+        "hits": 0,
+        "n": 2
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 2
+      },
+      "status": "PARTIAL",
+      "history": "{\"historical_later_R1\": [46, 70], \"current_mixed_R1\": [9, 16]}",
+      "rule": "TEST only: reorder B odd candidates by V4 residual probability"
+    },
+    {
+      "label": "GOLD R1 85%",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "PASS",
+      "history": "未提供",
+      "rule": "No independent validated 85% R1"
+    },
+    {
+      "label": "B · EXTENDED strict gate",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 3,
+        "n": 6
+      },
+      "status": "PASS"
+    },
+    {
+      "label": "C · REBUILT strict gate",
+      "picks": [
+        {
+          "fixture": "華歷簡奴 vs 馬拉加",
+          "pick": "單",
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 3,
+        "n": 7
+      },
+      "status": "SETTLED"
+    }
+  ],
+  "extras": {
+    "actual_parity": {
+      "單": 4,
+      "雙": 5
+    },
+    "pairs": {
+      "A · V2 × B · EXTENDED": {
+        "same": {
+          "hits": 4,
+          "n": 6
+        },
+        "at_least_one_rank": {
+          "hits": 3,
+          "n": 3
+        },
+        "both_rank": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "A · V2 × C · REBUILT": {
+        "same": {
+          "hits": 5,
+          "n": 6
+        },
+        "at_least_one_rank": {
+          "hits": 3,
+          "n": 3
+        },
+        "both_rank": {
+          "hits": 3,
+          "n": 3
+        }
+      },
+      "B · EXTENDED × C · REBUILT": {
+        "same": {
+          "hits": 3,
+          "n": 5
+        },
+        "at_least_one_rank": {
+          "hits": 3,
+          "n": 4
+        },
+        "both_rank": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    }
+  },
+  "review": {
+    "KEEP": "A、C、C_LONG、C_SHRUNK60 Top3均3/3（大量同場）；B ODD-R1 皇馬0:3中新前推1/1；B EVEN-R1 奧沙辛拿1:3中1/1。BC獨立ODD-R1同場無觸發，PASS。",
+    "WATCH": "B 4/9（單3/7、雙1/2），實際4單5雙；C 6/9（單4/7、雙2/2）；A/C同向5/6、共同入R位3/3，為本輪事後診斷，不當作已前推新規則。",
+    "TEST": "C_SHRUNK60 7/9與C_LONG 6/9。V4殘差0/2，仍一場待賽；S1/S2新前推1/2、C13 2/4、X13 1/4。B ODD-R1歷史72/139、混合回放15/16，與新前推分開，未達獨立85%。下一輪固定規則不升級。",
+    "PRE-KICK": "無可核實T-60，畢爾包–貝迪斯待賽；不倒填。"
+  }
+}

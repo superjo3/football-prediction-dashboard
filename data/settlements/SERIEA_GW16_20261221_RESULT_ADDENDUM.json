@@ -1,0 +1,1428 @@
+{
+  "league": "SERIEA",
+  "gw": 16,
+  "record_id": "SERIEA-2026-27-GW16-20261217-ABCD-RESEARCH",
+  "source": "data/settlements/SERIEA_GW16_20261221_RESULT_ADDENDUM.json",
+  "sources": [
+    "https://fbref.com/en/comps/11/2026-2027/schedule/2026-2027-Serie-A-M-Scores-and-Fixtures",
+    "https://www.reuters.com/sports/soccer/lazio-thrash-frosinone-6-2-ahead-serie-winter-break-2026-12-18/"
+  ],
+  "source_asof_utc": "2026-12-21T06:24:33+00:00",
+  "score_source": "soccer_schedule_summary_source (closed only; cross-checked available official/secondary sources)",
+  "status": "SETTLEMENT_COMPLETE_RESEARCH_ONLY",
+  "original_prematch_unchanged": true,
+  "settled": 10,
+  "total": 10,
+  "rows": [
+    {
+      "match_id": "SERIEA-2026-27-GW16-Frosinone Calcio-SS Lazio",
+      "fixture": "Frosinone Calcio vs SS Lazio",
+      "home": "Frosinone Calcio",
+      "away": "SS Lazio",
+      "date": "2026-12-18",
+      "kickoff_utc": "2026-12-18T17:30:00+00:00",
+      "kickoff_taipei": "2026-12-19T01:30+08:00",
+      "source_game_id": "sr:sport_event:71945492",
+      "source_home": "Frosinone Calcio",
+      "source_away": "Lazio Rome",
+      "score": [
+        2,
+        6
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "1X2 B": {
+          "pick": "客勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25 B": {
+          "pick": "大2.5",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "A · 市場代理": {
+          "pick": "單",
+          "rank": 2,
+          "status": null,
+          "hit": false
+        },
+        "B · Challenger": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "C · Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "D · SCORE340069": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW16-US Lecce-FC Internazionale Milano",
+      "fixture": "US Lecce vs FC Internazionale Milano",
+      "home": "US Lecce",
+      "away": "FC Internazionale Milano",
+      "date": "2026-12-18",
+      "kickoff_utc": "2026-12-18T19:45:00+00:00",
+      "kickoff_taipei": "2026-12-19T03:45+08:00",
+      "source_game_id": "sr:sport_event:71945496",
+      "source_home": "US Lecce",
+      "source_away": "Inter Milano",
+      "score": [
+        1,
+        5
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "1X2 B": {
+          "pick": "客勝",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "OU25 B": {
+          "pick": "大2.5",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "A · 市場代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "B · Challenger": {
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "hit": false
+        },
+        "C · Shadow": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "D · SCORE340069": {
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "hit": false
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW16-US Sassuolo Calcio-Parma Calcio 1913",
+      "fixture": "US Sassuolo Calcio vs Parma Calcio 1913",
+      "home": "US Sassuolo Calcio",
+      "away": "Parma Calcio 1913",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T14:00:00+00:00",
+      "kickoff_taipei": "2026-12-19T22:00+08:00",
+      "source_game_id": "sr:sport_event:71945502",
+      "source_home": "Sassuolo Calcio",
+      "source_away": "Parma Calcio",
+      "score": [
+        4,
+        1
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 B": {
+          "pick": "主勝",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "OU25 B": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · 市場代理": {
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "hit": true
+        },
+        "B · Challenger": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "C · Shadow": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "D · SCORE340069": {
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "hit": false
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW16-AC Milan-Como 1907",
+      "fixture": "AC Milan vs Como 1907",
+      "home": "AC Milan",
+      "away": "Como 1907",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T17:00:00+00:00",
+      "kickoff_taipei": "2026-12-20T01:00+08:00",
+      "source_game_id": "sr:sport_event:71945498",
+      "source_home": "AC Milan",
+      "source_away": "Como 1907",
+      "score": [
+        1,
+        1
+      ],
+      "actual": {
+        "1X2": "和局",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "1X2 B": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25 B": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "A · 市場代理": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "B · Challenger": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "C · Shadow": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "D · SCORE340069": {
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW16-AS Roma-Juventus FC",
+      "fixture": "AS Roma vs Juventus FC",
+      "home": "AS Roma",
+      "away": "Juventus FC",
+      "date": "2026-12-19",
+      "kickoff_utc": "2026-12-19T19:45:00+00:00",
+      "kickoff_taipei": "2026-12-20T03:45+08:00",
+      "source_game_id": "sr:sport_event:71945500",
+      "source_home": "AS Roma",
+      "source_away": "Juventus Turin",
+      "score": [
+        0,
+        3
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 B": {
+          "pick": "主勝",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        },
+        "OU25 B": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · 市場代理": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "B · Challenger": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "C · Shadow": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "D · SCORE340069": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW16-ACF Fiorentina-Bologna FC 1909",
+      "fixture": "ACF Fiorentina vs Bologna FC 1909",
+      "home": "ACF Fiorentina",
+      "away": "Bologna FC 1909",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T11:30:00+00:00",
+      "kickoff_taipei": "2026-12-20T19:30+08:00",
+      "source_game_id": "sr:sport_event:71945490",
+      "source_home": "ACF Fiorentina",
+      "source_away": "Bologna FC",
+      "score": [
+        1,
+        3
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "小2.5",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "1X2 B": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25 B": {
+          "pick": "小2.5",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "A · 市場代理": {
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        },
+        "B · Challenger": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "C · Shadow": {
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "hit": false
+        },
+        "D · SCORE340069": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW16-Torino FC-Cagliari Calcio",
+      "fixture": "Torino FC vs Cagliari Calcio",
+      "home": "Torino FC",
+      "away": "Cagliari Calcio",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "kickoff_taipei": "2026-12-20T22:00+08:00",
+      "source_game_id": "sr:sport_event:71945504",
+      "source_home": "Torino FC",
+      "source_away": "Cagliari Calcio",
+      "score": [
+        1,
+        0
+      ],
+      "actual": {
+        "1X2": "主勝",
+        "OU25": "小2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25": {
+          "pick": "小2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 B": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "OU25 B": {
+          "pick": "小2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · 市場代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "B · Challenger": {
+          "pick": "單",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "C · Shadow": {
+          "pick": "單",
+          "rank": 2,
+          "status": null,
+          "hit": true
+        },
+        "D · SCORE340069": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW16-Venezia FC-AC Monza",
+      "fixture": "Venezia FC vs AC Monza",
+      "home": "Venezia FC",
+      "away": "AC Monza",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "kickoff_taipei": "2026-12-20T22:00+08:00",
+      "source_game_id": "sr:sport_event:71945506",
+      "source_home": "Venezia FC",
+      "source_away": "AC Monza",
+      "score": [
+        1,
+        2
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "大2.5",
+        "parity": "單"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 B": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25 B": {
+          "pick": "大2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · 市場代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "B · Challenger": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "C · Shadow": {
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "hit": true
+        },
+        "D · SCORE340069": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": true
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW16-Genoa CFC-Udinese Calcio",
+      "fixture": "Genoa CFC vs Udinese Calcio",
+      "home": "Genoa CFC",
+      "away": "Udinese Calcio",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T17:00:00+00:00",
+      "kickoff_taipei": "2026-12-21T01:00+08:00",
+      "source_game_id": "sr:sport_event:71945494",
+      "source_home": "Genoa CFC",
+      "source_away": "Udinese Calcio",
+      "score": [
+        0,
+        2
+      ],
+      "actual": {
+        "1X2": "客勝",
+        "OU25": "小2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "小2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "1X2 B": {
+          "pick": "主勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25 B": {
+          "pick": "小2.5",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "A · 市場代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "B · Challenger": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "C · Shadow": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "D · SCORE340069": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        }
+      },
+      "status": "FT"
+    },
+    {
+      "match_id": "SERIEA-2026-27-GW16-Atalanta BC-SSC Napoli",
+      "fixture": "Atalanta BC vs SSC Napoli",
+      "home": "Atalanta BC",
+      "away": "SSC Napoli",
+      "date": "2026-12-20",
+      "kickoff_utc": "2026-12-20T19:45:00+00:00",
+      "kickoff_taipei": "2026-12-21T03:45+08:00",
+      "source_game_id": "sr:sport_event:71945488",
+      "source_home": "Atalanta BC",
+      "source_away": "SSC Napoli",
+      "score": [
+        2,
+        2
+      ],
+      "actual": {
+        "1X2": "和局",
+        "OU25": "大2.5",
+        "parity": "雙"
+      },
+      "picks": {
+        "1X2": {
+          "pick": "客勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大2.5",
+          "rank": 3,
+          "status": null,
+          "hit": true
+        },
+        "1X2 B": {
+          "pick": "客勝",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "OU25 B": {
+          "pick": "大2.5",
+          "rank": 3,
+          "status": null,
+          "hit": true
+        },
+        "A · 市場代理": {
+          "pick": "雙",
+          "rank": null,
+          "status": null,
+          "hit": true
+        },
+        "B · Challenger": {
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "hit": false
+        },
+        "C · Shadow": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        },
+        "D · SCORE340069": {
+          "pick": "單",
+          "rank": null,
+          "status": null,
+          "hit": false
+        }
+      },
+      "status": "FT"
+    }
+  ],
+  "keys": [
+    "1X2",
+    "OU25",
+    "1X2 B",
+    "OU25 B",
+    "A · 市場代理",
+    "B · Challenger",
+    "C · Shadow",
+    "D · SCORE340069"
+  ],
+  "metrics": {
+    "1X2": {
+      "all": {
+        "hits": 4,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      },
+      "directions": {}
+    },
+    "OU25": {
+      "all": {
+        "hits": 8,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      },
+      "directions": {}
+    },
+    "1X2 B": {
+      "all": {
+        "hits": 4,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      },
+      "directions": {}
+    },
+    "OU25 B": {
+      "all": {
+        "hits": 8,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      },
+      "directions": {}
+    },
+    "A · 市場代理": {
+      "all": {
+        "hits": 5,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 1,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 2,
+          "n": 5
+        },
+        "雙": {
+          "hits": 3,
+          "n": 5
+        }
+      }
+    },
+    "B · Challenger": {
+      "all": {
+        "hits": 3,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 1,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 3,
+          "n": 9
+        },
+        "雙": {
+          "hits": 0,
+          "n": 1
+        }
+      }
+    },
+    "C · Shadow": {
+      "all": {
+        "hits": 5,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 4,
+          "n": 9
+        },
+        "雙": {
+          "hits": 1,
+          "n": 1
+        }
+      }
+    },
+    "D · SCORE340069": {
+      "all": {
+        "hits": 4,
+        "n": 10
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 0,
+        "n": 3
+      },
+      "directions": {
+        "單": {
+          "hits": 3,
+          "n": 8
+        },
+        "雙": {
+          "hits": 1,
+          "n": 2
+        }
+      }
+    }
+  },
+  "scope": "GW12–15 Research；D 自 GW15 起 + GW16 已完賽；同類研究／代理連續紀錄，不是 Official Exact",
+  "cumulative": {
+    "1X2": {
+      "all": {
+        "hits": 24,
+        "n": 50
+      },
+      "ranks": {
+        "R1": {
+          "hits": 4,
+          "n": 5
+        },
+        "R2": {
+          "hits": 3,
+          "n": 5
+        },
+        "R3": {
+          "hits": 3,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 10,
+        "n": 15
+      }
+    },
+    "OU25": {
+      "all": {
+        "hits": 35,
+        "n": 50
+      },
+      "ranks": {
+        "R1": {
+          "hits": 5,
+          "n": 5
+        },
+        "R2": {
+          "hits": 4,
+          "n": 5
+        },
+        "R3": {
+          "hits": 3,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 12,
+        "n": 15
+      }
+    },
+    "A · 市場代理": {
+      "all": {
+        "hits": 20,
+        "n": 50
+      },
+      "ranks": {
+        "R1": {
+          "hits": 4,
+          "n": 5
+        },
+        "R2": {
+          "hits": 1,
+          "n": 5
+        },
+        "R3": {
+          "hits": 3,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 8,
+        "n": 15
+      }
+    },
+    "B · Challenger": {
+      "all": {
+        "hits": 23,
+        "n": 50
+      },
+      "ranks": {
+        "R1": {
+          "hits": 2,
+          "n": 5
+        },
+        "R2": {
+          "hits": 4,
+          "n": 5
+        },
+        "R3": {
+          "hits": 3,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 9,
+        "n": 15
+      }
+    },
+    "C · Shadow": {
+      "all": {
+        "hits": 25,
+        "n": 50
+      },
+      "ranks": {
+        "R1": {
+          "hits": 3,
+          "n": 5
+        },
+        "R2": {
+          "hits": 3,
+          "n": 5
+        },
+        "R3": {
+          "hits": 2,
+          "n": 5
+        }
+      },
+      "top3": {
+        "hits": 8,
+        "n": 15
+      }
+    },
+    "D · SCORE340069": {
+      "all": {
+        "hits": 12,
+        "n": 20
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 2
+        },
+        "R2": {
+          "hits": 1,
+          "n": 2
+        },
+        "R3": {
+          "hits": 1,
+          "n": 2
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 6
+      }
+    }
+  },
+  "research": [
+    {
+      "label": "D01",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "D02",
+      "picks": [
+        {
+          "match_id": "SERIEA-2026-27-GW16-Torino FC-Cagliari Calcio",
+          "fixture": "Torino FC vs Cagliari Calcio",
+          "pick": "單",
+          "rank": "R1",
+          "status": null,
+          "score": [
+            1,
+            0
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 1,
+        "n": 1
+      },
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "D_A210332",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 1,
+        "n": 1
+      },
+      "status": "PASS",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "BD_BOTH_R_V1",
+      "picks": [
+        {
+          "match_id": "SERIEA-2026-27-GW16-US Lecce-FC Internazionale Milano",
+          "fixture": "US Lecce vs FC Internazionale Milano",
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "score": [
+            1,
+            5
+          ],
+          "hit": false
+        }
+      ],
+      "round": {
+        "hits": 0,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 1
+      },
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "BD_D_PRIMARY_V1",
+      "picks": [
+        {
+          "match_id": "SERIEA-2026-27-GW16-US Lecce-FC Internazionale Milano",
+          "fixture": "US Lecce vs FC Internazionale Milano",
+          "pick": "單",
+          "rank": 1,
+          "status": null,
+          "score": [
+            1,
+            5
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW16-US Sassuolo Calcio-Parma Calcio 1913",
+          "fixture": "US Sassuolo Calcio vs Parma Calcio 1913",
+          "pick": "雙",
+          "rank": 2,
+          "status": null,
+          "score": [
+            4,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "SERIEA-2026-27-GW16-AC Milan-Como 1907",
+          "fixture": "AC Milan vs Como 1907",
+          "pick": "單",
+          "rank": 3,
+          "status": null,
+          "score": [
+            1,
+            1
+          ],
+          "hit": false
+        }
+      ],
+      "round": {
+        "hits": 0,
+        "n": 3
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 3
+      },
+      "status": "SETTLED",
+      "history": "未提供",
+      "rule": ""
+    },
+    {
+      "label": "D03_ODD_DRAW_GATE_V1",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS",
+      "history": "8/9",
+      "rule": "NO_VERIFIED_ORIGINAL_D03_ODD_R1"
+    },
+    {
+      "label": "GOLD_85",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null,
+      "status": "PASS",
+      "history": "未提供",
+      "rule": "No candidate has validated >=85% strict prospective record; 8/9 historical exploratory is not gold."
+    },
+    {
+      "label": "X01",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS",
+      "history": "7/7",
+      "rule": ""
+    },
+    {
+      "label": "X02",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      },
+      "status": "PASS",
+      "history": "13/13",
+      "rule": ""
+    }
+  ],
+  "extras": {
+    "actual_parity": {
+      "單": 4,
+      "雙": 6
+    },
+    "pairs": {
+      "A · 市場代理 × B · Challenger": {
+        "same": {
+          "hits": 1,
+          "n": 4
+        },
+        "at_least_one_rank": {
+          "hits": 0,
+          "n": 2
+        },
+        "both_rank": {
+          "hits": 0,
+          "n": 0
+        }
+      },
+      "A · 市場代理 × C · Shadow": {
+        "same": {
+          "hits": 2,
+          "n": 4
+        },
+        "at_least_one_rank": {
+          "hits": 1,
+          "n": 2
+        },
+        "both_rank": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "A · 市場代理 × D · SCORE340069": {
+        "same": {
+          "hits": 1,
+          "n": 3
+        },
+        "at_least_one_rank": {
+          "hits": 0,
+          "n": 2
+        },
+        "both_rank": {
+          "hits": 0,
+          "n": 0
+        }
+      },
+      "B · Challenger × C · Shadow": {
+        "same": {
+          "hits": 3,
+          "n": 8
+        },
+        "at_least_one_rank": {
+          "hits": 2,
+          "n": 5
+        },
+        "both_rank": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "B · Challenger × D · SCORE340069": {
+        "same": {
+          "hits": 3,
+          "n": 9
+        },
+        "at_least_one_rank": {
+          "hits": 1,
+          "n": 5
+        },
+        "both_rank": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "C · Shadow × D · SCORE340069": {
+        "same": {
+          "hits": 4,
+          "n": 9
+        },
+        "at_least_one_rank": {
+          "hits": 2,
+          "n": 5
+        },
+        "both_rank": {
+          "hits": 0,
+          "n": 0
+        }
+      }
+    }
+  },
+  "review": {
+    "KEEP": "D02 都靈1:0命中，前推1/1。A/B各自結算；大小8/10、Top3 3/3。",
+    "WATCH": "D上輪8/10、本輪4/10，Top3由3/3到0/3；B/C皆9單1雙（實際4單6雙）；B/D同向9場只中3場，共同R位0/1。",
+    "TEST": "保留D TEST，暫不升級；單雙方向校準後再測排名，禁止看到賽果後挑條件。GOLD85 PASS。",
+    "PRE-KICK": "無可核實T-60，不倒填。"
+  }
+}
