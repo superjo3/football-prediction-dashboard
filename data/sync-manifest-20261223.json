@@ -1,0 +1,85 @@
+{
+  "as_of_taipei": "2026-12-23",
+  "previous_commit": "74f48052b08941aeebf84012f2bc12be79542016",
+  "prematch": [
+    {
+      "league": "EPL",
+      "gw": 17,
+      "fixtures": 10,
+      "source": "data/prematch/DASHBOARD_UPDATE_PACKAGE_EPL_GW17_20261221_EARLY.json",
+      "record_id": "EPL-2026-27-GW17-20261221-FIXED-V1-EARLY-PROVISIONAL"
+    },
+    {
+      "league": "BUNDESLIGA",
+      "gw": 15,
+      "fixtures": 9,
+      "source": "data/prematch/DASHBOARD_UPDATE_PACKAGE_BUNDESLIGA_GW15_20261221_EARLY.json",
+      "record_id": "BUNDESLIGA-2026-27-GW15-20261221-PHASE55-PHASE70-EARLY-MARKETPROXY"
+    },
+    {
+      "league": "LALIGA",
+      "gw": 18,
+      "fixtures": 10,
+      "source": "data/prematch/DASHBOARD_UPDATE_PACKAGE_LALIGA_GW18_20261223_EARLY.json",
+      "record_id": "LALIGA-2026-27-GW18-20261223-EARLY-FORWARD-A-B-C-V12"
+    },
+    {
+      "league": "SERIEA",
+      "gw": 17,
+      "fixtures": 10,
+      "source": "data/prematch/DASHBOARD_UPDATE_PACKAGE_SERIEA_GW17_20261222.json",
+      "record_id": "SERIEA-2026-27-GW17-20261222-ABCD-RESEARCH"
+    },
+    {
+      "league": "LIGUE1",
+      "gw": 15,
+      "fixtures": 9,
+      "source": "data/prematch/DASHBOARD_UPDATE_PACKAGE_LIGUE1_GW15_20261216.json",
+      "record_id": "LIGUE1-2026-27-GW15-20261216-FIXED-EARLYPROXY"
+    }
+  ],
+  "settlement": [
+    {
+      "league": "EPL",
+      "gw": 16,
+      "settled": 10,
+      "total": 10,
+      "source": "data/settlements/EPL_GW16_20261223_RESULT_ADDENDUM.json"
+    },
+    {
+      "league": "BUNDESLIGA",
+      "gw": 14,
+      "settled": 9,
+      "total": 9,
+      "source": "data/settlements/BUNDESLIGA_GW14_20261221_RESULT_ADDENDUM.json"
+    },
+    {
+      "league": "LALIGA",
+      "gw": 17,
+      "settled": 10,
+      "total": 10,
+      "source": "data/settlements/LALIGA_GW17_20261222_RESULT_ADDENDUM.json"
+    },
+    {
+      "league": "SERIEA",
+      "gw": 16,
+      "settled": 10,
+      "total": 10,
+      "source": "data/settlements/SERIEA_GW16_20261221_RESULT_ADDENDUM.json"
+    },
+    {
+      "league": "LIGUE1",
+      "gw": 15,
+      "settled": 0,
+      "total": 9,
+      "source": null
+    }
+  ],
+  "recomputed_forecasts": false,
+  "prematch_immutable": true,
+  "notes": [
+    "GW17 EPL pre-match intentionally uses 9/10 known GW16 finishes at cutoff; no rerun",
+    "French GW15 same archive, no new results",
+    "T-60 and Bet365 OPEN missing not fabricated"
+  ]
+}

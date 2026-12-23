@@ -1,0 +1,1145 @@
+{
+  "schema": "EPL_SETTLEMENT_ADDENDUM_V1",
+  "package_type": "RESULT_ADDENDUM_PARTIAL",
+  "record_id": "EPL-2026-27-GW16-20261216-FIXED-V1-PROVISIONAL-RESULT-20261221-PARTIAL",
+  "original_record_id": "EPL-2026-27-GW16-20261216-FIXED-V1-PROVISIONAL",
+  "original_package_sha256": "700eb102f925455706d3fda0636d3855ff4c6021c3868f9c3a8c791c863cb632",
+  "league": "EPL",
+  "season": "2026-27",
+  "gw": 16,
+  "as_of_taipei_date": "2026-12-21",
+  "status": "PARTIAL_9_OF_10",
+  "completed": 9,
+  "pending": 1,
+  "fixture_sources": [
+    "https://insights.betfred.com/football/competitions/england/premier-league/results/",
+    "https://www.manutd.com/en/matches/mens-team/fixtures?competition=premier-league&mode=all-teams&month=2026-12",
+    "https://www.reuters.com/sports/soccer/leaders-arsenal-hang-win-over-man-utd-leave-visitors-bottom-2026-12-20/",
+    "https://www.premierleague.com/en/matches/premier-league/2026-27"
+  ],
+  "rows": [
+    {
+      "match_id": "EPL-2026-27-GW16-01",
+      "fixture": "Brentford vs Newcastle United",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "score": [
+        1,
+        4
+      ],
+      "status": "FT",
+      "total_goals": 5,
+      "predictions": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "actual": "客勝",
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大",
+          "rank": null,
+          "actual": "大",
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": null,
+          "actual": "單",
+          "hit": true
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "actual": "單",
+          "hit": false
+        }
+      },
+      "A_p_odd_proxy": 0.5052425739870418,
+      "B_p_odd_uncalibrated": 0.4995119207703437,
+      "B_Q": 0.4956857028677209,
+      "marketproxy": {
+        "1X2": {
+          "home": 1.93,
+          "draw": 3.85,
+          "away": 3.71
+        },
+        "OU25": {
+          "over": 1.59,
+          "under": 2.33
+        },
+        "AH": null
+      },
+      "bet365_first_observation": {
+        "home": 1.909091,
+        "draw": 3.6,
+        "away": 3.7
+      },
+      "pre_kick": "MISSING_NOT_BACKFILLED"
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-02",
+      "fixture": "Bournemouth vs Coventry City",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "score": [
+        1,
+        1
+      ],
+      "status": "FT",
+      "total_goals": 2,
+      "predictions": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "actual": "和局",
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大",
+          "rank": null,
+          "actual": "小",
+          "hit": false
+        },
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": null,
+          "actual": "雙",
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": 2.0,
+          "actual": "雙",
+          "hit": true
+        }
+      },
+      "A_p_odd_proxy": 0.5079517470461283,
+      "B_p_odd_uncalibrated": 0.49403512336245287,
+      "B_Q": 0.5242785107695568,
+      "marketproxy": {
+        "1X2": {
+          "home": 1.39,
+          "draw": 4.98,
+          "away": 7.98
+        },
+        "OU25": {
+          "over": 1.54,
+          "under": 2.45
+        },
+        "AH": null
+      },
+      "bet365_first_observation": {
+        "home": 1.38,
+        "draw": 4.5,
+        "away": 7.5
+      },
+      "pre_kick": "MISSING_NOT_BACKFILLED"
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-03",
+      "fixture": "Leeds United vs Fulham",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "score": [
+        3,
+        0
+      ],
+      "status": "FT",
+      "total_goals": 3,
+      "predictions": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "actual": "主勝",
+          "hit": true
+        },
+        "OU25": {
+          "pick": "小",
+          "rank": null,
+          "actual": "大",
+          "hit": false
+        },
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null,
+          "actual": "單",
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "actual": "單",
+          "hit": false
+        }
+      },
+      "A_p_odd_proxy": 0.46579821367893287,
+      "B_p_odd_uncalibrated": 0.499182984606983,
+      "B_Q": 0.48899053823703104,
+      "marketproxy": {
+        "1X2": {
+          "home": 1.82,
+          "draw": 3.68,
+          "away": 4.42
+        },
+        "OU25": {
+          "over": 1.97,
+          "under": 1.84
+        },
+        "AH": null
+      },
+      "bet365_first_observation": {
+        "home": 1.8,
+        "draw": 3.5,
+        "away": 4.0
+      },
+      "pre_kick": "MISSING_NOT_BACKFILLED"
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-04",
+      "fixture": "Manchester City vs Hull City",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "score": [
+        2,
+        1
+      ],
+      "status": "FT",
+      "total_goals": 3,
+      "predictions": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 1,
+          "actual": "主勝",
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大",
+          "rank": 2,
+          "actual": "大",
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null,
+          "actual": "單",
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "actual": "單",
+          "hit": false
+        }
+      },
+      "A_p_odd_proxy": 0.4759883798118735,
+      "B_p_odd_uncalibrated": 0.49664165283885914,
+      "B_Q": 0.4672755898016924,
+      "marketproxy": {
+        "1X2": {
+          "home": 1.24,
+          "draw": 6.74,
+          "away": 10.92
+        },
+        "OU25": {
+          "over": 1.4,
+          "under": 2.86
+        },
+        "AH": null
+      },
+      "bet365_first_observation": {
+        "home": 1.25,
+        "draw": 5.75,
+        "away": 10.0
+      },
+      "pre_kick": "MISSING_NOT_BACKFILLED"
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-05",
+      "fixture": "Liverpool vs Tottenham",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "score": [
+        2,
+        1
+      ],
+      "status": "FT",
+      "total_goals": 3,
+      "predictions": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "actual": "主勝",
+          "hit": true
+        },
+        "OU25": {
+          "pick": "小",
+          "rank": null,
+          "actual": "大",
+          "hit": false
+        },
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null,
+          "actual": "單",
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "actual": "單",
+          "hit": false
+        }
+      },
+      "A_p_odd_proxy": 0.46827991445236206,
+      "B_p_odd_uncalibrated": 0.49948630882691336,
+      "B_Q": 0.4854800864699658,
+      "marketproxy": {
+        "1X2": {
+          "home": 1.93,
+          "draw": 3.84,
+          "away": 3.77
+        },
+        "OU25": {
+          "over": 1.64,
+          "under": 2.25
+        },
+        "AH": null
+      },
+      "bet365_first_observation": {
+        "home": 1.85,
+        "draw": 3.7,
+        "away": 3.8
+      },
+      "pre_kick": "MISSING_NOT_BACKFILLED"
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-06",
+      "fixture": "Brighton vs Ipswich Town",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "score": [
+        4,
+        0
+      ],
+      "status": "FT",
+      "total_goals": 4,
+      "predictions": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 2,
+          "actual": "主勝",
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大",
+          "rank": null,
+          "actual": "大",
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": 2.0,
+          "actual": "雙",
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "單",
+          "rank": 3.0,
+          "actual": "雙",
+          "hit": false
+        }
+      },
+      "A_p_odd_proxy": 0.5841557954584518,
+      "B_p_odd_uncalibrated": 0.5006149610677394,
+      "B_Q": 0.5058846816585826,
+      "marketproxy": {
+        "1X2": {
+          "home": 1.34,
+          "draw": 5.44,
+          "away": 8.67
+        },
+        "OU25": {
+          "over": 1.52,
+          "under": 2.47
+        },
+        "AH": null
+      },
+      "bet365_first_observation": {
+        "home": 1.3,
+        "draw": 5.0,
+        "away": 8.5
+      },
+      "pre_kick": "MISSING_NOT_BACKFILLED"
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-07",
+      "fixture": "Nottingham Forest vs Everton",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "score": [
+        2,
+        1
+      ],
+      "status": "FT",
+      "total_goals": 3,
+      "predictions": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "actual": "主勝",
+          "hit": true
+        },
+        "OU25": {
+          "pick": "小",
+          "rank": null,
+          "actual": "大",
+          "hit": false
+        },
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": 3.0,
+          "actual": "單",
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "actual": "單",
+          "hit": false
+        }
+      },
+      "A_p_odd_proxy": 0.4788337652401412,
+      "B_p_odd_uncalibrated": 0.4949610952430473,
+      "B_Q": 0.4751953761865755,
+      "marketproxy": {
+        "1X2": {
+          "home": 2.1,
+          "draw": 3.39,
+          "away": 3.6
+        },
+        "OU25": {
+          "over": 2.08,
+          "under": 1.76
+        },
+        "AH": null
+      },
+      "bet365_first_observation": {
+        "home": 2.1,
+        "draw": 3.3,
+        "away": 3.4
+      },
+      "pre_kick": "MISSING_NOT_BACKFILLED"
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-08",
+      "fixture": "Sunderland vs Crystal Palace",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "score": [
+        2,
+        2
+      ],
+      "status": "FT",
+      "total_goals": 4,
+      "predictions": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "actual": "和局",
+          "hit": false
+        },
+        "OU25": {
+          "pick": "大",
+          "rank": null,
+          "actual": "大",
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": null,
+          "actual": "雙",
+          "hit": false
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "actual": "雙",
+          "hit": true
+        }
+      },
+      "A_p_odd_proxy": 0.515779914452362,
+      "B_p_odd_uncalibrated": 0.4998968414761701,
+      "B_Q": 0.505003055376927,
+      "marketproxy": {
+        "1X2": {
+          "home": 2.31,
+          "draw": 3.39,
+          "away": 3.12
+        },
+        "OU25": {
+          "over": 2.0,
+          "under": 1.83
+        },
+        "AH": null
+      },
+      "bet365_first_observation": {
+        "home": 2.25,
+        "draw": 3.4,
+        "away": 3.0
+      },
+      "pre_kick": "MISSING_NOT_BACKFILLED"
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-09",
+      "fixture": "Arsenal vs Manchester United",
+      "kickoff_utc": "2026-12-20T16:30:00Z",
+      "score": [
+        3,
+        2
+      ],
+      "status": "FT",
+      "total_goals": 5,
+      "predictions": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": 3,
+          "actual": "主勝",
+          "hit": true
+        },
+        "OU25": {
+          "pick": "大",
+          "rank": 3,
+          "actual": "大",
+          "hit": true
+        },
+        "A · 現行模型代理": {
+          "pick": "單",
+          "rank": 1.0,
+          "actual": "單",
+          "hit": true
+        },
+        "B · Recovery Shadow": {
+          "pick": "單",
+          "rank": 1.0,
+          "actual": "單",
+          "hit": true
+        }
+      },
+      "A_p_odd_proxy": 0.6219886805597107,
+      "B_p_odd_uncalibrated": 0.5004096342686319,
+      "B_Q": 0.5268924014337625,
+      "marketproxy": {
+        "1X2": {
+          "home": 1.38,
+          "draw": 5.33,
+          "away": 8.05
+        },
+        "OU25": {
+          "over": 1.46,
+          "under": 2.66
+        },
+        "AH": null
+      },
+      "bet365_first_observation": {
+        "home": 1.363636,
+        "draw": 5.5,
+        "away": 7.0
+      },
+      "pre_kick": "MISSING_NOT_BACKFILLED"
+    },
+    {
+      "match_id": "EPL-2026-27-GW16-10",
+      "fixture": "Chelsea vs Aston Villa",
+      "kickoff_utc": "2026-12-21T20:00:00Z",
+      "score": null,
+      "status": "PENDING",
+      "total_goals": null,
+      "predictions": {
+        "1X2": {
+          "pick": "主勝",
+          "rank": null,
+          "actual": null,
+          "hit": null
+        },
+        "OU25": {
+          "pick": "大",
+          "rank": 1,
+          "actual": null,
+          "hit": null
+        },
+        "A · 現行模型代理": {
+          "pick": "雙",
+          "rank": null,
+          "actual": null,
+          "hit": null
+        },
+        "B · Recovery Shadow": {
+          "pick": "雙",
+          "rank": null,
+          "actual": null,
+          "hit": null
+        }
+      },
+      "A_p_odd_proxy": 0.4913337652401412,
+      "B_p_odd_uncalibrated": 0.4973873737221718,
+      "B_Q": 0.500641386434007,
+      "marketproxy": {
+        "1X2": {
+          "home": 1.96,
+          "draw": 3.87,
+          "away": 3.57
+        },
+        "OU25": {
+          "over": 1.53,
+          "under": 2.43
+        },
+        "AH": null
+      },
+      "bet365_first_observation": {
+        "home": 1.909091,
+        "draw": 3.8,
+        "away": 3.4
+      },
+      "pre_kick": "PENDING_NOT_CAPTURED"
+    }
+  ],
+  "metrics": {
+    "1X2": {
+      "all": {
+        "hits": 6,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 3,
+        "n": 3
+      }
+    },
+    "OU25": {
+      "all": {
+        "hits": 5,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 0,
+          "n": 0
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 1,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 2
+      }
+    },
+    "A · 現行模型代理": {
+      "all": {
+        "hits": 2,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 0,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 1,
+        "n": 3
+      }
+    },
+    "B · Recovery Shadow": {
+      "all": {
+        "hits": 3,
+        "n": 9
+      },
+      "ranks": {
+        "R1": {
+          "hits": 1,
+          "n": 1
+        },
+        "R2": {
+          "hits": 1,
+          "n": 1
+        },
+        "R3": {
+          "hits": 0,
+          "n": 1
+        }
+      },
+      "top3": {
+        "hits": 2,
+        "n": 3
+      }
+    }
+  },
+  "cumulative": {
+    "1X2": {
+      "all": {
+        "hits": 27,
+        "n": 59
+      },
+      "ranks": {
+        "R1": {
+          "hits": 3,
+          "n": 6
+        },
+        "R2": {
+          "hits": 4,
+          "n": 6
+        },
+        "R3": {
+          "hits": 5,
+          "n": 6
+        }
+      },
+      "top3": {
+        "hits": 12,
+        "n": 18
+      }
+    },
+    "OU25": {
+      "all": {
+        "hits": 35,
+        "n": 59
+      },
+      "ranks": {
+        "R1": {
+          "hits": 4,
+          "n": 5
+        },
+        "R2": {
+          "hits": 5,
+          "n": 6
+        },
+        "R3": {
+          "hits": 5,
+          "n": 6
+        }
+      },
+      "top3": {
+        "hits": 14,
+        "n": 17
+      }
+    },
+    "A · 現行模型代理": {
+      "all": {
+        "hits": 29,
+        "n": 59
+      },
+      "ranks": {
+        "R1": {
+          "hits": 6,
+          "n": 6
+        },
+        "R2": {
+          "hits": 2,
+          "n": 6
+        },
+        "R3": {
+          "hits": 2,
+          "n": 6
+        }
+      },
+      "top3": {
+        "hits": 10,
+        "n": 18
+      }
+    },
+    "B · Recovery Shadow": {
+      "all": {
+        "hits": 28,
+        "n": 59
+      },
+      "ranks": {
+        "R1": {
+          "hits": 4,
+          "n": 6
+        },
+        "R2": {
+          "hits": 2,
+          "n": 6
+        },
+        "R3": {
+          "hits": 3,
+          "n": 6
+        }
+      },
+      "top3": {
+        "hits": 9,
+        "n": 18
+      }
+    }
+  },
+  "scope": "GW11–16 same-family frozen comparison; GW11 official A, GW12–16 provisional A, B independent Shadow; pending excluded",
+  "research": [
+    {
+      "label": "A/B 同向",
+      "picks": [
+        {
+          "match_id": "EPL-2026-27-GW16-03",
+          "fixture": "Leeds United vs Fulham",
+          "pick": "雙",
+          "score": [
+            3,
+            0
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-04",
+          "fixture": "Manchester City vs Hull City",
+          "pick": "雙",
+          "score": [
+            2,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-05",
+          "fixture": "Liverpool vs Tottenham",
+          "pick": "雙",
+          "score": [
+            2,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-06",
+          "fixture": "Brighton vs Ipswich Town",
+          "pick": "單",
+          "score": [
+            4,
+            0
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-07",
+          "fixture": "Nottingham Forest vs Everton",
+          "pick": "雙",
+          "score": [
+            2,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-09",
+          "fixture": "Arsenal vs Manchester United",
+          "pick": "單",
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-10",
+          "fixture": "Chelsea vs Aston Villa",
+          "pick": "雙",
+          "score": null,
+          "hit": null
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 6
+      },
+      "cumulative": {
+        "hits": 13,
+        "n": 28
+      },
+      "status": "PARTIAL"
+    },
+    {
+      "label": "A/B 同向且至少一線入R位",
+      "picks": [
+        {
+          "match_id": "EPL-2026-27-GW16-06",
+          "fixture": "Brighton vs Ipswich Town",
+          "pick": "單",
+          "score": [
+            4,
+            0
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-07",
+          "fixture": "Nottingham Forest vs Everton",
+          "pick": "雙",
+          "score": [
+            2,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-09",
+          "fixture": "Arsenal vs Manchester United",
+          "pick": "單",
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 3
+      },
+      "cumulative": {
+        "hits": 6,
+        "n": 13
+      },
+      "status": "SETTLED"
+    },
+    {
+      "label": "A/B 同向且兩線皆入R位",
+      "picks": [
+        {
+          "match_id": "EPL-2026-27-GW16-06",
+          "fixture": "Brighton vs Ipswich Town",
+          "pick": "單",
+          "score": [
+            4,
+            0
+          ],
+          "hit": false
+        },
+        {
+          "match_id": "EPL-2026-27-GW16-09",
+          "fixture": "Arsenal vs Manchester United",
+          "pick": "單",
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 2
+      },
+      "cumulative": {
+        "hits": 1,
+        "n": 2
+      },
+      "status": "SETTLED"
+    },
+    {
+      "label": "A_R1_and_B_agree",
+      "picks": [
+        {
+          "match_id": "EPL-2026-27-GW16-09",
+          "fixture": "Arsenal vs Manchester United",
+          "pick": "單",
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 2,
+        "n": 2
+      },
+      "status": "SETTLED"
+    },
+    {
+      "label": "B_R1_and_A_agree",
+      "picks": [
+        {
+          "match_id": "EPL-2026-27-GW16-09",
+          "fixture": "Arsenal vs Manchester United",
+          "pick": "單",
+          "score": [
+            3,
+            2
+          ],
+          "hit": true
+        }
+      ],
+      "round": {
+        "hits": 1,
+        "n": 1
+      },
+      "cumulative": {
+        "hits": 2,
+        "n": 3
+      },
+      "status": "SETTLED"
+    },
+    {
+      "label": "REV-BASE",
+      "status": "PASS",
+      "reason": "H/R same odd; opposite gate fails",
+      "history_total": "36/52",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      }
+    },
+    {
+      "label": "REV55",
+      "status": "PASS",
+      "reason": "H/R same odd; opposite gate fails",
+      "history_total": "19/24",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      }
+    },
+    {
+      "label": "REV-HIST",
+      "status": "PASS",
+      "reason": "H/R same odd; opposite gate fails",
+      "history_total": "19/24",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      }
+    },
+    {
+      "label": "REV-INTERSECTION",
+      "status": "PASS",
+      "reason": "H/R same odd; opposite gate fails",
+      "history_total": "8/8",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      }
+    },
+    {
+      "label": "REV-INTERSECTION-XUAN",
+      "status": "PASS",
+      "reason": "Upstream intersection gate fails; astrology not evaluated",
+      "history_total": null,
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      }
+    },
+    {
+      "label": "A-R1-ODD-ALIGN-DRAW-V5",
+      "status": "PASS",
+      "reason": "p_draw 0.181014 < 0.25; no retrospective selection",
+      "history_total": "12/13",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": {
+        "hits": 0,
+        "n": 0
+      }
+    },
+    {
+      "label": "SPARSE_R1_85",
+      "status": "PASS",
+      "reason": "not validated",
+      "picks": [],
+      "round": {
+        "hits": 0,
+        "n": 0
+      },
+      "cumulative": null
+    }
+  ],
+  "diagnostics": {
+    "actual_odd": 6,
+    "actual_even": 3,
+    "actual_over": 8,
+    "actual_under": 1,
+    "A_odd_predictions_completed": 5,
+    "B_odd_predictions_completed": 2,
+    "both_agree_completed": 6,
+    "both_agree_hits": 1,
+    "A_R1_streak": 6,
+    "A_R1_B_R3_cumulative_descriptive": {
+      "hits": 9,
+      "n": 12
+    },
+    "B_p_odd_min_completed": 0.49403512336245287,
+    "B_p_odd_max_completed": 0.5006149610677394
+  },
+  "feedback_score_tracking": [
+    {
+      "fixture": "Arsenal vs Manchester United",
+      "score": [
+        3,
+        2
+      ],
+      "parity": "單",
+      "user_score_or_bet": null,
+      "note": "User identified as website promotional correct-score feedback; actual bet/pick not provided, not evaluated"
+    }
+  ],
+  "model_promotion": "NONE",
+  "market_settlement": "MarketProxy only; no verified Bet365 OPEN/PRE-KICK/AH/parity odds; no ROI",
+  "dashboard_sync_status": "PACKAGE_PREPARED_NOT_PUSHED",
+  "review": {
+    "KEEP": "Original A R1; B frozen as shadow control; no model changed.",
+    "WATCH": "A R1 6/6, aggregate H/R aligned all six; six small samples. A-R1-ODD-ALIGN-DRAW-V5 remains PASS; no counting as success.",
+    "TEST": "Investigate B near-neutral direction/calibration and A R2/R3 paired mistakes; prospectively validate different inputs with frozen cutoffs.",
+    "REJECT": "Retrospective promotion or changing V5 draw threshold from a winning excluded game; all-model agreement alone; reverse B based on one round.",
+    "PROMOTE": "NONE"
+  }
+}
